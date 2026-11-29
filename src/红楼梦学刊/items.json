@@ -1,0 +1,258 @@
+[
+	{
+		"id": "hlmxk.2.1.6:1",
+		"type": "book",
+		"citation-key": "hlmxk.2.1.6:1",
+		"language": "zh-CN",
+		"title": "红楼梦辨",
+		"author": [
+			{
+				"literal": "俞平伯"
+			}
+		],
+		"publisher": "人民文学出版社",
+		"publisher-place": "北京",
+		"issued": {
+			"date-parts": [["1973"]]
+		}
+	},
+	{
+		"id": "hlmxk.2.2.2.1:1",
+		"type": "book",
+		"citation-key": "hlmxk.2.2.2.1:1",
+		"language": "zh-CN",
+		"title": "南村草堂文钞",
+		"author": [
+			{
+				"literal": "邓显鹤"
+			}
+		],
+		"contributor": [
+			{
+				"literal": "弘征"
+			}
+		],
+		"publisher": "岳麓书社",
+		"publisher-place": "长沙",
+		"issued": {
+			"date-parts": [["2008"]]
+		}
+	},
+	{
+		"id": "hlmxk.2.2.2.1:2",
+		"type": "article-journal",
+		"citation-key": "hlmxk.2.2.2.1:2",
+		"language": "zh-CN",
+		"title": "曹家祖籍考辨",
+		"author": [
+			{
+				"literal": "冯其庸"
+			}
+		],
+		"container-title": "红楼梦学刊",
+		"issue": "第3辑",
+		"issued": {
+			"date-parts": [["1997"]]
+		}
+	},
+	{
+		"id": "hlmxk.2.2.2.2:1",
+		"type": "classic",
+		"citation-key": "hlmxk.2.2.2.2:1",
+		"language": "zh-CN",
+		"title": "四松堂集",
+		"author": [
+			{
+				"literal": "敦诚"
+			}
+		],
+		"volume": "卷二",
+		"edition": "嘉庆元年序刊本"
+	},
+	{
+		"id": "hlmxk.2.2.2.3:1",
+		"type": "book",
+		"citation-key": "hlmxk.2.2.2.3:1",
+		"language": "zh-CN",
+		"title": "马礼逊回忆录",
+		"editor": [
+			{
+				"literal": "马礼逊夫人"
+			}
+		],
+		"translator": [
+			{
+				"literal": "顾长生"
+			}
+		],
+		"note": "nationality: 英",
+		"publisher": "广西师范大学出版社",
+		"publisher-place": "桂林",
+		"issued": {
+			"date-parts": [["2004"]]
+		}
+	},
+	{
+		"id": "hlmxk.2.2.2.4:1",
+		"type": "book",
+		"citation-key": "hlmxk.2.2.2.4:1",
+		"language": "en-US",
+		"title": "The China consuls: British consular officers, 1843-1943",
+		"author": [
+			{
+				"family": "Coates",
+				"given": "Patrick Devereux"
+			}
+		],
+		"publisher": "Oxford University Press",
+		"publisher-place": "Hong Kong",
+		"issued": {
+			"date-parts": [["1988"]]
+		}
+	},
+	{
+		"id": "hlmxk.2.2.2.5:1",
+		"type": "book",
+		"citation-key": "hlmxk.2.2.2.5:1",
+		"language": "zh-CN",
+		"title": "新批校注红楼梦",
+		"original-author": [
+			{
+				"literal": "曹雪芹"
+			}
+		],
+		"compiler": [
+			{
+				"literal": "程伟元"
+			},
+			{
+				"literal": "高鹗"
+			}
+		],
+		"commenter": [
+			{
+				"literal": "张俊"
+			},
+			{
+				"literal": "沈治钧"
+			}
+		],
+		"publisher": "商务印书馆",
+		"publisher-place": "北京",
+		"issued": {
+			"date-parts": [["2013"]]
+		}
+	},
+	{
+		"id": "hlmxk.2.2.2.5:2",
+		"type": "book",
+		"citation-key": "hlmxk.2.2.2.5:2",
+		"language": "zh-CN",
+		"title": "马礼逊文集",
+		"author": [
+			{
+				"literal": "马礼逊"
+			}
+		],
+		"translator": [
+			{
+				"literal": "刘明明"
+			},
+			{
+				"literal": "王大为"
+			}
+		],
+		"note": "nationality: 英",
+		"publisher": "中央编译出版社",
+		"publisher-place": "北京",
+		"issued": {
+			"date-parts": [["2008"]]
+		}
+	},
+	{
+		"id": "hlmxk.2.2.2.6:1",
+		"type": "article-newspaper",
+		"citation-key": "hlmxk.2.2.2.6:1",
+		"language": "zh-CN",
+		"title": "一个学者的自白",
+		"author": [
+			{
+				"literal": "巍然"
+			}
+		],
+		"container-title": "中国青年报",
+		"page": "4",
+		"issued": {
+			"date-parts": [["2011", 8, 9]]
+		}
+	},
+	{
+		"id": "hlmxk.2.2.2.7:1",
+		"type": "manuscript",
+		"citation-key": "hlmxk.2.2.2.7:1",
+		"language": "zh-CN",
+		"title": "陈钟麟诗草",
+		"author": [
+			{
+				"literal": "陈钟麟"
+			}
+		],
+		"archive": "苏州市图书馆"
+	},
+	{
+		"id": "hlmxk.2.2.2.8:1",
+		"type": "thesis",
+		"citation-key": "hlmxk.2.2.2.8:1",
+		"language": "zh-CN",
+		"title": "红楼梦年月岁时考",
+		"author": [
+			{
+				"literal": "施铁民"
+			}
+		],
+		"genre": "硕士论文",
+		"publisher": "台湾大学中研所",
+		"issued": {
+			"date-parts": [["1988"]]
+		}
+	},
+	{
+		"id": "hlmxk.2.2.2.9:1",
+		"type": "article-journal",
+		"citation-key": "hlmxk.2.2.2.9:1",
+		"language": "zh-CN",
+		"title": "红楼梦人物漫谈",
+		"author": [
+			{
+				"literal": "王蒙"
+			}
+		],
+		"container-title": "文献",
+		"issue": "1",
+		"note": "medium: 网络版",
+		"URL": "https://baike.so.com/doc/6404873-6618535.html",
+		"accessed": {
+			"date-parts": [["2018", 10, 2]]
+		},
+		"issued": {
+			"date-parts": [["2018"]]
+		}
+	},
+	{
+		"id": "hlmxk.2.2.2.10:1",
+		"type": "article-journal",
+		"citation-key": "hlmxk.2.2.2.10:1",
+		"language": "zh-CN",
+		"title": "红楼梦禁毁始末考述",
+		"author": [
+			{
+				"literal": "赵维国"
+			}
+		],
+		"container-title": "红楼梦学刊",
+		"issue": "第3辑",
+		"issued": {
+			"date-parts": [["2001"]]
+		}
+	}
+]

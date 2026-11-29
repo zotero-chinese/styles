@@ -1,0 +1,91 @@
+[
+	[
+		{
+			"id": "hlmxk.2.1.6:1",
+			"locator": "44-45",
+			"label": "page"
+		}
+	],
+	[
+		{
+			"id": "hlmxk.2.2.2.1:1",
+			"locator": "301",
+			"label": "page"
+		}
+	],
+	[
+		{
+			"id": "hlmxk.2.2.2.1:2"
+		}
+	],
+	[
+		{
+			"id": "hlmxk.2.2.2.1:1",
+			"locator": "第108、167、189页",
+			"label": "page"
+		}
+	],
+	[
+		{
+			"id": "hlmxk.2.2.2.2:1"
+		}
+	],
+	[
+		{
+			"id": "hlmxk.2.2.2.3:1",
+			"locator": "28",
+			"label": "page"
+		}
+	],
+	[
+		{
+			"id": "hlmxk.2.2.2.4:1",
+			"locator": "98",
+			"label": "page"
+		}
+	],
+	[
+		{
+			"id": "hlmxk.2.2.2.5:1",
+			"locator": "108",
+			"label": "page"
+		}
+	],
+	[
+		{
+			"id": "hlmxk.2.2.2.5:2",
+			"locator": "28",
+			"label": "page"
+		}
+	],
+	[
+		{
+			"id": "hlmxk.2.2.2.6:1",
+			"locator": "4",
+			"label": "page"
+		}
+	],
+	[
+		{
+			"id": "hlmxk.2.2.2.7:1",
+			"locator": "10",
+			"label": "page"
+		}
+	],
+	[
+		{
+			"id": "hlmxk.2.2.2.8:1"
+		}
+	],
+	[
+		{
+			"id": "hlmxk.2.2.2.9:1"
+		}
+	],
+	[
+		{
+			"id": "hlmxk.2.2.2.10:1",
+			"prefix": "参见"
+		}
+	]
+]

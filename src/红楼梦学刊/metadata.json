@@ -1,0 +1,33 @@
+{
+  "dir": "红楼梦学刊",
+  "file": "红楼梦学刊.csl",
+  "style_class": "note",
+  "title": "红楼梦学刊",
+  "id": "https://zotero-chinese.com/styles/红楼梦学刊",
+  "link_self": "https://zotero-chinese.com/styles/红楼梦学刊",
+  "link_template": "https://zotero-chinese.com/styles/综合性期刊文献引证技术规范（注释）",
+  "link_documentation": "https://mp.weixin.qq.com/s/wvzky3Gj5wC2ymQxyvHSqA",
+  "author": [
+    {
+      "name": "Zeping Lee"
+    }
+  ],
+  "contributor": [],
+  "citation_format": "note",
+  "field": [
+    "literature"
+  ],
+  "summary": "《红楼梦学刊》文稿格式（2022-12-03）",
+  "updated": "2026-11-29T14:14:48+08:00",
+  "citations": "<sup>1</sup> 俞平伯《红楼梦辨》，人民文学出版社1973年版，第44—45页。<br>\n<sup>2</sup> 邓显鹤《南村草堂文钞》，岳麓书社2008年版，第301页。<br>\n<sup>3</sup> 冯其庸《曹家祖籍考辨》，《红楼梦学刊》1997年第3辑。<br>\n<sup>4</sup> 邓显鹤《南村草堂文钞》，岳麓书社2008年版，第108、167、189页。<br>\n<sup>5</sup> 敦诚《四松堂集》卷二，嘉庆元年序刊本。<br>\n<sup>6</sup> ［英］马礼逊夫人编，顾长生译《马礼逊回忆录》，广西师范大学出版社2004年版，第28页。<br>\n<sup>7</sup> P. D. Coates, <i>The China Consuls: British Consular Officers, 1843-1943</i>, Hong Kong: Oxford University Press, 1988, p.98.<br>\n<sup>8</sup> 曹雪芹原著，程伟元、高鹗整理，张俊、沈治钧评批《新批校注红楼梦》，商务印书馆2013年版，第108页。<br>\n<sup>9</sup> ［英］马礼逊著，刘明明、王大为译《马礼逊文集》，中央编译出版社2008年版，第28页。<br>\n<sup>10</sup> 巍然《一个学者的自白》，《中国青年报》2011年8月9日，第4版。<br>\n<sup>11</sup> 陈钟麟《陈钟麟诗草》（手稿），苏州市图书馆藏，第10页。<br>\n<sup>12</sup> 施铁民《红楼梦年月岁时考》，台湾大学中研所硕士论文，1988年。<br>\n<sup>13</sup> 王蒙《红楼梦人物漫谈》，《文献》2018年第1期。<br>\n<sup>14</sup> 参见赵维国《红楼梦禁毁始末考述》，《红楼梦学刊》2001年第3辑。<br>\n",
+  "bibliography": "",
+  "test_result": "<sup>1</sup> 俞平伯《红楼梦辨》，人民文学出版社1973年版。<br>\n<sup>2</sup> 邓显鹤《南村草堂文钞》，岳麓书社2008年版。<br>\n<sup>3</sup> 冯其庸《曹家祖籍考辨》，《红楼梦学刊》1997年第3辑。<br>\n<sup>4</sup> 敦诚《四松堂集》卷二，嘉庆元年序刊本。<br>\n<sup>5</sup> ［英］马礼逊夫人编，顾长生译《马礼逊回忆录》，广西师范大学出版社2004年版。<br>\n<sup>6</sup> P. D. Coates, <i>The China Consuls: British Consular Officers, 1843-1943</i>, Hong Kong: Oxford University Press, 1988.<br>\n<sup>7</sup> 曹雪芹原著，程伟元、高鹗整理，张俊、沈治钧评批《新批校注红楼梦》，商务印书馆2013年版。<br>\n<sup>8</sup> ［英］马礼逊著，刘明明、王大为译《马礼逊文集》，中央编译出版社2008年版。<br>\n<sup>9</sup> 巍然《一个学者的自白》，《中国青年报》2011年8月9日，第4版。<br>\n<sup>10</sup> 陈钟麟《陈钟麟诗草》（手稿），苏州市图书馆藏。<br>\n<sup>11</sup> 施铁民《红楼梦年月岁时考》，台湾大学中研所硕士论文，1988年。<br>\n<sup>12</sup> 王蒙《红楼梦人物漫谈》，《文献》2018年第1期。<br>\n<sup>13</sup> 赵维国《红楼梦禁毁始末考述》，《红楼梦学刊》2001年第3辑。<br>\n",
+  "tags": [
+    "姓名小写",
+    "有标题",
+    "期刊全称",
+    "无URL",
+    "无DOI",
+    "无英文翻译"
+  ]
+}
