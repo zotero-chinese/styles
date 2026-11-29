@@ -1,0 +1,33 @@
+{
+  "dir": "国际儿科学杂志",
+  "file": "国际儿科学杂志.csl",
+  "style_class": "in-text",
+  "title": "国际儿科学杂志",
+  "id": "https://zotero-chinese.com/styles/国际儿科学杂志",
+  "link_self": "https://zotero-chinese.com/styles/国际儿科学杂志",
+  "link_template": "https://zotero-chinese.com/styles/GB-T-7714—2005（顺序编码，双语）",
+  "link_documentation": "https://gjekxzz.yiigle.com/author/595247.htm",
+  "author": [
+    {
+      "name": "Zeping Lee"
+    }
+  ],
+  "contributor": [],
+  "citation_format": "numeric",
+  "field": [
+    "medicine"
+  ],
+  "summary": "《国际儿科学杂志》稿约（2023-07-10）1.9 参考文献：执行 GB/T 7714—2005，顺序编码制；统一使用半角符号，句点后加空格；外文期刊名用缩写（填写“期刊缩写”字段），中文期刊用全名；DOI 著录在条目最后。",
+  "updated": "2026-11-29T15:40:15+08:00",
+  "citations": "<sup>[1]</sup><br>\n<sup>[2]</sup><br>\n<sup>[3]</sup><br>\n",
+  "bibliography": "<div class=\"csl-bib-body maxoffset-3 second-field-align-flush hangingindent-false\">\n  <div class=\"csl-entry\">\n    <div class=\"csl-left-margin\">[1]</div><div class=\"csl-right-inline\">王建军,邹丽萍,石凯丽,等. 北京市儿童医院10年儿童脑卒中疾病谱回顾性分析[J]. 中国循证儿科杂志,2007,4(4):259-264. DOI:<a href=\"https://doi.org/10.3969/j.issn.1673-5501.2007.04.004\">10.3969/j.issn.1673-5501.2007.04.004</a>.</div>\n  </div>\n  <div class=\"csl-entry\">\n    <div class=\"csl-left-margin\">[2]</div><div class=\"csl-right-inline\">Shi KL,Wang JJ,Li JW,et al. Arterial ischemic stroke:experience in Chinese children[J]. Pediatr Neurol,2008,38(3):186-190. DOI:<a href=\"https://doi.org/10.1016/j.pediatrneurol.2007.11.002\">10.1016/j.pediatrneurol.2007.11.002</a>.</div>\n  </div>\n  <div class=\"csl-entry\">\n    <div class=\"csl-left-margin\">[3]</div><div class=\"csl-right-inline\">杨思源. 小儿心脏病学[M]. 3 版. 北京:人民卫生出版社,2005:528-531.</div>\n  </div>\n</div>",
+  "test_result": "<div class=\"csl-bib-body maxoffset-3 second-field-align-flush hangingindent-false\">\n  <div class=\"csl-entry\">\n    <div class=\"csl-left-margin\">[1]</div><div class=\"csl-right-inline\">王建军,邹丽萍,石凯丽,等. 北京市儿童医院10年儿童脑卒中疾病谱回顾性分析[J]. 中国循证儿科杂志,2007,4(4):259-264. DOI:<a href=\"https://doi.org/10.3969/j.issn.1673-5501.2007.04.004\">10.3969/j.issn.1673-5501.2007.04.004</a>.</div>\n  </div>\n  <div class=\"csl-entry\">\n    <div class=\"csl-left-margin\">[2]</div><div class=\"csl-right-inline\">Shi KL,Wang JJ,Li JW,et al. Arterial ischemic stroke:experience in Chinese children[J]. Pediatr Neurol,2008,38(3):186-190. DOI:<a href=\"https://doi.org/10.1016/j.pediatrneurol.2007.11.002\">10.1016/j.pediatrneurol.2007.11.002</a>.</div>\n  </div>\n  <div class=\"csl-entry\">\n    <div class=\"csl-left-margin\">[3]</div><div class=\"csl-right-inline\">杨思源. 小儿心脏病学[M]. 3 版. 北京:人民卫生出版社,2005:528-531.</div>\n  </div>\n</div>",
+  "tags": [
+    "姓名小写",
+    "有标题",
+    "期刊缩写",
+    "有URL",
+    "有DOI",
+    "无英文翻译"
+  ]
+}

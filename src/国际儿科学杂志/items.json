@@ -1,0 +1,83 @@
+[
+	{
+		"id": "gjekxzz.1.9:1",
+		"citation-key": "gjekxzz.1.9:1",
+		"type": "article-journal",
+		"language": "zh-CN",
+		"title": "北京市儿童医院10年儿童脑卒中疾病谱回顾性分析",
+		"container-title": "中国循证儿科杂志",
+		"author": [
+			{
+				"literal": "王建军"
+			},
+			{
+				"literal": "邹丽萍"
+			},
+			{
+				"literal": "石凯丽"
+			},
+			{
+				"literal": "others"
+			}
+		],
+		"issued": {
+			"date-parts": [[2007]]
+		},
+		"volume": "4",
+		"issue": "4",
+		"page": "259-264",
+		"DOI": "10.3969/j.issn.1673-5501.2007.04.004"
+	},
+	{
+		"id": "gjekxzz.1.9:2",
+		"citation-key": "gjekxzz.1.9:2",
+		"type": "article-journal",
+		"language": "en-US",
+		"title": "Arterial ischemic stroke:experience in Chinese children",
+		"container-title": "Pediatric Neurology",
+		"journalAbbreviation": "Pediatr Neurol",
+		"author": [
+			{
+				"family": "Shi",
+				"given": "K L"
+			},
+			{
+				"family": "Wang",
+				"given": "J J"
+			},
+			{
+				"family": "Li",
+				"given": "J W"
+			},
+			{
+				"literal": "others"
+			}
+		],
+		"issued": {
+			"date-parts": [[2008]]
+		},
+		"volume": "38",
+		"issue": "3",
+		"page": "186-190",
+		"DOI": "10.1016/j.pediatrneurol.2007.11.002"
+	},
+	{
+		"id": "gjekxzz.1.9:3",
+		"citation-key": "gjekxzz.1.9:3",
+		"type": "book",
+		"language": "zh-CN",
+		"title": "小儿心脏病学",
+		"author": [
+			{
+				"literal": "杨思源"
+			}
+		],
+		"edition": "3",
+		"publisher": "人民卫生出版社",
+		"publisher-place": "北京",
+		"issued": {
+			"date-parts": [[2005]]
+		},
+		"page": "528-531"
+	}
+]
