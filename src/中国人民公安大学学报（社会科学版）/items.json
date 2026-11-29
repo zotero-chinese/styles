@@ -1,0 +1,86 @@
+[
+	{
+		"id": "gadx.2.5:1",
+		"type": "book",
+		"citation-key": "gadx.2.5:1",
+		"language": "zh-CN",
+		"note": "nationality: 德",
+		"publisher": "上海译文出版社",
+		"publisher-place": "上海",
+		"title": "人论",
+		"author": [
+			{
+				"literal": "恩斯特·卡西尔"
+			}
+		],
+		"translator": [
+			{
+				"literal": "甘阳"
+			}
+		],
+		"issued": {
+			"date-parts": [["1985"]]
+		},
+		"page": "23"
+	},
+	{
+		"id": "gadx.2.5:2",
+		"type": "article-journal",
+		"citation-key": "gadx.2.5:2",
+		"language": "zh-CN",
+		"title": "论侦查中的诱导性询问",
+		"author": [
+			{
+				"literal": "毕惜茜"
+			}
+		],
+		"container-title": "公安大学学报",
+		"issued": {
+			"date-parts": [["2000"]]
+		},
+		"volume": "86",
+		"issue": "4",
+		"page": "16-18"
+	},
+	{
+		"id": "gadx.2.5:3",
+		"type": "chapter",
+		"citation-key": "gadx.2.5:3",
+		"language": "zh-CN",
+		"title": "现代文明的问题与社会主义",
+		"author": [
+			{
+				"literal": "瞿秋白"
+			}
+		],
+		"container-author": [
+			{
+				"literal": "罗荣渠"
+			}
+		],
+		"container-title": "从西化到现代化",
+		"publisher": "北京大学出版社",
+		"publisher-place": "北京",
+		"issued": {
+			"date-parts": [["1990"]]
+		},
+		"page": "121-133"
+	},
+	{
+		"id": "gadx.2.5:4",
+		"type": "article-newspaper",
+		"citation-key": "gadx.2.5:4",
+		"language": "zh-CN",
+		"title": "创造学习的新思路",
+		"author": [
+			{
+				"literal": "谢希德"
+			}
+		],
+		"container-title": "人民日报",
+		"issued": {
+			"date-parts": [["1998", 12, 2]]
+		},
+		"page": "10"
+	}
+]

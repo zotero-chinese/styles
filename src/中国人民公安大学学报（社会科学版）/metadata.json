@@ -1,0 +1,33 @@
+{
+  "dir": "中国人民公安大学学报（社会科学版）",
+  "file": "中国人民公安大学学报（社会科学版）.csl",
+  "style_class": "in-text",
+  "title": "中国人民公安大学学报（社会科学版）",
+  "id": "https://zotero-chinese.com/styles/中国人民公安大学学报（社会科学版）",
+  "link_self": "https://zotero-chinese.com/styles/中国人民公安大学学报（社会科学版）",
+  "link_template": "https://zotero-chinese.com/styles/GB-T-7714—2005（顺序编码，双语）",
+  "link_documentation": "https://gadx.cbpt.cnki.net/wkg/WebPublication/wkTextContent.aspx?navigationContentID=6ef6f47e-d9c1-4a6e-9ecf-bc8c34dafc96&mid=gadx",
+  "author": [
+    {
+      "name": "Zeping Lee"
+    }
+  ],
+  "contributor": [],
+  "citation_format": "numeric",
+  "field": [
+    "social_science"
+  ],
+  "summary": "《中国人民公安大学学报（社会科学版）》投稿指南（2012年6月）",
+  "updated": "2026-11-29T14:31:58+08:00",
+  "citations": "<sup>[1]</sup><br>\n<sup>[2]</sup><br>\n<sup>[3]</sup><br>\n<sup>[4]</sup><br>\n",
+  "bibliography": "<div class=\"csl-bib-body maxoffset-3 second-field-align-flush hangingindent-false\">\n  <div class=\"csl-entry\">\n    <div class=\"csl-left-margin\">[1]</div><div class=\"csl-right-inline\">[德]恩斯特·卡西尔. 人论[M]. 甘阳译. 上海：上海译文出版社，1985：23.</div>\n  </div>\n  <div class=\"csl-entry\">\n    <div class=\"csl-left-margin\">[2]</div><div class=\"csl-right-inline\">毕惜茜. 论侦查中的诱导性询问[J]. 公安大学学报，2000，86（4）：16-18.</div>\n  </div>\n  <div class=\"csl-entry\">\n    <div class=\"csl-left-margin\">[3]</div><div class=\"csl-right-inline\">瞿秋白. 现代文明的问题与社会主义[M].//罗荣渠. 从西化到现代化. 北京：北京大学出版社，1990，121-133.</div>\n  </div>\n  <div class=\"csl-entry\">\n    <div class=\"csl-left-margin\">[4]</div><div class=\"csl-right-inline\">谢希德. 创造学习的新思路[N]. 人民日报，1998-12-2（10）.</div>\n  </div>\n</div>",
+  "test_result": "<div class=\"csl-bib-body maxoffset-3 second-field-align-flush hangingindent-false\">\n  <div class=\"csl-entry\">\n    <div class=\"csl-left-margin\">[1]</div><div class=\"csl-right-inline\">[德]恩斯特·卡西尔. 人论[M]. 甘阳译. 上海：上海译文出版社，1985：23.</div>\n  </div>\n  <div class=\"csl-entry\">\n    <div class=\"csl-left-margin\">[2]</div><div class=\"csl-right-inline\">毕惜茜. 论侦查中的诱导性询问[J]. 公安大学学报，2000，86（4）：16-18.</div>\n  </div>\n  <div class=\"csl-entry\">\n    <div class=\"csl-left-margin\">[3]</div><div class=\"csl-right-inline\">瞿秋白. 现代文明的问题与社会主义[M].//罗荣渠. 从西化到现代化. 北京：北京大学出版社，1990，121-133.</div>\n  </div>\n  <div class=\"csl-entry\">\n    <div class=\"csl-left-margin\">[4]</div><div class=\"csl-right-inline\">谢希德. 创造学习的新思路[N]. 人民日报，1998-12-2（10）.</div>\n  </div>\n</div>",
+  "tags": [
+    "姓名小写",
+    "有标题",
+    "期刊全称",
+    "无URL",
+    "无DOI",
+    "无英文翻译"
+  ]
+}
