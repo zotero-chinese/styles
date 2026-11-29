@@ -1,0 +1,454 @@
+[
+	{
+		"type": "article-journal",
+		"language": "zh-CN",
+		"title": "四库馆私家抄校书考略",
+		"container-title": "文献",
+		"issue": "1",
+		"page": "56-75",
+		"author": [
+			{
+				"literal": "杨洪升"
+			}
+		],
+		"issued": {
+			"date-parts": [["2013"]]
+		},
+		"id": "xwj.1.1:1",
+		"citation-key": "xwj.1.1:1"
+	},
+	{
+		"type": "article-journal",
+		"language": "zh-CN",
+		"title": "韩国图书馆法",
+		"container-title": "图书情报工作",
+		"volume": "52",
+		"issue": "6",
+		"page": "6-21",
+		"author": [
+			{
+				"literal": "李炳穆"
+			}
+		],
+		"issued": {
+			"date-parts": [["2008"]]
+		},
+		"id": "xwj.1.1:2",
+		"citation-key": "xwj.1.1:2"
+	},
+	{
+		"type": "article-journal",
+		"language": "zh-CN",
+		"title": "互联网药品可信交易环境中主体资质审核备案模式",
+		"container-title": "清华大学学报（自然科学版）",
+		"volume": "52",
+		"issue": "11",
+		"page": "1518-1523",
+		"author": [
+			{
+				"literal": "于潇"
+			},
+			{
+				"literal": "刘义"
+			},
+			{
+				"literal": "柴跃廷"
+			},
+			{
+				"literal": "孙宏波"
+			}
+		],
+		"issued": {
+			"date-parts": [["2012"]]
+		},
+		"id": "xwj.1.1:3",
+		"citation-key": "xwj.1.1:3"
+	},
+	{
+		"type": "article-journal",
+		"language": "en-US",
+		"title": "Carbon isotope evidence for the stepwise oxidation of the Proterozoic environment",
+		"container-title": "Nature",
+		"volume": "359",
+		"page": "605-609",
+		"ISSN": "0028-0836",
+		"author": [
+			{
+				"family": "Des Marais",
+				"given": "David J."
+			},
+			{
+				"family": "Strauss",
+				"given": "Harald"
+			},
+			{
+				"family": "Summons",
+				"given": "Roger E."
+			},
+			{
+				"family": "Hayes",
+				"given": "J. M."
+			}
+		],
+		"issued": {
+			"date-parts": [["1992", 10, 15]]
+		},
+		"id": "xwj.1.1:4",
+		"citation-key": "xwj.1.1:4"
+	},
+	{
+		"type": "article-journal",
+		"language": "en-US",
+		"title": "Technical services in 1983",
+		"container-title": "Library Resource Services",
+		"volume": "28",
+		"issue": "3",
+		"page": "205-218",
+		"author": [
+			{
+				"family": "Hewitt",
+				"given": "Joe A"
+			}
+		],
+		"issued": {
+			"date-parts": [["1984"]]
+		},
+		"id": "xwj.1.1:5",
+		"citation-key": "xwj.1.1:5"
+	},
+	{
+		"type": "article-journal",
+		"language": "en-US",
+		"title": "Phenotypic screening with oleaginous microalgae reveals modulators of lipid productivity",
+		"container-title": "ACS chemical biology",
+		"DOI": "10.1021/cb300573r",
+		"journalAbbreviation": "ACS Chem. Biol.",
+		"page": "1053-1062",
+		"volume": "8",
+		"URL": "http://pubs.acs.org/doi/ipdf/10.1021/cb300573r",
+		"author": [
+			{
+				"family": "Franz",
+				"given": "Annaliese K."
+			},
+			{
+				"family": "Danielewicz",
+				"given": "Megan A."
+			},
+			{
+				"family": "Wong",
+				"given": "Diana M."
+			},
+			{
+				"family": "Anderson",
+				"given": "Lisa A."
+			},
+			{
+				"family": "Boothe",
+				"given": "Jordan R."
+			}
+		],
+		"accessed": {
+			"date-parts": [["2014", 6, 26]]
+		},
+		"issued": {
+			"date-parts": [["2013", 3, 22]]
+		},
+		"id": "xwj.1.1:6",
+		"citation-key": "xwj.1.1:6"
+	},
+	{
+		"type": "collection",
+		"language": "zh-CN",
+		"title": "论职工教育的特点",
+		"container-title": "职工教育研究论文集",
+		"page": "90-99",
+		"publisher": "人民教育出版社",
+		"publisher-place": "北京",
+		"event-place": "北京",
+		"author": [
+			{
+				"literal": "韩吉人"
+			}
+		],
+		"editor": [
+			{
+				"literal": "中国职工教育研究会"
+			}
+		],
+		"issued": {
+			"date-parts": [["1985"]]
+		},
+		"id": "xwj.1.2:1",
+		"citation-key": "xwj.1.2:1"
+	},
+	{
+		"type": "standard",
+		"language": "zh-CN",
+		"title": "世界各国和地区名称代码",
+		"number": "GB/T 2659-1986",
+		"note": "container-title: 文献工作国家标准汇编：3\npage: 59-92",
+		"publisher": "中国标准出版社",
+		"publisher-place": "北京",
+		"author": [
+			{
+				"literal": "国家标准局信息分类编码研究所"
+			}
+		],
+		"editor": [
+			{
+				"literal": "全国文献工作标准化技术委员会"
+			}
+		],
+		"issued": {
+			"date-parts": [["1988"]]
+		},
+		"id": "xwj.1.2:2",
+		"citation-key": "xwj.1.2:2"
+	},
+	{
+		"type": "chapter",
+		"language": "zh-CN",
+		"title": "宋史卷三：本纪第三",
+		"title-short": "宋史卷三",
+		"container-title": "宋史",
+		"volume": "第1册",
+		"page": "49",
+		"publisher": "中华书局",
+		"publisher-place": "北京",
+		"issued": {
+			"date-parts": [["1977"]]
+		},
+		"id": "xwj.1.2:3",
+		"citation-key": "xwj.1.2:3"
+	},
+	{
+		"type": "paper-conference",
+		"language": "en-US",
+		"title": "Advances in holographic photoelasticity",
+		"container-title": "<span class=\"nocase\">Symposium on Applications of Holography in Mechanics</span>, August 23-25, 1971, <span class=\"nocase\">University of Southern California</span>, <span class=\"nocase\">Los Angeles, California</span>",
+		"page": "17-38",
+		"publisher": "ASME",
+		"publisher-place": "New York",
+		"author": [
+			{
+				"family": "Fourney",
+				"given": "M. E."
+			}
+		],
+		"id": "xwj.1.2:4",
+		"citation-key": "xwj.1.2:4",
+		"container-author": [
+			{
+				"literal": "American Society of Mechanical Engineers. Applied Mechanics Division"
+			}
+		],
+		"issued": {
+			"date-parts": [["1971"]]
+		}
+	},
+	{
+		"type": "book",
+		"language": "zh-CN",
+		"title": "广西自然保护区",
+		"publisher": "中国林业出版社",
+		"publisher-place": "北京",
+		"event-place": "北京",
+		"author": [
+			{
+				"literal": "广西壮族自治区林业厅"
+			}
+		],
+		"issued": {
+			"date-parts": [["1993"]]
+		},
+		"id": "xwj.1.3:1",
+		"citation-key": "xwj.1.3:1"
+	},
+	{
+		"type": "book",
+		"language": "zh-CN",
+		"title": "中国森林群落分类及其群落学特征",
+		"publisher": "科学出版社",
+		"publisher-place": "北京",
+		"author": [
+			{
+				"literal": "蒋有绪"
+			},
+			{
+				"literal": "郭泉水"
+			},
+			{
+				"literal": "马娟"
+			},
+			{
+				"literal": "others"
+			}
+		],
+		"issued": {
+			"date-parts": [["1998"]]
+		},
+		"id": "xwj.1.3:2",
+		"citation-key": "xwj.1.3:2"
+	},
+	{
+		"type": "book",
+		"language": "zh-CN",
+		"title": "报业经济与报业经营",
+		"publisher": "新华出版社",
+		"publisher-place": "北京",
+		"page": "117-121",
+		"author": [
+			{
+				"literal": "唐绪军"
+			}
+		],
+		"issued": {
+			"date-parts": [["1999"]]
+		},
+		"id": "xwj.1.3:3",
+		"citation-key": "xwj.1.3:3"
+	},
+	{
+		"type": "book",
+		"language": "zh-CN",
+		"title": "新概念物理教程:力学",
+		"publisher": "高等教育出版社",
+		"publisher-place": "北京",
+		"author": [
+			{
+				"literal": "赵凯华"
+			},
+			{
+				"literal": "罗蔚茵"
+			}
+		],
+		"issued": {
+			"date-parts": [["1995"]]
+		},
+		"id": "xwj.1.3:4",
+		"citation-key": "xwj.1.3:4"
+	},
+	{
+		"type": "book",
+		"language": "zh-CN",
+		"title": "(增补)本草备要",
+		"edition": "石印本",
+		"publisher": "同文书局",
+		"publisher-place": "上海",
+		"author": [
+			{
+				"literal": "汪昂"
+			}
+		],
+		"issued": {
+			"date-parts": [["1912"]]
+		},
+		"id": "xwj.1.3:5",
+		"citation-key": "xwj.1.3:5"
+	},
+	{
+		"type": "book",
+		"language": "zh-CN",
+		"title": "科学革命的结构：第4版",
+		"title-short": "科学革命的结构",
+		"edition": "2",
+		"publisher": "北京大学出版社",
+		"publisher-place": "北京",
+		"author": [
+			{
+				"literal": "库恩"
+			}
+		],
+		"translator": [
+			{
+				"literal": "金吾伦"
+			},
+			{
+				"literal": "胡新和"
+			}
+		],
+		"issued": {
+			"date-parts": [["2012"]]
+		},
+		"id": "xwj.1.3:6",
+		"citation-key": "xwj.1.3:6"
+	},
+	{
+		"type": "book",
+		"language": "en-US",
+		"title": "Names of persons: national usages for entry in catalogues",
+		"title-short": "Names of persons",
+		"edition": "3",
+		"publisher": "IFLA International Office for UBC",
+		"publisher-place": "London",
+		"author": [
+			{
+				"literal": "International Federation of Library Association and Institutions"
+			}
+		],
+		"issued": {
+			"date-parts": [["1977"]]
+		},
+		"id": "xwj.1.3:7",
+		"citation-key": "xwj.1.3:7"
+	},
+	{
+		"type": "paper-conference",
+		"language": "zh-CN",
+		"title": "中国农业转基因生物研发进展与安全管理",
+		"container-title": "中国国家生物安全框架实施国际合作项目研讨会论文集",
+		"page": "22-25",
+		"publisher": "中国环境科学出版社",
+		"publisher-place": "北京",
+		"author": [
+			{
+				"literal": "汪学军"
+			}
+		],
+		"editor": [
+			{
+				"literal": "国家环境保护总局生物安全管理办公室"
+			}
+		],
+		"issued": {
+			"date-parts": [["2002"]]
+		},
+		"id": "xwj.1.4:1",
+		"citation-key": "xwj.1.4:1"
+	},
+	{
+		"type": "thesis",
+		"language": "zh-CN",
+		"title": "间断动力系统的随机扰动及其在守恒律方程中的应用",
+		"publisher": "北京大学数学学院",
+		"publisher-place": "北京",
+		"author": [
+			{
+				"literal": "张志祥"
+			}
+		],
+		"issued": {
+			"date-parts": [["1998"]]
+		},
+		"id": "xwj.1.5:1",
+		"citation-key": "xwj.1.5:1"
+	},
+	{
+		"type": "article-newspaper",
+		"language": "zh-CN",
+		"title": "数字革命与竞争国际化",
+		"container-title": "中国青年报",
+		"page": "15",
+		"author": [
+			{
+				"literal": "丁文祥"
+			}
+		],
+		"issued": {
+			"date-parts": [["2000", 11, 20]]
+		},
+		"id": "xwj.1.6:1",
+		"citation-key": "xwj.1.6:1"
+	}
+]
