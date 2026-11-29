@@ -1,0 +1,171 @@
+[
+	[
+		{
+			"id": "zfdxb.3.1:1",
+			"locator": "29-48",
+			"label": "page"
+		}
+	],
+	[
+		{
+			"id": "zfdxb.3.2:1",
+			"locator": "11",
+			"label": "page"
+		}
+	],
+	[
+		{
+			"id": "zfdxb.3.3:1",
+			"locator": "50-57",
+			"label": "page"
+		}
+	],
+	[
+		{
+			"id": "zfdxb.3.3:1",
+			"locator": "50-57",
+			"label": "page"
+		}
+	],
+	[
+		{
+			"id": "zfdxb.3.3:2",
+			"locator": "30",
+			"label": "page"
+		}
+	],
+	[
+		{
+			"id": "zfdxb.3.3:2",
+			"locator": "30",
+			"label": "page"
+		}
+	],
+	[
+		{
+			"id": "zfdxb.3.3:3",
+			"locator": "3",
+			"label": "page"
+		}
+	],
+	[
+		{
+			"id": "zfdxb.3.4:1",
+			"locator": "325",
+			"label": "page"
+		}
+	],
+	[
+		{
+			"id": "zfdxb.3.4.5.1:1",
+			"locator": "前言，第1页",
+			"label": "page"
+		}
+	],
+	[
+		{
+			"id": "zfdxb.3.4.5.2:1",
+			"locator": "2",
+			"label": "page"
+		}
+	],
+	[
+		{
+			"id": "zfdxb.3.5:1"
+		}
+	],
+	[
+		{
+			"id": "zfdxb.3.6:1",
+			"locator": "3",
+			"label": "page"
+		}
+	],
+	[
+		{
+			"id": "zfdxb.3.7:1",
+			"locator": "48",
+			"label": "page"
+		}
+	],
+	[
+		{
+			"id": "zfdxb.3.7:1",
+			"locator": "48",
+			"label": "page"
+		}
+	],
+	[
+		{
+			"id": "zfdxb.3.7:2",
+			"locator": "19-28",
+			"label": "page"
+		}
+	],
+	[
+		{
+			"id": "zfdxb.3.7:2",
+			"locator": "19-28",
+			"label": "page"
+		}
+	],
+	[
+		{
+			"id": "zfdxb.3.8:1",
+			"locator": "79",
+			"label": "page"
+		}
+	],
+	[
+		{
+			"id": "zfdxb.3.8:1",
+			"locator": "79",
+			"label": "page"
+		}
+	],
+	[
+		{
+			"id": "zfdxb.3.9:1"
+		}
+	],
+	[
+		{
+			"id": "zfdxb.3.10:1",
+			"locator": "78",
+			"label": "page"
+		}
+	],
+	[
+		{
+			"id": "zfdxb.3.10:1",
+			"locator": "78",
+			"label": "page"
+		}
+	],
+	[
+		{
+			"id": "zfdxb.3.11:1"
+		}
+	],
+	[
+		{
+			"id": "zfdxb.3.12:1",
+			"locator": "53",
+			"label": "section"
+		}
+	],
+	[
+		{
+			"id": "zfdxb.3.12:2",
+			"locator": "30",
+			"label": "section"
+		}
+	],
+	[
+		{
+			"id": "zfdxb.3.12:3",
+			"locator": "25",
+			"label": "section"
+		}
+	]
+]

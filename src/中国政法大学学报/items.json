@@ -1,0 +1,331 @@
+[
+	{
+		"id": "zfdxb.3.1:1",
+		"type": "article-journal",
+		"citation-key": "zfdxb.3.1:1",
+		"language": "zh-CN",
+		"title": "中国参与国际气候治理的法律立场和策略：以气候正义为视角",
+		"author": [
+			{
+				"literal": "曹明德"
+			}
+		],
+		"container-title": "中国法学",
+		"issue": "11",
+		"issued": {
+			"date-parts": [["2016"]]
+		}
+	},
+	{
+		"id": "zfdxb.3.2:1",
+		"type": "article-newspaper",
+		"citation-key": "zfdxb.3.2:1",
+		"language": "zh-CN",
+		"title": "让个人破产，天不会塌下来",
+		"author": [
+			{
+				"literal": "陈夏红"
+			}
+		],
+		"container-title": "法制日报",
+		"issued": {
+			"date-parts": [["2017", 3, 15]]
+		}
+	},
+	{
+		"id": "zfdxb.3.3:1",
+		"type": "book",
+		"citation-key": "zfdxb.3.3:1",
+		"language": "zh-CN",
+		"title": "生态法新探",
+		"author": [
+			{
+				"literal": "曹明德"
+			}
+		],
+		"publisher": "人民出版社",
+		"publisher-place": "北京",
+		"issued": {
+			"date-parts": [["2007"]]
+		}
+	},
+	{
+		"id": "zfdxb.3.3:2",
+		"type": "book",
+		"citation-key": "zfdxb.3.3:2",
+		"language": "zh-CN",
+		"title": "环境与资源保护法",
+		"editor": [
+			{
+				"literal": "曹明德"
+			}
+		],
+		"edition": "3",
+		"publisher": "中国人民大学出版社",
+		"publisher-place": "北京",
+		"issued": {
+			"date-parts": [["2016"]]
+		}
+	},
+	{
+		"id": "zfdxb.3.3:3",
+		"type": "book",
+		"citation-key": "zfdxb.3.3:3",
+		"language": "zh-CN",
+		"title": "正义论",
+		"author": [
+			{
+				"literal": "约翰·罗尔斯"
+			}
+		],
+		"translator": [
+			{
+				"literal": "何怀宏"
+			},
+			{
+				"literal": "何包钢"
+			},
+			{
+				"literal": "廖申白"
+			}
+		],
+		"publisher": "中国社会科学出版社",
+		"publisher-place": "北京",
+		"issued": {
+			"date-parts": [["2009"]]
+		}
+	},
+	{
+		"id": "zfdxb.3.4:1",
+		"type": "chapter",
+		"citation-key": "zfdxb.3.4:1",
+		"language": "zh-CN",
+		"title": "中国小说的历史的变迁",
+		"author": [
+			{
+				"literal": "鲁迅"
+			}
+		],
+		"container-title": "鲁迅全集",
+		"volume": "第9册",
+		"publisher": "人民文学出版社",
+		"publisher-place": "北京",
+		"issued": {
+			"date-parts": [["1981"]]
+		}
+	},
+	{
+		"id": "zfdxb.3.4.5.1:1",
+		"type": "book",
+		"citation-key": "zfdxb.3.4.5.1:1",
+		"language": "zh-CN",
+		"title": "法学论文写作",
+		"author": [
+			{
+				"literal": "何海波"
+			}
+		],
+		"publisher": "北京大学出版社",
+		"publisher-place": "北京",
+		"issued": {
+			"date-parts": [["2014"]]
+		}
+	},
+	{
+		"id": "zfdxb.3.4.5.2:1",
+		"type": "chapter",
+		"citation-key": "zfdxb.3.4.5.2:1",
+		"language": "zh-CN",
+		"title": "序",
+		"author": [
+			{
+				"literal": "江平"
+			}
+		],
+		"container-author": [
+			{
+				"literal": "陈夏红"
+			}
+		],
+		"container-title": "风骨：新旧时代的政法学人",
+		"publisher": "法律出版社",
+		"publisher-place": "北京",
+		"issued": {
+			"date-parts": [["2016", 7]]
+		}
+	},
+	{
+		"id": "zfdxb.3.5:1",
+		"type": "article-journal",
+		"citation-key": "zfdxb.3.5:1",
+		"language": "en-US",
+		"title": "On the search for civil society in China",
+		"author": [
+			{
+				"family": "Chamberlain",
+				"given": "Heath B."
+			}
+		],
+		"container-title": "Modern China",
+		"volume": "19",
+		"issue": "2",
+		"page": "199-215",
+		"issued": {
+			"date-parts": [["1993", 4]]
+		}
+	},
+	{
+		"id": "zfdxb.3.6:1",
+		"type": "article-newspaper",
+		"citation-key": "zfdxb.3.6:1",
+		"language": "en-US",
+		"title": "Trump is a Chinese agent",
+		"author": [
+			{
+				"family": "Friedman",
+				"given": "Thomas L."
+			}
+		],
+		"container-title": "The New York Times",
+		"issued": {
+			"date-parts": [["2017", 3, 29]]
+		}
+	},
+	{
+		"id": "zfdxb.3.7:1",
+		"type": "book",
+		"citation-key": "zfdxb.3.7:1",
+		"language": "en-US",
+		"title": "Troubling confessions: Speaking guilt in law and literature",
+		"author": [
+			{
+				"family": "Brooks",
+				"given": "Peter"
+			}
+		],
+		"publisher": "University of Chicago Press",
+		"publisher-place": "Chicago",
+		"issued": {
+			"date-parts": [["2000"]]
+		}
+	},
+	{
+		"id": "zfdxb.3.7:2",
+		"type": "book",
+		"citation-key": "zfdxb.3.7:2",
+		"language": "en-US",
+		"title": "The arts of power: Three halls of state in Italy (1300-1600)",
+		"author": [
+			{
+				"family": "Stern",
+				"given": "Randolph"
+			},
+			{
+				"family": "Partridge",
+				"given": "Loren"
+			}
+		],
+		"publisher": "California University Press",
+		"publisher-place": "Berkeley",
+		"issued": {
+			"date-parts": [["1992"]]
+		}
+	},
+	{
+		"id": "zfdxb.3.8:1",
+		"type": "chapter",
+		"citation-key": "zfdxb.3.8:1",
+		"language": "en-US",
+		"title": "The impact of scarcity and plenty on population change in England",
+		"author": [
+			{
+				"family": "Schfield",
+				"given": "R. S."
+			}
+		],
+		"editor": [
+			{
+				"family": "Rotberg",
+				"given": "R. I."
+			},
+			{
+				"family": "Rabb",
+				"given": "T. K."
+			}
+		],
+		"container-title": "Hunger and history: The impact of changing food production and consumption pattern on society",
+		"publisher": "Cambridge University Press",
+		"publisher-place": "Cambridge",
+		"issued": {
+			"date-parts": [["1983"]]
+		}
+	},
+	{
+		"id": "zfdxb.3.9:1",
+		"type": "book",
+		"citation-key": "zfdxb.3.9:1",
+		"language": "zh-CN",
+		"title": "孟子·梁惠王下",
+		"note": "type: classic"
+	},
+	{
+		"id": "zfdxb.3.10:1",
+		"type": "thesis",
+		"citation-key": "zfdxb.3.10:1",
+		"language": "zh-CN",
+		"title": "近代中国的破产制度变迁",
+		"author": [
+			{
+				"literal": "陈夏红"
+			}
+		],
+		"genre": "硕士学位论文",
+		"publisher": "中国政法大学",
+		"issued": {
+			"date-parts": [["2009"]]
+		}
+	},
+	{
+		"id": "zfdxb.3.11:1",
+		"type": "webpage",
+		"citation-key": "zfdxb.3.11:1",
+		"language": "zh-CN",
+		"title": "〈沙盒监管〉对我国金融创新监管的启示",
+		"author": [
+			{
+				"literal": "李爱君"
+			}
+		],
+		"container-title": "互联网金融法律研究院网",
+		"URL": "http://ifls.cupl.edu.cn/info/1014/1283.htm",
+		"issued": {
+			"date-parts": [["2017", 2, 28]]
+		},
+		"accessed": {
+			"date-parts": [["2017", 3, 28]]
+		}
+	},
+	{
+		"id": "zfdxb.3.12:1",
+		"type": "legislation",
+		"citation-key": "zfdxb.3.12:1",
+		"language": "zh-CN",
+		"title": "企业破产法"
+	},
+	{
+		"id": "zfdxb.3.12:2",
+		"type": "legislation",
+		"citation-key": "zfdxb.3.12:2",
+		"language": "zh-CN",
+		"title": "企业破产法",
+		"note": "status: 1986"
+	},
+	{
+		"id": "zfdxb.3.12:3",
+		"type": "legislation",
+		"citation-key": "zfdxb.3.12:3",
+		"language": "zh-CN",
+		"title": "企业破产法",
+		"note": "status: 2016"
+	}
+]
