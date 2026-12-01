@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+<style xmlns="http://purl.org/net/xbiblio/csl" class="in-text" version="1.0" name-as-sort-order="all" sort-separator=" " demote-non-dropping-particle="sort-only" initialize-with=" " initialize-with-hyphen="false" page-range-format="expanded" default-locale="zh-CN">
+  <info>
+    <title>物理（双语）</title>
+    <id>https://zotero-chinese.com/styles/物理（双语）</id>
+    <link href="https://zotero-chinese.com/styles/物理（双语）" rel="self"/>
+    <link href="http://www.zotero.org/styles/acta-physica-sinica" rel="template"/>
+    <link href="https://wuli.iphy.ac.cn/tougaoxuzhi" rel="documentation"/>
+    <author>
+      <name>Bingkun Lu</name>
+      <uri>https://orcid.org/0009-0003-8085-4427</uri>
+    </author>
+    <category citation-format="numeric"/>
+    <category field="physics"/>
+    <issn>0379-4148</issn>
+    <summary>《物理》（Physics，中国物理学会与中国科学院物理研究所主办）投稿须知参考文献格式。按条目 `language` 字段区分：中文条目显示“等”，英文条目显示“et al.”。中文条目需将 `language` 设为 `zh-CN`，英文条目设为 `en-US`。期刊：作者. 刊名缩写, 年, 卷: 起止页；专著：作者. 书名. 出版地: 出版者, 年. 起止页；学位论文：作者. 题目. 学校 学位论文. 年；会议文集：作者. 文题. In: 文集名. 出版地: 出版者, 年. 起止页；预印本：作者. 年, arXiv: 编号。作者姓前名后、名用首字母，4 位及以上取前 3 位；正文上标方括号顺序编码。</summary>
+    <updated>2026-11-30T00:00:00+08:00</updated>
+    <rights license="http://creativecommons.org/licenses/by-sa/3.0/">This work is licensed under a Creative Commons Attribution-ShareAlike 3.0 License</rights>
+  </info>
+
+  <!-- 页码范围连接符统一用半角连字符
+       中文 locale（zh-CN）默认是 ～，英文 locale（en-US）默认是 en dash（–），
+       而《物理》要求半角连字符，因此两个 locale 都要覆盖。 -->
+  <locale>
+    <terms>
+      <term name="page-range-delimiter">-</term>
+      <term name="citation-range-delimiter">-</term>
+    </terms>
+  </locale>
+
+  <locale xml:lang="zh">
+    <terms>
+      <term name="page-range-delimiter">-</term>
+      <term name="citation-range-delimiter">-</term>
+    </terms>
+  </locale>
+
+  <locale xml:lang="en">
+    <terms>
+      <term name="page-range-delimiter">-</term>
+      <term name="citation-range-delimiter">-</term>
+    </terms>
+  </locale>
+
+  <!-- 作者：姓在前、名首字母。
+       et-al-min / et-al-use-first 必须放在 <bibliography> 上，不能在 <name> 上，
+       否则 <layout locale="en"> 分支下会失效（英文条目会列出全部作者）。 -->
+  <macro name="author">
+    <names variable="author">
+      <name name-as-sort-order="all" sort-separator=" " delimiter=", ">
+        <name-part name="family"/>
+        <name-part name="given"/>
+      </name>
+      <substitute>
+        <names variable="editor"/>
+        <text variable="title"/>
+      </substitute>
+    </names>
+  </macro>
+
+  <macro name="year">
+    <date variable="issued">
+      <date-part name="year"/>
+    </date>
+  </macro>
+
+  <!-- 期刊：作者. 刊名缩写, 年, 卷: 起止页 -->
+  <macro name="journal-layout">
+    <group delimiter=", ">
+      <group delimiter=" ">
+        <text macro="author" suffix="."/>
+        <text variable="container-title" form="short" strip-periods="false"/>
+      </group>
+      <group delimiter=": ">
+        <group delimiter=", ">
+          <text macro="year"/>
+          <text variable="volume"/>
+        </group>
+        <text variable="page"/>
+      </group>
+    </group>
+  </macro>
+
+  <!-- 专著：作者. 书名. 出版地: 出版者, 年. 页码 -->
+  <macro name="book-layout">
+    <group delimiter=". ">
+      <text macro="author"/>
+      <text variable="title"/>
+      <group delimiter=", ">
+        <group delimiter=": ">
+          <text variable="publisher-place"/>
+          <text variable="publisher"/>
+        </group>
+        <text macro="year"/>
+      </group>
+      <text variable="page"/>
+    </group>
+  </macro>
+
+  <!-- 学位论文：作者. 题目. 学校 学位论文. 年 -->
+  <macro name="thesis-layout">
+    <group delimiter=". ">
+      <text macro="author"/>
+      <text variable="title"/>
+      <group delimiter=" ">
+        <text variable="publisher"/>
+        <text variable="genre"/>
+      </group>
+      <text macro="year"/>
+      <text variable="page"/>
+    </group>
+  </macro>
+
+  <!-- 会议文集：作者. 文题. In: 文集名. 出版地: 出版者, 年. 页码 -->
+  <macro name="conference-layout">
+    <group delimiter=". ">
+      <text macro="author"/>
+      <text variable="title"/>
+      <group delimiter=" ">
+        <text value="In:"/>
+        <text variable="container-title"/>
+      </group>
+      <group delimiter=", ">
+        <group delimiter=": ">
+          <text variable="publisher-place"/>
+          <text variable="publisher"/>
+        </group>
+        <text macro="year"/>
+      </group>
+      <text variable="page"/>
+    </group>
+  </macro>
+
+  <!-- 文档类作者：无作者时不输出任何内容（不用题名顶替） -->
+  <macro name="document-author">
+    <names variable="author">
+      <name name-as-sort-order="all" sort-separator=" " delimiter=", " et-al-min="4" et-al-use-first="3">
+        <name-part name="family"/>
+        <name-part name="given"/>
+      </name>
+    </names>
+  </macro>
+
+  <!-- 文档、报告、网页、标准等：作者. 题名. URL（无 URL 时用 DOI） -->
+  <macro name="document-layout">
+    <group delimiter=". ">
+      <text macro="document-author"/>
+      <text variable="title"/>
+      <choose>
+        <if variable="URL">
+          <text variable="URL"/>
+        </if>
+        <else-if variable="DOI">
+          <text variable="DOI" prefix="https://doi.org/"/>
+        </else-if>
+      </choose>
+    </group>
+  </macro>
+
+  <!-- 预印本：作者. 年, arXiv: 编号
+       编号原样输出，样式不加任何前缀。
+       「编号(Number)」需自行填写成 arXiv:2601.00001v2 这样的完整形式。
+       若编号为空，则取「笔记(Extra)」，再退到 DOI（DOI 会自动加 arXiv: 前缀）。 -->
+  <macro name="preprint-layout">
+    <group delimiter=". ">
+      <text macro="document-author"/>
+      <group delimiter=", ">
+        <text macro="year"/>
+        <choose>
+          <if variable="number">
+            <text variable="number"/>
+          </if>
+          <else-if variable="note">
+            <text variable="note"/>
+          </else-if>
+          <else-if variable="DOI">
+            <text variable="DOI" prefix="arXiv: "/>
+          </else-if>
+        </choose>
+      </group>
+    </group>
+  </macro>
+
+  <!-- 中文条目版式：et al. 用斜体 -->
+  <macro name="entry-layout-zh">
+    <choose>
+      <if type="article-journal article-magazine article-newspaper periodical" match="any">
+        <text macro="journal-layout"/>
+      </if>
+      <else-if type="thesis" match="any">
+        <text macro="thesis-layout"/>
+      </else-if>
+      <else-if type="paper-conference speech chapter" match="any">
+        <text macro="conference-layout"/>
+      </else-if>
+      <else-if type="document report webpage post-weblog post legislation bill legal_case treaty standard patent map" match="any">
+        <text macro="document-layout"/>
+      </else-if>
+      <else-if type="article" match="any">
+        <text macro="preprint-layout"/>
+      </else-if>
+      <else>
+        <text macro="book-layout"/>
+      </else>
+    </choose>
+  </macro>
+
+  <citation collapse="citation-number">
+    <layout vertical-align="sup" delimiter="," prefix="[" suffix="]">
+      <text variable="citation-number"/>
+    </layout>
+  </citation>
+
+  <!-- et-al-min / et-al-use-first 放在这里（见上方 author macro 注释）：
+       4 位及以上作者取前 3 位，第 4 位起用 et-al term。
+       term 取值由 layout 的 locale 决定：en → “et al.”，默认（zh-CN）→ “等”。 -->
+  <bibliography entry-spacing="0" second-field-align="flush" et-al-min="4" et-al-use-first="3">
+    <!-- 英文条目：使用 en-US locale，et-al term 输出 “et al.” -->
+    <layout locale="en">
+      <text variable="citation-number" prefix="[" suffix="]"/>
+      <text macro="entry-layout-zh"/>
+    </layout>
+    <!-- 中文及其他条目：使用默认 locale（zh-CN），et-al term 输出 “等” -->
+    <layout>
+      <text variable="citation-number" prefix="[" suffix="]"/>
+      <text macro="entry-layout-zh"/>
+    </layout>
+  </bibliography>
+</style>
