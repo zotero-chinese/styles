@@ -18,9 +18,8 @@
     <rights license="http://creativecommons.org/licenses/by-sa/3.0/">This work is licensed under a Creative Commons Attribution-ShareAlike 3.0 License</rights>
   </info>
 
-  <!-- 页码范围连接符统一用半角连字符
-       中文 locale（zh-CN）默认是 ～，英文 locale（en-US）默认是 en dash（–），
-       而《物理》要求半角连字符，因此两个 locale 都要覆盖。 -->
+  <!-- 页码范围连接符统一用半角连字符，《物理》要求半角 - -->
+
   <locale>
     <terms>
       <term name="page-range-delimiter">-</term>
@@ -32,6 +31,8 @@
     <terms>
       <term name="page-range-delimiter">-</term>
       <term name="citation-range-delimiter">-</term>
+      <!-- 前导空格：输出 "王彦华 等" -->
+      <term name="et-al"> 等</term>
     </terms>
   </locale>
 
@@ -42,23 +43,16 @@
     </terms>
   </locale>
 
-  <!-- 作者：姓在前、名首字母。
-       et-al-min / et-al-use-first 必须放在 <bibliography> 上，不能在 <name> 上，
-       否则 <layout locale="en"> 分支下会失效（英文条目会列出全部作者）。
-
-       截断后 et-al 前不加逗号（《物理》体例）：
+  <!-- 作者：姓在前、名首字母，4 位及以上取前 3 位 + 斜体 et al./等
          耿涛, 闫树斌, 王彦华 等. 物理学报, 2005, 54: 5104
-         Chu S, Hollberg L, Bjorkholm J E et al. Phys. Rev. Lett., 1985, 55: 48
-       做法：<name delimiter=", " delimiter-precedes-et-al="never"> 让第 3 位作者与
-       et-al 之间只保留一个空格。
-       et-al 用斜体：<names> 上的 font-style="italic" 只作用于 et-al term，
-       不会影响 <name> 里的作者姓名。 -->
+         Chu S, Hollberg L, Bjorkholm J E et al. Phys. Rev. Lett., 1985, 55: 48 -->
   <macro name="author">
-    <names variable="author" font-style="italic">
+    <names variable="author">
       <name name-as-sort-order="all" sort-separator=" " delimiter=", " delimiter-precedes-et-al="never">
-        <name-part name="family" font-style="normal"/>
-        <name-part name="given" font-style="normal"/>
+        <name-part name="family"/>
+        <name-part name="given"/>
       </name>
+      <et-al font-style="italic"/>
       <substitute>
         <names variable="editor"/>
         <text variable="title"/>
@@ -141,11 +135,12 @@
 
   <!-- 文档类作者：无作者时不输出任何内容（不用题名顶替） -->
   <macro name="document-author">
-    <names variable="author" font-style="italic">
+    <names variable="author">
       <name name-as-sort-order="all" sort-separator=" " delimiter=", " delimiter-precedes-et-al="never" et-al-min="4" et-al-use-first="3">
-        <name-part name="family" font-style="normal"/>
-        <name-part name="given" font-style="normal"/>
+        <name-part name="family"/>
+        <name-part name="given"/>
       </name>
+      <et-al font-style="italic"/>
     </names>
   </macro>
 
@@ -166,9 +161,7 @@
   </macro>
 
   <!-- 预印本：作者. 年, arXiv: 编号
-       编号原样输出，样式不加任何前缀。
-       「编号(Number)」需自行填写成 arXiv:2601.00001v2 这样的完整形式。
-       若编号为空，则取「笔记(Extra)」，再退到 DOI（DOI 会自动加 arXiv: 前缀）。 -->
+       取「编号」字段原样输出，为空时依次退到「笔记」「DOI」 -->
   <macro name="preprint-layout">
     <group delimiter=". ">
       <text macro="document-author"/>
@@ -189,13 +182,13 @@
     </group>
   </macro>
 
-  <!-- 中文条目版式：et al. 用斜体 -->
+  <!-- 按文献类型选择版式 -->
   <macro name="entry-layout-zh">
     <choose>
       <if type="article-journal article-magazine article-newspaper periodical" match="any">
         <text macro="journal-layout"/>
       </if>
-      <else-if type="thesis" match="any">
+      <else-if type="thesis">
         <text macro="thesis-layout"/>
       </else-if>
       <else-if type="paper-conference speech chapter" match="any">
@@ -204,7 +197,7 @@
       <else-if type="document report webpage post-weblog post legislation bill legal_case treaty standard patent map" match="any">
         <text macro="document-layout"/>
       </else-if>
-      <else-if type="article" match="any">
+      <else-if type="article">
         <text macro="preprint-layout"/>
       </else-if>
       <else>
@@ -214,21 +207,22 @@
   </macro>
 
   <citation collapse="citation-number">
+    <sort>
+      <key variable="citation-number"/>
+    </sort>
     <layout vertical-align="sup" delimiter="," prefix="[" suffix="]">
       <text variable="citation-number"/>
     </layout>
   </citation>
 
-  <!-- et-al-min / et-al-use-first 放在这里（见上方 author macro 注释）：
-       4 位及以上作者取前 3 位，第 4 位起用 et-al term。
-       term 取值由 layout 的 locale 决定：en → “et al.”，默认（zh-CN）→ “等”。 -->
+  <!-- 4 位及以上作者取前 3 位；et-al term 由 layout 的 locale 决定 -->
   <bibliography entry-spacing="0" second-field-align="flush" et-al-min="4" et-al-use-first="3">
-    <!-- 英文条目：使用 en-US locale，et-al term 输出 “et al.” -->
+    <!-- 英文条目 -->
     <layout locale="en">
       <text variable="citation-number" prefix="[" suffix="]"/>
       <text macro="entry-layout-zh"/>
     </layout>
-    <!-- 中文及其他条目：使用默认 locale（zh-CN），et-al term 输出 “等” -->
+    <!-- 中文及其他条目 -->
     <layout>
       <text variable="citation-number" prefix="[" suffix="]"/>
       <text macro="entry-layout-zh"/>
