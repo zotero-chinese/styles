@@ -44,12 +44,20 @@
 
   <!-- 作者：姓在前、名首字母。
        et-al-min / et-al-use-first 必须放在 <bibliography> 上，不能在 <name> 上，
-       否则 <layout locale="en"> 分支下会失效（英文条目会列出全部作者）。 -->
+       否则 <layout locale="en"> 分支下会失效（英文条目会列出全部作者）。
+
+       截断后 et-al 前不加逗号（《物理》体例）：
+         耿涛, 闫树斌, 王彦华 等. 物理学报, 2005, 54: 5104
+         Chu S, Hollberg L, Bjorkholm J E et al. Phys. Rev. Lett., 1985, 55: 48
+       做法：<name delimiter=", " delimiter-precedes-et-al="never"> 让第 3 位作者与
+       et-al 之间只保留一个空格。
+       et-al 用斜体：<names> 上的 font-style="italic" 只作用于 et-al term，
+       不会影响 <name> 里的作者姓名。 -->
   <macro name="author">
-    <names variable="author">
-      <name name-as-sort-order="all" sort-separator=" " delimiter=", ">
-        <name-part name="family"/>
-        <name-part name="given"/>
+    <names variable="author" font-style="italic">
+      <name name-as-sort-order="all" sort-separator=" " delimiter=", " delimiter-precedes-et-al="never">
+        <name-part name="family" font-style="normal"/>
+        <name-part name="given" font-style="normal"/>
       </name>
       <substitute>
         <names variable="editor"/>
@@ -133,10 +141,10 @@
 
   <!-- 文档类作者：无作者时不输出任何内容（不用题名顶替） -->
   <macro name="document-author">
-    <names variable="author">
-      <name name-as-sort-order="all" sort-separator=" " delimiter=", " et-al-min="4" et-al-use-first="3">
-        <name-part name="family"/>
-        <name-part name="given"/>
+    <names variable="author" font-style="italic">
+      <name name-as-sort-order="all" sort-separator=" " delimiter=", " delimiter-precedes-et-al="never" et-al-min="4" et-al-use-first="3">
+        <name-part name="family" font-style="normal"/>
+        <name-part name="given" font-style="normal"/>
       </name>
     </names>
   </macro>
