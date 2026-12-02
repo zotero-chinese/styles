@@ -17,16 +17,13 @@
     <updated>2026-11-30T00:00:00+08:00</updated>
     <rights license="http://creativecommons.org/licenses/by-sa/3.0/">This work is licensed under a Creative Commons Attribution-ShareAlike 3.0 License</rights>
   </info>
-
   <!-- 页码范围连接符统一用半角连字符，《物理》要求半角 - -->
-
   <locale>
     <terms>
       <term name="page-range-delimiter">-</term>
       <term name="citation-range-delimiter">-</term>
     </terms>
   </locale>
-
   <locale xml:lang="zh">
     <terms>
       <term name="page-range-delimiter">-</term>
@@ -35,14 +32,12 @@
       <term name="et-al"> 等</term>
     </terms>
   </locale>
-
   <locale xml:lang="en">
     <terms>
       <term name="page-range-delimiter">-</term>
       <term name="citation-range-delimiter">-</term>
     </terms>
   </locale>
-
   <!-- 作者：姓在前、名首字母，4 位及以上取前 3 位 + 斜体 et al./等
          耿涛, 闫树斌, 王彦华 等. 物理学报, 2005, 54: 5104
          Chu S, Hollberg L, Bjorkholm J E et al. Phys. Rev. Lett., 1985, 55: 48 -->
@@ -59,13 +54,11 @@
       </substitute>
     </names>
   </macro>
-
   <macro name="year">
     <date variable="issued">
       <date-part name="year"/>
     </date>
   </macro>
-
   <!-- 期刊：作者. 刊名缩写, 年, 卷: 起止页 -->
   <macro name="journal-layout">
     <group delimiter=", ">
@@ -82,7 +75,6 @@
       </group>
     </group>
   </macro>
-
   <!-- 专著：作者. 书名. 出版地: 出版者, 年. 页码 -->
   <macro name="book-layout">
     <group delimiter=". ">
@@ -98,7 +90,6 @@
       <text variable="page"/>
     </group>
   </macro>
-
   <!-- 学位论文：作者. 题目. 学校 学位论文. 年 -->
   <macro name="thesis-layout">
     <group delimiter=". ">
@@ -112,7 +103,6 @@
       <text variable="page"/>
     </group>
   </macro>
-
   <!-- 会议文集：作者. 文题. In: 文集名. 出版地: 出版者, 年. 页码 -->
   <macro name="conference-layout">
     <group delimiter=". ">
@@ -132,7 +122,6 @@
       <text variable="page"/>
     </group>
   </macro>
-
   <!-- 文档类作者：无作者时不输出任何内容（不用题名顶替） -->
   <macro name="document-author">
     <names variable="author">
@@ -143,7 +132,6 @@
       <et-al font-style="italic"/>
     </names>
   </macro>
-
   <!-- 文档、报告、网页、标准等：作者. 题名. URL（无 URL 时用 DOI） -->
   <macro name="document-layout">
     <group delimiter=". ">
@@ -159,7 +147,6 @@
       </choose>
     </group>
   </macro>
-
   <!-- 预印本：作者. 年, arXiv: 编号
        取「编号」字段原样输出，为空时依次退到「笔记」「DOI」 -->
   <macro name="preprint-layout">
@@ -181,7 +168,6 @@
       </group>
     </group>
   </macro>
-
   <!-- 按文献类型选择版式 -->
   <macro name="entry-layout-zh">
     <choose>
@@ -205,7 +191,6 @@
       </else>
     </choose>
   </macro>
-
   <citation collapse="citation-number">
     <sort>
       <key variable="citation-number"/>
@@ -214,7 +199,6 @@
       <text variable="citation-number"/>
     </layout>
   </citation>
-
   <!-- 4 位及以上作者取前 3 位；et-al term 由 layout 的 locale 决定 -->
   <bibliography entry-spacing="0" second-field-align="flush" et-al-min="4" et-al-use-first="3">
     <!-- 英文条目 -->
