@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <style xmlns="http://purl.org/net/xbiblio/csl" class="in-text" version="1.0" name-as-sort-order="all" sort-separator=" " demote-non-dropping-particle="sort-only" initialize-with=" " initialize-with-hyphen="false" page-range-format="expanded" default-locale="zh-CN">
   <info>
-    <title>物理（双语）</title>
-    <id>https://zotero-chinese.com/styles/物理（双语）</id>
-    <link href="https://zotero-chinese.com/styles/物理（双语）" rel="self"/>
+    <title>物理</title>
+    <id>https://zotero-chinese.com/styles/物理</id>
+    <link href="https://zotero-chinese.com/styles/物理" rel="self"/>
     <link href="http://www.zotero.org/styles/acta-physica-sinica" rel="template"/>
     <link href="https://wuli.iphy.ac.cn/tougaoxuzhi" rel="documentation"/>
     <author>
