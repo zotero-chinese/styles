@@ -1,0 +1,427 @@
+[
+	{
+		"id": "wuli:01",
+		"type": "article-journal",
+		"container-title": "物理",
+		"DOI": "10.7693/wl20210301",
+		"ISSN": "0379-4148",
+		"issue": "3",
+		"language": "zh-CN",
+		"page": "149-154",
+		"source": "wuli.iphy.ac.cn",
+		"title": "高精度可搬运钙离子光钟",
+		"URL": "https://wuli.iphy.ac.cn/cn/article/doi/10.7693/wl20210301",
+		"volume": "50",
+		"author": [
+			{
+				"family": "黄垚",
+				"given": ""
+			},
+			{
+				"family": "管桦",
+				"given": ""
+			},
+			{
+				"family": "高克林",
+				"given": ""
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"2021"
+				]
+			]
+		}
+	},
+	{
+		"id": "wuli:02",
+		"type": "article-journal",
+		"container-title": "物理",
+		"DOI": "10.7693/wl20230603",
+		"ISSN": "0379-4148",
+		"issue": "6",
+		"language": "zh-CN",
+		"page": "394-403",
+		"source": "wuli.iphy.ac.cn",
+		"title": "无处不在的摩擦学：从宏观到单原子尺度",
+		"URL": "https://wuli.iphy.ac.cn/cn/article/doi/10.7693/wl20230603",
+		"volume": "52",
+		"author": [
+			{
+				"family": "刘坤",
+				"given": ""
+			},
+			{
+				"family": "任晓燕",
+				"given": ""
+			},
+			{
+				"family": "孟胜",
+				"given": ""
+			},
+			{
+				"family": "李顺方",
+				"given": ""
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"2023"
+				]
+			]
+		}
+	},
+	{
+		"id": "wuli:03",
+		"type": "article-journal",
+		"container-title": "物理",
+		"DOI": "10.7693/wl20240301",
+		"ISSN": "0379-4148",
+		"issue": "3",
+		"language": "zh-CN",
+		"page": "147-156",
+		"source": "wuli.iphy.ac.cn",
+		"title": "可靠性的科学探索：从经典到量子",
+		"URL": "https://wuli.iphy.ac.cn/cn/article/doi/10.7693/wl20240301",
+		"volume": "53",
+		"author": [
+			{
+				"family": "杜亦牧",
+				"given": ""
+			},
+			{
+				"family": "崔廉相",
+				"given": ""
+			},
+			{
+				"family": "关雪飞",
+				"given": ""
+			},
+			{
+				"family": "孙昌璞",
+				"given": ""
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"2024"
+				]
+			]
+		}
+	},
+	{
+		"id": "wuli:04",
+		"type": "article-journal",
+		"container-title": "物理",
+		"DOI": "10.7693/wl20210307",
+		"ISSN": "0379-4148",
+		"issue": "3",
+		"language": "zh-CN",
+		"page": "177-181",
+		"source": "wuli.iphy.ac.cn",
+		"title": "量子体系的相空间规范变换",
+		"URL": "https://wuli.iphy.ac.cn/cn/article/doi/10.7693/wl20210307",
+		"volume": "50",
+		"author": [
+			{
+				"family": "汪克林",
+				"given": ""
+			},
+			{
+				"family": "高先龙",
+				"given": ""
+			},
+			{
+				"family": "曹则贤",
+				"given": ""
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"2021"
+				]
+			]
+		}
+	},
+	{
+		"id": "wuli:05",
+		"type": "article-journal",
+		"container-title": "物理",
+		"DOI": "10.7693/wl20230601",
+		"ISSN": "0379-4148",
+		"issue": "6",
+		"language": "zh-CN",
+		"page": "371-380",
+		"source": "wuli.iphy.ac.cn",
+		"title": "原子制造：物质科学的未来技术",
+		"URL": "https://wuli.iphy.ac.cn/cn/article/doi/10.7693/wl20230601",
+		"volume": "52",
+		"author": [
+			{
+				"family": "宋凤麒",
+				"given": ""
+			},
+			{
+				"family": "戴庆",
+				"given": ""
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"2023"
+				]
+			]
+		}
+	},
+	{
+		"id": "wuli:06",
+		"type": "article-journal",
+		"container-title": "Physical Review Letters",
+		"DOI": "10.1103/PhysRevLett.55.48",
+		"ISSN": "0031-9007",
+		"issue": "1",
+		"journalAbbreviation": "Phys. Rev. Lett.",
+		"language": "en-US",
+		"page": "48-51",
+		"source": "APS",
+		"title": "Three-Dimensional Viscous Confinement and Cooling of Atoms by Resonance Radiation Pressure",
+		"URL": "https://link.aps.org/doi/10.1103/PhysRevLett.55.48",
+		"volume": "55",
+		"author": [
+			{
+				"family": "Chu",
+				"given": "Steven"
+			},
+			{
+				"family": "Hollberg",
+				"given": "Leo"
+			},
+			{
+				"family": "Bjorkholm",
+				"given": "John E."
+			},
+			{
+				"family": "Cable",
+				"given": "Alex"
+			},
+			{
+				"family": "Ashkin",
+				"given": "Arthur"
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"1985",
+					7,
+					1
+				]
+			]
+		}
+	},
+	{
+		"id": "wuli:07",
+		"type": "article-journal",
+		"container-title": "Physical Review Letters",
+		"DOI": "10.1103/PhysRevLett.126.153201",
+		"ISSN": "0031-9007",
+		"issue": "15",
+		"journalAbbreviation": "Phys. Rev. Lett.",
+		"language": "en-US",
+		"page": "153201",
+		"source": "APS",
+		"title": "Quantum Logic and Entanglement in a Triangular Ion-Trap Cell",
+		"URL": "https://link.aps.org/doi/10.1103/PhysRevLett.126.153201",
+		"volume": "126",
+		"author": [
+			{
+				"family": "Olsen",
+				"given": "M. K."
+			},
+			{
+				"family": "Zhang",
+				"given": "Y."
+			},
+			{
+				"family": "Brasa",
+				"given": "K."
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"2021"
+				]
+			]
+		}
+	},
+	{
+		"id": "wuli:08",
+		"type": "book",
+		"event-place": "北京",
+		"ISBN": "978-7-04-012738-6",
+		"language": "zh-CN",
+		"note": "page: 341",
+		"number-of-pages": "639",
+		"publisher": "高等教育出版社",
+		"publisher-place": "北京",
+		"source": "Google Books",
+		"title": "凝聚态物理学",
+		"volume": "上卷",
+		"author": [
+			{
+				"family": "冯端",
+				"given": ""
+			},
+			{
+				"family": "金国钧",
+				"given": ""
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"2003"
+				]
+			]
+		}
+	},
+	{
+		"id": "wuli:09",
+		"type": "thesis",
+		"event-place": "北京",
+		"genre": "博士学位论文",
+		"language": "zh-CN",
+		"publisher": "北京大学",
+		"publisher-place": "北京",
+		"title": "论文题目",
+		"author": [
+			{
+				"literal": "杨凯华"
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"2001"
+				]
+			]
+		}
+	},
+	{
+		"id": "wuli:10",
+		"type": "chapter",
+		"container-title": "Collection in Sensory Physiology",
+		"event-place": "Berlin",
+		"language": "en-US",
+		"page": "13-20",
+		"publisher": "Springer-Verlag",
+		"publisher-place": "Berlin",
+		"title": "Title",
+		"author": [
+			{
+				"family": "Hardie",
+				"given": "R. C."
+			},
+			{
+				"family": "Smith",
+				"given": "F."
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"1983"
+				]
+			]
+		}
+	},
+	{
+		"id": "wuli:11",
+		"type": "paper-conference",
+		"container-title": "Proceedings of the 14th International Symposium on Plasma Chemistry",
+		"event-place": "Prague, Czech Republic",
+		"language": "en-US",
+		"note": "event-date: 1999-08-02/1999-08-06",
+		"page": "1099-1106",
+		"publisher-place": "Prague, Czech Republic",
+		"title": "Title",
+		"author": [
+			{
+				"family": "Tabbal",
+				"given": "A. M."
+			},
+			{
+				"family": "Mérel",
+				"given": "P."
+			},
+			{
+				"family": "Chaker",
+				"given": "M."
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"1999"
+				]
+			]
+		}
+	},
+	{
+		"id": "wuli:12",
+		"type": "article",
+		"language": "en-US",
+		"note": "arXiv:0809.0872 [hep-ex, physics:hep-ph]",
+		"number": "arXiv:0809.0872v1",
+		"publisher": "arXiv",
+		"source": "arXiv.org",
+		"title": "A method to measure cos(2beta) using time-dependent dalitz plot analysis of B0 -> D_CP pi+ pi-",
+		"URL": "http://arxiv.org/abs/0809.0872v1",
+		"author": [
+			{
+				"family": "Latham",
+				"given": "Thomas"
+			},
+			{
+				"family": "Gershon",
+				"given": "Tim"
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"2008",
+					9,
+					4
+				]
+			]
+		}
+	},
+	{
+		"id": "wuli:13",
+		"type": "webpage",
+		"container-title": "Computing Sciences Research",
+		"language": "en-US",
+		"title": "High-precision software directory",
+		"URL": "https://crd.lbl.gov/~dhbailey/mpdist/",
+		"author": [
+			{
+				"family": "Bailey",
+				"given": "David H."
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"2010"
+				]
+			]
+		}
+	}
+]
