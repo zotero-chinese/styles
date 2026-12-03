@@ -43,10 +43,7 @@
          Chu S, Hollberg L, Bjorkholm J E et al. Phys. Rev. Lett., 1985, 55: 48 -->
   <macro name="author">
     <names variable="author">
-      <name name-as-sort-order="all" sort-separator=" " delimiter=", " delimiter-precedes-et-al="never">
-        <name-part name="family"/>
-        <name-part name="given"/>
-      </name>
+      <name name-as-sort-order="all" sort-separator=" " delimiter=", " delimiter-precedes-et-al="never"/>
       <et-al font-style="italic"/>
       <substitute>
         <names variable="editor"/>
@@ -125,10 +122,7 @@
   <!-- 文档类作者：无作者时不输出任何内容（不用题名顶替） -->
   <macro name="document-author">
     <names variable="author">
-      <name name-as-sort-order="all" sort-separator=" " delimiter=", " delimiter-precedes-et-al="never" et-al-min="4" et-al-use-first="3">
-        <name-part name="family"/>
-        <name-part name="given"/>
-      </name>
+      <name name-as-sort-order="all" sort-separator=" " delimiter=", " delimiter-precedes-et-al="never" et-al-min="4" et-al-use-first="3"/>
       <et-al font-style="italic"/>
     </names>
   </macro>
@@ -177,10 +171,10 @@
       <else-if type="thesis">
         <text macro="thesis-layout"/>
       </else-if>
-      <else-if type="paper-conference speech chapter" match="any">
+      <else-if type="chapter paper-conference speech" match="any">
         <text macro="conference-layout"/>
       </else-if>
-      <else-if type="document report webpage post-weblog post legislation bill legal_case treaty standard patent map" match="any">
+      <else-if type="bill document legal_case legislation map patent post post-weblog report standard treaty webpage" match="any">
         <text macro="document-layout"/>
       </else-if>
       <else-if type="article">
