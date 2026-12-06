@@ -101,7 +101,7 @@ pnpm run preview "src/会计研究/会计研究.csl"
 
 感谢所有贡献者！
 
-[![contributors](https://contrib.rocks/image?repo=zotero-chinese/styles)](https://github.com/zotero-chinese/styles/graphs/contributors)
+[![contributors](https://zotero-chinese.com/community/contributors/zotero-chinese_styles.svg)](https://github.com/zotero-chinese/styles/graphs/contributors)
 
 ## 更多 Zotero 使用教程及技巧
 
