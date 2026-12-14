@@ -1,0 +1,315 @@
+[
+	[
+		{
+			"id": "zh-book",
+			"label": "page",
+			"locator": "50"
+		}
+	],
+	[
+		{
+			"id": "ja-book",
+			"label": "page",
+			"locator": "20"
+		}
+	],
+	[
+		{
+			"id": "en-book",
+			"label": "page",
+			"locator": "32-50"
+		}
+	],
+	[
+		{
+			"id": "zh-journal",
+			"label": "page",
+			"locator": "79-95"
+		}
+	],
+	[
+		{
+			"id": "ja-journal",
+			"label": "page",
+			"locator": "100"
+		}
+	],
+	[
+		{
+			"id": "en-journal",
+			"label": "page",
+			"locator": "35-40"
+		}
+	],
+	[
+		{
+			"id": "zh-thesis",
+			"label": "page",
+			"locator": "50"
+		}
+	],
+	[
+		{
+			"id": "ja-thesis"
+		}
+	],
+	[
+		{
+			"id": "en-thesis",
+			"label": "page",
+			"locator": "21-50"
+		}
+	],
+	[
+		{
+			"id": "zh-chapter",
+			"label": "page",
+			"locator": "50"
+		}
+	],
+	[
+		{
+			"id": "ja-chapter",
+			"label": "page",
+			"locator": "474-746"
+		}
+	],
+	[
+		{
+			"id": "en-chapter",
+			"label": "page",
+			"locator": "216-220"
+		}
+	],
+	[
+		{
+			"id": "zh-conf"
+		}
+	],
+	[
+		{
+			"id": "en-conf"
+		}
+	],
+	[
+		{
+			"id": "classic-1",
+			"label": "page",
+			"locator": "2 上"
+		}
+	],
+	[
+		{
+			"id": "classic-2",
+			"label": "page",
+			"locator": "2968"
+		}
+	],
+	[
+		{
+			"id": "classic-3",
+			"label": "page",
+			"locator": "40"
+		}
+	],
+	[
+		{
+			"id": "zh-news",
+			"label": "page",
+			"locator": "2"
+		}
+	],
+	[
+		{
+			"id": "en-news",
+			"label": "page",
+			"locator": "4"
+		}
+	],
+	[
+		{
+			"id": "archive-3"
+		}
+	],
+	[
+		{
+			"id": "zh-article-ch",
+			"label": "page",
+			"locator": "151"
+		}
+	],
+	[
+		{
+			"id": "zh-article-ch",
+			"label": "page",
+			"locator": "153"
+		}
+	],
+	[
+		{
+			"id": "zh-journal-short",
+			"label": "page",
+			"locator": "28"
+		}
+	],
+	[
+		{
+			"id": "zh-journal-short",
+			"label": "page",
+			"locator": "30"
+		}
+	],
+	[
+		{
+			"id": "en-zarrow",
+			"label": "page",
+			"locator": "232"
+		}
+	],
+	[
+		{
+			"id": "en-zarrow",
+			"label": "page",
+			"locator": "235"
+		}
+	],
+	[
+		{
+			"id": "web-news"
+		}
+	],
+	[
+		{
+			"id": "prc-journal",
+			"label": "page",
+			"locator": "5"
+		}
+	],
+	[
+		{
+			"id": "tw-issue-only",
+			"label": "page",
+			"locator": "195"
+		}
+	],
+	[
+		{
+			"id": "zh-book-translated",
+			"label": "page",
+			"locator": "7"
+		}
+	],
+	[
+		{
+			"id": "zh-book-nodate"
+		}
+	],
+	[
+		{
+			"id": "zh-book-roc"
+		}
+	],
+	[
+		{
+			"id": "zh-book-ed",
+			"label": "page",
+			"locator": "12"
+		}
+	],
+	[
+		{
+			"id": "zh-book",
+			"label": "page",
+			"locator": "51"
+		},
+		{
+			"id": "zh-journal",
+			"label": "page",
+			"locator": "80"
+		}
+	],
+	[
+		{
+			"id": "en-slater",
+			"label": "page",
+			"locator": "21-31"
+		}
+	],
+	[
+		{
+			"id": "en-appadurai",
+			"label": "page",
+			"locator": "25"
+		}
+	],
+	[
+		{
+			"id": "en-two",
+			"label": "page",
+			"locator": "5-8"
+		}
+	],
+	[
+		{
+			"id": "en-three",
+			"label": "page",
+			"locator": "5"
+		}
+	],
+	[
+		{
+			"id": "en-metzger",
+			"label": "page",
+			"locator": "31"
+		}
+	],
+	[
+		{
+			"id": "en-metzger",
+			"label": "page",
+			"locator": "32"
+		}
+	],
+	[
+		{
+			"id": "en-iggers",
+			"label": "page",
+			"locator": "20"
+		}
+	],
+	[
+		{
+			"id": "en-iggers",
+			"label": "page",
+			"locator": "25"
+		}
+	],
+	[
+		{
+			"id": "en-mcmahon",
+			"label": "page",
+			"locator": "54"
+		}
+	],
+	[
+		{
+			"id": "en-mcmahon",
+			"label": "page",
+			"locator": "56"
+		}
+	],
+	[
+		{
+			"id": "en-cahill",
+			"label": "page",
+			"locator": "246-292"
+		}
+	],
+	[
+		{
+			"id": "en-cahill",
+			"label": "page",
+			"locator": "250"
+		}
+	]
+]

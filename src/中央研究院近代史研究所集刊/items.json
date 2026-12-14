@@ -1,0 +1,721 @@
+[
+	{
+		"id": "zh-book",
+		"type": "book",
+		"language": "zh-TW",
+		"title": "近代中國史綱",
+		"author": [
+			{
+				"literal": "郭廷以"
+			}
+		],
+		"publisher": "中文大學出版社",
+		"publisher-place": "香港",
+		"issued": {
+			"date-parts": [[1982]]
+		}
+	},
+	{
+		"id": "ja-book",
+		"type": "book",
+		"language": "ja",
+		"title": "北一輝の昭和史",
+		"author": [
+			{
+				"literal": "松本健一"
+			}
+		],
+		"publisher": "第三文明社",
+		"publisher-place": "東京",
+		"issued": {
+			"date-parts": [[1985]]
+		}
+	},
+	{
+		"id": "en-book",
+		"type": "book",
+		"language": "en-US",
+		"title": "The Making of the Republican Citizen: Political Ceremonies and Symbols in China, 1911-1929",
+		"author": [
+			{
+				"family": "Harrison",
+				"given": "Henrietta"
+			}
+		],
+		"publisher": "Oxford University Press",
+		"publisher-place": "Oxford",
+		"issued": {
+			"date-parts": [[2000]]
+		}
+	},
+	{
+		"id": "zh-journal",
+		"type": "article-journal",
+		"language": "zh-TW",
+		"title": "史學的方法、技術和危機",
+		"author": [
+			{
+				"literal": "劉子健"
+			}
+		],
+		"container-title": "新史學",
+		"volume": "1",
+		"issue": "1",
+		"page": "79-95",
+		"issued": {
+			"date-parts": [[1990, 3]]
+		}
+	},
+	{
+		"id": "ja-journal",
+		"type": "article-journal",
+		"language": "ja",
+		"title": "朱子「神鬼論」の言說的構成──儒家的言說の比較研究序論",
+		"author": [
+			{
+				"literal": "子安宣邦"
+			}
+		],
+		"container-title": "思想",
+		"issue": "792",
+		"page": "100",
+		"issued": {
+			"date-parts": [[1990]]
+		}
+	},
+	{
+		"id": "en-journal",
+		"type": "article-journal",
+		"language": "en-US",
+		"title": "Policy for Security and Peace",
+		"author": [
+			{
+				"family": "Dulles",
+				"given": "John Foster"
+			}
+		],
+		"container-title": "Foreign Affairs",
+		"volume": "32",
+		"issue": "3",
+		"page": "35-40",
+		"issued": {
+			"date-parts": [[1954, 4]]
+		}
+	},
+	{
+		"id": "zh-thesis",
+		"type": "thesis",
+		"language": "zh-TW",
+		"title": "近代中國「民主想像」的興起（1837-1895）",
+		"author": [
+			{
+				"literal": "潘光哲"
+			}
+		],
+		"publisher": "國立臺灣大學歷史學系",
+		"publisher-place": "臺北",
+		"genre": "博士論文",
+		"issued": {
+			"date-parts": [[2000, 6]]
+		}
+	},
+	{
+		"id": "ja-thesis",
+		"type": "thesis",
+		"language": "ja",
+		"title": "魯迅文學の形成と日中露三國の近代化",
+		"author": [
+			{
+				"literal": "藤井省三"
+			}
+		],
+		"publisher": "東京大學中國文學研究所",
+		"publisher-place": "東京",
+		"genre": "博士論文",
+		"issued": {
+			"date-parts": [[1991]]
+		}
+	},
+	{
+		"id": "en-thesis",
+		"type": "thesis",
+		"language": "en-US",
+		"title": "The Therapeutic Tug of War: The Imperial Physician-patient Relationship in the Era of Empress Dowager Cixi (1874-1908)",
+		"author": [
+			{
+				"literal": "Chang Che-chia"
+			}
+		],
+		"publisher": "University of Pennsylvania",
+		"genre": "Ph.D. dissertation",
+		"issued": {
+			"date-parts": [[1998]]
+		}
+	},
+	{
+		"id": "zh-chapter",
+		"type": "chapter",
+		"language": "zh-TW",
+		"title": "戰爭與婦女：從李青萍漢奸審判看抗戰前後的兩性關係",
+		"author": [
+			{
+				"literal": "羅久蓉"
+			}
+		],
+		"container-title": "無聲之聲：近代中國與國家（1600-1950）",
+		"editor": [
+			{
+				"literal": "呂芳上"
+			}
+		],
+		"publisher": "中央研究院近代史研究所",
+		"publisher-place": "臺北",
+		"issued": {
+			"date-parts": [[2003]]
+		},
+		"page": "50"
+	},
+	{
+		"id": "ja-chapter",
+		"type": "chapter",
+		"language": "ja",
+		"title": "日本における『紅樓夢』の流行──幕末から現代までの書誌的描述",
+		"author": [
+			{
+				"literal": "伊藤漱平"
+			}
+		],
+		"container-title": "中國文學の比較文學的研究",
+		"editor": [
+			{
+				"literal": "古田敬一"
+			}
+		],
+		"publisher": "汲古書院",
+		"publisher-place": "東京",
+		"issued": {
+			"date-parts": [[1986]]
+		},
+		"page": "474-746"
+	},
+	{
+		"id": "en-chapter",
+		"type": "chapter",
+		"language": "en-US",
+		"title": "‘Slavery,’ Citizenship, and Gender in Late Qing China’s Global Context",
+		"author": [
+			{
+				"family": "Karl",
+				"given": "Rebecca E."
+			}
+		],
+		"container-title": "Rethinking the 1898 Reform Period: Political and Cultural Change in Late Qing China",
+		"editor": [
+			{
+				"family": "Karl",
+				"given": "Rebecca E."
+			},
+			{
+				"family": "Zarrow",
+				"given": "Peter"
+			}
+		],
+		"publisher": "Harvard University Press",
+		"publisher-place": "Cambridge, Mass.",
+		"issued": {
+			"date-parts": [[2002]]
+		},
+		"page": "216-220"
+	},
+	{
+		"id": "zh-conf",
+		"type": "paper-conference",
+		"language": "zh-TW",
+		"title": "政權移轉與菁英絕續：臺日貿易中的政商關係，1950-1961",
+		"author": [
+			{
+				"literal": "林滿紅"
+			}
+		],
+		"event-title": "1950 年代的海峽兩岸國際學術討論會",
+		"event-place": "臺北",
+		"publisher": "中央研究院近代史研究所",
+		"issued": {
+			"date-parts": [
+				[2001, 12, 13],
+				[2001, 12, 14]
+			]
+		}
+	},
+	{
+		"id": "en-conf",
+		"type": "paper-conference",
+		"language": "en-US",
+		"title": "The Relationship Between Women and Children in Early Modern China",
+		"author": [
+			{
+				"literal": "Hsiung Ping-chen"
+			}
+		],
+		"event-title": "the Seventh Annual Convention of National Women’s Studies Association",
+		"event-place": "Seattle",
+		"issued": {
+			"date-parts": [
+				[1985, 6, 1],
+				[1985, 6, 3]
+			]
+		}
+	},
+	{
+		"id": "classic-1",
+		"type": "classic",
+		"language": "zh-TW",
+		"title": "尚書辨解",
+		"author": [
+			{
+				"literal": "〔明〕郝敬"
+			}
+		],
+		"publisher": "藝文印書館",
+		"publisher-place": "臺北",
+		"edition": "《百部叢書集成》影印《湖北叢書》本",
+		"volume": "3",
+		"issued": {
+			"date-parts": [[1969]]
+		}
+	},
+	{
+		"id": "classic-2",
+		"type": "classic",
+		"language": "zh-TW",
+		"title": "本草綱目",
+		"author": [
+			{
+				"literal": "〔明〕李時珍"
+			}
+		],
+		"publisher": "人民衛生出版社點校本",
+		"publisher-place": "北京",
+		"issued": {
+			"date-parts": [[1982]]
+		},
+		"section": "人部．人肉",
+		"volume": "52"
+	},
+	{
+		"id": "classic-3",
+		"type": "classic",
+		"language": "zh-TW",
+		"title": "老子周易王弼注校釋",
+		"author": [
+			{
+				"literal": "〔晉〕王弼"
+			}
+		],
+		"editor": [
+			{
+				"literal": "樓宇烈"
+			}
+		],
+		"publisher": "華正書局",
+		"publisher-place": "臺北",
+		"issued": {
+			"date-parts": [[1983]]
+		},
+		"volume": "上編"
+	},
+	{
+		"id": "zh-news",
+		"type": "article-newspaper",
+		"language": "zh-TW",
+		"title": "對國是會議之正論",
+		"author": [
+			{
+				"literal": "彭素民"
+			}
+		],
+		"container-title": "民國日報",
+		"issued": {
+			"date-parts": [[1922, 3, 4]]
+		}
+	},
+	{
+		"id": "en-news",
+		"type": "article-newspaper",
+		"language": "en-US",
+		"title": "Nativity Signals Deep Roots for Christianity in China",
+		"author": [
+			{
+				"family": "Lev",
+				"given": "Michael A."
+			}
+		],
+		"container-title": "Chicago Tribune",
+		"publisher-place": "Chicago",
+		"section": "1",
+		"issued": {
+			"date-parts": [[2001, 3, 18]]
+		}
+	},
+	{
+		"id": "archive-3",
+		"type": "manuscript",
+		"language": "zh-TW",
+		"title": "戰時生產局公函密渝材字第 0083 號",
+		"container-title": "工礦調整歸併及接收前工礦調整處投資事業總案",
+		"collection-title": "經濟部",
+		"archive": "中央研究院近代史研究所檔案館",
+		"archive_location": "18-26-08-001-04",
+		"issued": {
+			"date-parts": [[1945, 2, 14]]
+		}
+	},
+	{
+		"id": "zh-article-ch",
+		"type": "chapter",
+		"language": "zh-TW",
+		"title": "蓮花色尼出家姻緣跋",
+		"author": [
+			{
+				"literal": "陳寅恪"
+			}
+		],
+		"container-title": "寒柳堂集",
+		"publisher": "古籍出版社",
+		"publisher-place": "上海",
+		"issued": {
+			"date-parts": [[1980]]
+		}
+	},
+	{
+		"id": "zh-journal-short",
+		"type": "article-journal",
+		"language": "zh-TW",
+		"title": "怎樣使用女傭",
+		"author": [
+			{
+				"literal": "錢亞雨"
+			}
+		],
+		"container-title": "婦女雜誌",
+		"volume": "13",
+		"issue": "9",
+		"page": "28",
+		"issued": {
+			"date-parts": [[1927, 9]]
+		}
+	},
+	{
+		"id": "en-zarrow",
+		"type": "chapter",
+		"language": "en-US",
+		"title": "Liang Qichao and the Notion of Civil Society in Republican China",
+		"author": [
+			{
+				"family": "Zarrow",
+				"given": "Peter"
+			}
+		],
+		"container-title": "Imagining the People: Chinese Intellectuals and the Concept of Citizenship, 1890-1920",
+		"editor": [
+			{
+				"family": "Fogel",
+				"given": "Joshua A."
+			},
+			{
+				"family": "Zarrow",
+				"given": "Peter"
+			}
+		],
+		"publisher": "M. E. Sharpe",
+		"publisher-place": "Armonk",
+		"issued": {
+			"date-parts": [[1997]]
+		}
+	},
+	{
+		"id": "web-news",
+		"type": "article-newspaper",
+		"language": "zh-TW",
+		"title": "蔣副院長昨日離貢返台・登機前發表談話・對此行深表快慰・盼望越方人士前往寶島訪問",
+		"container-title": "亞洲日報",
+		"publisher": "中央日報全文影像資料庫",
+		"URL": "http://enews.db.sinica.edu.tw/ttscgi",
+		"accessed": {
+			"date-parts": [[2011, 10, 16]]
+		},
+		"issued": {
+			"date-parts": [[1970, 5, 15]]
+		}
+	},
+	{
+		"id": "prc-journal",
+		"type": "article-journal",
+		"language": "zh-CN",
+		"title": "示例論文",
+		"author": [
+			{
+				"literal": "某某"
+			}
+		],
+		"container-title": "歷史研究",
+		"issue": "3",
+		"page": "1-20",
+		"issued": {
+			"date-parts": [[2004]]
+		}
+	},
+	{
+		"id": "tw-issue-only",
+		"type": "article-journal",
+		"language": "zh-TW",
+		"title": "示例論文二",
+		"author": [
+			{
+				"literal": "某某"
+			}
+		],
+		"container-title": "中央研究院近代史研究所集刊",
+		"issue": "72",
+		"page": "193-202",
+		"issued": {
+			"date-parts": [[2011, 6]]
+		}
+	},
+	{
+		"id": "zh-book-translated",
+		"type": "book",
+		"language": "zh-TW",
+		"title": "示例譯本",
+		"author": [
+			{
+				"literal": "原作者"
+			}
+		],
+		"translator": [
+			{
+				"literal": "譯者"
+			}
+		],
+		"publisher": "示例出版社",
+		"publisher-place": "臺北",
+		"issued": {
+			"date-parts": [[2010]]
+		}
+	},
+	{
+		"id": "zh-book-nodate",
+		"type": "book",
+		"language": "zh-TW",
+		"title": "未詳出版年之書",
+		"author": [
+			{
+				"literal": "某人"
+			}
+		],
+		"publisher": "示例出版社",
+		"publisher-place": "臺北"
+	},
+	{
+		"id": "zh-book-roc",
+		"type": "book",
+		"language": "zh-TW",
+		"title": "民國紀年之書",
+		"author": [
+			{
+				"literal": "某人"
+			}
+		],
+		"publisher": "示例出版社",
+		"publisher-place": "南京",
+		"issued": {
+			"literal": "民國三十六年"
+		}
+	},
+	{
+		"id": "zh-book-ed",
+		"type": "book",
+		"language": "zh-TW",
+		"title": "編輯專書",
+		"editor": [
+			{
+				"literal": "王汎森"
+			},
+			{
+				"literal": "潘光哲"
+			},
+			{
+				"literal": "吳政上"
+			}
+		],
+		"publisher": "中央研究院歷史語言研究所",
+		"publisher-place": "臺北",
+		"issued": {
+			"date-parts": [[2011, 10]]
+		},
+		"volume": "3"
+	},
+	{
+		"id": "en-slater",
+		"type": "book",
+		"language": "en-US",
+		"title": "Consumer Culture and Modernity",
+		"author": [
+			{
+				"family": "Slater",
+				"given": "Don"
+			}
+		],
+		"publisher": "Polity Press",
+		"publisher-place": "Cambridge",
+		"issued": {
+			"date-parts": [[1997]]
+		}
+	},
+	{
+		"id": "en-appadurai",
+		"type": "book",
+		"language": "en-US",
+		"title": "The Social Life of Things: Commodities in Cultural Perspective",
+		"editor": [
+			{
+				"family": "Appadurai",
+				"given": "Arjun"
+			}
+		],
+		"publisher": "Cambridge University Press",
+		"publisher-place": "Cambridge",
+		"issued": {
+			"date-parts": [[1986]]
+		}
+	},
+	{
+		"id": "en-two",
+		"type": "book",
+		"language": "en-US",
+		"title": "Book Name",
+		"author": [
+			{
+				"family": "Chang",
+				"given": "Li"
+			},
+			{
+				"family": "Chen",
+				"given": "Yung-fa"
+			}
+		],
+		"publisher": "Publisher",
+		"publisher-place": "Place",
+		"issued": {
+			"date-parts": [[2003]]
+		}
+	},
+	{
+		"id": "en-three",
+		"type": "book",
+		"language": "en-US",
+		"title": "Book Name",
+		"author": [
+			{
+				"family": "Chang",
+				"given": "Li"
+			},
+			{
+				"family": "Chen",
+				"given": "Yung-fa"
+			},
+			{
+				"family": "Chang",
+				"given": "Su-Ya"
+			}
+		],
+		"publisher": "Publisher",
+		"publisher-place": "Place",
+		"issued": {
+			"date-parts": [[2003]]
+		}
+	},
+	{
+		"id": "en-metzger",
+		"type": "article-journal",
+		"language": "en-US",
+		"title": "Western Philosophy on the Defensive",
+		"author": [
+			{
+				"family": "Metzger",
+				"given": "Thomas A."
+			}
+		],
+		"container-title": "Philosophy Now",
+		"volume": "26",
+		"page": "30-32",
+		"issued": {
+			"date-parts": [[2000, 4]]
+		}
+	},
+	{
+		"id": "en-iggers",
+		"type": "article-journal",
+		"language": "en-US",
+		"title": "The Image of Ranke in American and German Historical Thought",
+		"author": [
+			{
+				"family": "Iggers",
+				"given": "Georg G."
+			}
+		],
+		"container-title": "History and Theory",
+		"volume": "2",
+		"issue": "1",
+		"page": "17-40",
+		"issued": {
+			"date-parts": [[1962]]
+		}
+	},
+	{
+		"id": "en-mcmahon",
+		"type": "thesis",
+		"language": "en-US",
+		"title": "Restoring the Garden: Yan Ruyi and the Civilizing of China’s Internal Frontiers, 1795-1805",
+		"author": [
+			{
+				"family": "McMahon",
+				"given": "Daniel"
+			}
+		],
+		"publisher": "University of California, Davis",
+		"genre": "Ph.D. dissertation",
+		"issued": {
+			"date-parts": [[1999]]
+		}
+	},
+	{
+		"id": "en-cahill",
+		"type": "chapter",
+		"language": "en-US",
+		"title": "Huang Shang Paintings as Pilgrimage Pictures",
+		"author": [
+			{
+				"family": "Cahill",
+				"given": "James"
+			}
+		],
+		"container-title": "Pilgrims and Sacred Sites in China",
+		"editor": [
+			{
+				"family": "Naquin",
+				"given": "Susan"
+			},
+			{
+				"family": "Yü",
+				"given": "Chün-fang"
+			}
+		],
+		"publisher": "University of California Press",
+		"publisher-place": "Berkeley",
+		"issued": {
+			"date-parts": [[1992]]
+		},
+		"page": "246-292"
+	}
+]
