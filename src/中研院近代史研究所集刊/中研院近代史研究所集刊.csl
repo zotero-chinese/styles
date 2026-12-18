@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <style xmlns="http://purl.org/net/xbiblio/csl" class="note" version="1.0" initialize="false" initialize-with=". " page-range-format="expanded" default-locale="en-US">
   <info>
-    <title>中央研究院近代史研究所集刊</title>
-    <id>https://zotero-chinese.com/styles/中央研究院近代史研究所集刊</id>
-    <link href="https://zotero-chinese.com/styles/中央研究院近代史研究所集刊" rel="self"/>
+    <title>中研院近代史研究所集刊</title>
+    <id>https://zotero-chinese.com/styles/中研院近代史研究所集刊</id>
+    <link href="https://zotero-chinese.com/styles/中研院近代史研究所集刊" rel="self"/>
     <link href="https://www.mh.sinica.edu.tw/PGPubBulletinSubmission.aspx" rel="documentation"/>
     <link href="https://www.mh.sinica.edu.tw/file/Bulletin_Format.pdf" rel="documentation"/>
     <author>
@@ -12,7 +12,7 @@
     </author>
     <category citation-format="note"/>
     <category field="history"/>
-    <summary>《中央研究院近代史研究所集刊》撰稿格式：中央研究院近代史研究所撰稿格式（PDF 檔修改日期 2025-05-16）</summary>
+    <summary>《中研院近代史研究所集刊》撰稿格式：中研院近代史研究所撰稿格式（PDF 檔修改日期 2025-05-16）</summary>
     <updated>2026-12-14T00:00:00+08:00</updated>
     <rights license="http://creativecommons.org/licenses/by-sa/3.0/">This work is licensed under a Creative Commons Attribution-ShareAlike 3.0 License</rights>
   </info>

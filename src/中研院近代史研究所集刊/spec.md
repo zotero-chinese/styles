@@ -1,8 +1,8 @@
 <https://www.mh.sinica.edu.tw/file/Bulletin_Format.pdf>
 
-# 中央研究院近代史研究所撰稿格式
+# 中研院近代史研究所撰稿格式
 
-中央研究院近代史研究所（《中央研究院近代史研究所集刊》稿約所附撰稿格式，PDF 檔修改日期 2025-05-16；稿約頁：<https://www.mh.sinica.edu.tw/PGPubBulletinSubmission.aspx>）
+中研院近代史研究所（《中研院近代史研究所集刊》稿約所附撰稿格式，PDF 檔修改日期 2025-05-16；稿約頁：<https://www.mh.sinica.edu.tw/PGPubBulletinSubmission.aspx>）
 
 以下依 PDF 抽出的文字，錄「二、註釋部分」與其後兩項補充說明，換行依範例重排。原文疑似排印之誤處（Qicho、Ripublican、Poitical 等）照錄，另以 `<!-- 原文如此 -->` 標示。
 
@@ -31,15 +31,15 @@
    2. 英文期刊，例如：
       - John Foster Dulles, “Policy for Security and Peace,” *Foreign Affairs*, 32:3 (April 1954), pp. 35-40.
 2. 學位論文：因未出版，以篇名號標示。例如：
-   - 潘光哲，〈近代中國「民主想像」的興起（1837-1895）〉（臺北：國立臺灣大學歷史學系博士論文，2000 年 6 月），頁 50。
+   - 潘光哲，〈近代中國「民主想像」的興起（1837-1895）〉（臺北：臺灣大學歷史學系博士論文，2000 年 6 月），頁 50。
    - 藤井省三，〈魯迅文學の形成と日中露三國の近代化〉（東京：東京大學中國文學研究所博士論文，1991）。
    - Chang Che-chia, “The Therapeutic Tug of War: The Imperial Physician-patient Relationship in the Era of Empress Dowager Cixi (1874-1908)” (Ph. D. dissertation, University of Pennsylvania, 1998), pp.21-50.
 3. 論文集論文，例如：
-   - 羅久蓉，〈戰爭與婦女：從李青萍漢奸審判看抗戰前後的兩性關係〉，收入呂芳上主編，《無聲之聲：近代中國與國家（1600-1950）》（臺北：中央研究院近代史研究所，2003），頁 50。
+   - 羅久蓉，〈戰爭與婦女：從李青萍漢奸審判看抗戰前後的兩性關係〉，收入呂芳上主編，《無聲之聲：近代中國與國家（1600-1950）》（臺北：中研院近代史研究所，2003），頁 50。
    - 伊藤漱平，〈日本における『紅樓夢』の流行──幕末から現代までの書誌的描述〉，收入古田敬一編，《中國文學の比較文學的研究》（東京：汲古書院，1986），頁 474-746。
    - Rebecca E. Karl, “‘Slavery,’ Citizenship, and Gender in Late Qing China’s Global Context,” in Rebecca E. Karl and Peter Zarrow, eds., *Rethinking the 1898 Reform Period: Poitical and Cultural Change in Late Qing China* (Cambridge, Mass.: Harvard University Press, 2002), pp. 216-220. <!-- 原文如此 -->
 4. 引用研討會論文：
-   - 中（日）文：作者，〈論文名稱〉，「研討會名稱」，地點：主辦單位，年月日。例如：林滿紅，〈政權移轉與菁英絕續：臺日貿易中的政商關係，1950-1961〉，「1950 年代的海峽兩岸國際學術討論會」，臺北：中央研究院近代史研究所，2001 年 12 月 13-14 日。
+   - 中（日）文：作者，〈論文名稱〉，「研討會名稱」，地點：主辦單位，年月日。例如：林滿紅，〈政權移轉與菁英絕續：臺日貿易中的政商關係，1950-1961〉，「1950 年代的海峽兩岸國際學術討論會」，臺北：中研院近代史研究所，2001 年 12 月 13-14 日。
    - 英文：Author’s Name, “Title of the article,” Paper presented at the Name of the Meeting, Place, Date, Year. 例如：Hsiung Ping-chen, “The Relationship Between Women and Children in Early Modern China,” Paper presented at the Seventh Annual Convention of National Women’s Studies Association, Seattle, June 1-3, 1985.
 
 ### （三）引用古籍
@@ -55,7 +55,7 @@
 
 ### （五）引用檔案
 
-1. 「戰時生產局公函密渝材字第 0083 號」（1945 年 2 月 14 日），〈工礦調整歸併及接收前工礦調整處投資事業總案〉，《經濟部》，中央研究院近代史研究所檔案館藏，館藏號 18-26-08-001-04。
+1. 「戰時生產局公函密渝材字第 0083 號」（1945 年 2 月 14 日），〈工礦調整歸併及接收前工礦調整處投資事業總案〉，《經濟部》，中研院近代史研究所檔案館藏，館藏號 18-26-08-001-04。
 2. Memo, Merchant to Emmerson, June 22, 1951, 306.11 U. S. Policy toward Nationalist China 1951, box 28, CA Records, RG59, NA.
 
 ### （六）再次徵引
