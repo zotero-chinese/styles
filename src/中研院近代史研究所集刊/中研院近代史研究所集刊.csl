@@ -308,15 +308,13 @@
   </macro>
   <macro name="year-issue-zh">
     <!-- 大陸期刊：XXXX 年第 X 期 -->
-    <group>
-      <date variable="issued">
-        <date-part name="year" suffix=" 年"/>
-      </date>
-      <group delimiter=" ">
-        <text value="第"/>
-        <text variable="issue"/>
-        <text term="issue" form="short"/>
-      </group>
+    <date variable="issued">
+      <date-part name="year" suffix=" 年"/>
+    </date>
+    <group delimiter=" ">
+      <text value="第"/>
+      <text variable="issue"/>
+      <text term="issue" form="short"/>
     </group>
   </macro>
   <macro name="journal-first-zh">
@@ -410,7 +408,7 @@
         <group delimiter="。">
           <group delimiter="，">
             <choose>
-              <if type="webpage post post-weblog" match="none">
+              <if type="post post-weblog webpage" match="none">
                 <text variable="publisher"/>
               </if>
             </choose>
@@ -422,7 +420,7 @@
               <date-part name="month" form="numeric" prefix=" 年 " suffix=" 月"/>
               <date-part name="day" prefix=" " suffix=" 日"/>
             </date>
-            <text value="檢索" prefix=""/>
+            <text value="檢索"/>
           </group>
         </group>
       </if>
@@ -430,95 +428,93 @@
   </macro>
   <!-- ===== 中文、日文：註腳首次徵引 ===== -->
   <macro name="source-zh">
-    <group>
-      <group delimiter="，">
-        <text macro="creator-zh"/>
-        <choose>
-          <if type="manuscript personal_communication document" match="any">
-            <text macro="archive-zh"/>
-            <text macro="locator-zh"/>
-          </if>
-          <else-if type="article-journal article-magazine" match="any">
+    <group delimiter="，">
+      <text macro="creator-zh"/>
+      <choose>
+        <if type="document manuscript personal_communication" match="any">
+          <text macro="archive-zh"/>
+          <text macro="locator-zh"/>
+        </if>
+        <else-if type="article-journal article-magazine" match="any">
+          <text macro="title-article-zh"/>
+          <text macro="container-zh"/>
+          <text macro="journal-first-zh"/>
+          <text macro="locator-zh"/>
+        </else-if>
+        <else-if type="article-newspaper">
+          <text macro="title-article-zh"/>
+          <text macro="container-zh"/>
+          <text macro="date-full-zh"/>
+          <text macro="locator-zh"/>
+        </else-if>
+        <else-if type="post post-weblog webpage" match="any">
+          <text macro="title-article-zh"/>
+          <text macro="container-zh"/>
+          <text macro="date-full-zh"/>
+          <text macro="locator-zh"/>
+        </else-if>
+        <else-if type="thesis">
+          <group>
             <text macro="title-article-zh"/>
-            <text macro="container-zh"/>
-            <text macro="journal-first-zh"/>
-            <text macro="locator-zh"/>
-          </else-if>
-          <else-if type="article-newspaper">
-            <text macro="title-article-zh"/>
-            <text macro="container-zh"/>
-            <text macro="date-full-zh"/>
-            <text macro="locator-zh"/>
-          </else-if>
-          <else-if type="webpage post post-weblog" match="any">
-            <text macro="title-article-zh"/>
-            <text macro="container-zh"/>
-            <text macro="date-full-zh"/>
-            <text macro="locator-zh"/>
-          </else-if>
-          <else-if type="thesis">
-            <group>
-              <text macro="title-article-zh"/>
-              <text macro="imprint-thesis-zh" prefix="（" suffix="）"/>
-            </group>
-            <text macro="locator-zh"/>
-          </else-if>
-          <else-if type="paper-conference" variable="event-title" match="all">
-            <text macro="title-article-zh"/>
-            <text variable="event-title" prefix="「" suffix="」"/>
-            <text macro="imprint-conference-zh"/>
-            <text macro="locator-zh"/>
-          </else-if>
-          <else-if type="chapter paper-conference" variable="container-title" match="any">
-            <text macro="title-article-zh"/>
-            <group>
-              <choose>
-                <if variable="editor">
-                  <text term="in"/>
-                </if>
-              </choose>
-              <group delimiter="，">
-                <names variable="editor">
-                  <name delimiter="、"/>
-                  <label form="short"/>
-                </names>
-                <group>
-                  <text macro="container-zh"/>
-                  <text macro="imprint-zh" prefix="（" suffix="）"/>
-                </group>
+            <text macro="imprint-thesis-zh" prefix="（" suffix="）"/>
+          </group>
+          <text macro="locator-zh"/>
+        </else-if>
+        <else-if type="paper-conference" variable="event-title" match="all">
+          <text macro="title-article-zh"/>
+          <text variable="event-title" prefix="「" suffix="」"/>
+          <text macro="imprint-conference-zh"/>
+          <text macro="locator-zh"/>
+        </else-if>
+        <else-if type="chapter paper-conference" variable="container-title" match="any">
+          <text macro="title-article-zh"/>
+          <group>
+            <choose>
+              <if variable="editor">
+                <text term="in"/>
+              </if>
+            </choose>
+            <group delimiter="，">
+              <names variable="editor">
+                <name delimiter="、"/>
+                <label form="short"/>
+              </names>
+              <group>
+                <text macro="container-zh"/>
+                <text macro="imprint-zh" prefix="（" suffix="）"/>
               </group>
             </group>
-            <text macro="volume-zh"/>
-            <text macro="locator-zh"/>
-          </else-if>
-          <else-if type="classic">
-            <group>
-              <text macro="title-book-zh"/>
-              <text macro="imprint-classic-zh" prefix="（" suffix="）"/>
-            </group>
-            <text macro="volume-zh"/>
-            <text macro="section-zh"/>
-            <text macro="locator-zh"/>
-          </else-if>
-          <else>
-            <group>
-              <text macro="title-book-zh"/>
-              <text macro="imprint-zh" prefix="（" suffix="）"/>
-            </group>
-            <text macro="volume-zh"/>
-            <text macro="locator-zh"/>
-          </else>
-        </choose>
-      </group>
-      <text macro="online-zh" prefix="。"/>
+          </group>
+          <text macro="volume-zh"/>
+          <text macro="locator-zh"/>
+        </else-if>
+        <else-if type="classic">
+          <group>
+            <text macro="title-book-zh"/>
+            <text macro="imprint-classic-zh" prefix="（" suffix="）"/>
+          </group>
+          <text macro="volume-zh"/>
+          <text macro="section-zh"/>
+          <text macro="locator-zh"/>
+        </else-if>
+        <else>
+          <group>
+            <text macro="title-book-zh"/>
+            <text macro="imprint-zh" prefix="（" suffix="）"/>
+          </group>
+          <text macro="volume-zh"/>
+          <text macro="locator-zh"/>
+        </else>
+      </choose>
     </group>
+    <text macro="online-zh" prefix="。"/>
   </macro>
   <!-- ===== 中文、日文：註腳再次徵引 ===== -->
   <macro name="source-short-zh">
     <group delimiter="，">
       <text macro="creator-zh"/>
       <choose>
-        <if type="manuscript personal_communication document" match="any">
+        <if type="document manuscript personal_communication" match="any">
           <text macro="title-item-zh"/>
           <text variable="collection-title" prefix="《" suffix="》"/>
           <text macro="locator-zh"/>
@@ -529,7 +525,7 @@
           <text macro="journal-short-zh"/>
           <text macro="locator-zh"/>
         </else-if>
-        <else-if type="article-newspaper webpage post post-weblog" match="any">
+        <else-if type="article-newspaper post post-weblog webpage" match="any">
           <text macro="title-article-zh"/>
           <text macro="container-zh"/>
           <text macro="locator-zh"/>
@@ -564,69 +560,67 @@
   </macro>
   <!-- ===== 中文、日文：徵引書目 ===== -->
   <macro name="source-bib-zh">
-    <group>
-      <group delimiter="，">
-        <text macro="creator-zh"/>
-        <choose>
-          <if type="manuscript personal_communication document" match="any">
-            <text macro="archive-zh"/>
-          </if>
-          <else-if type="article-journal article-magazine" match="any">
-            <text macro="title-article-zh"/>
-            <text macro="container-zh"/>
-            <text macro="journal-bib-zh"/>
-            <text macro="locator-zh"/>
-          </else-if>
-          <else-if type="article-newspaper webpage post post-weblog" match="any">
-            <text macro="title-article-zh"/>
-            <text macro="container-zh"/>
-            <text macro="date-full-zh"/>
-            <text macro="locator-zh"/>
-          </else-if>
-          <else-if type="thesis">
-            <text macro="title-article-zh"/>
-            <text macro="imprint-thesis-zh"/>
-            <text macro="locator-zh"/>
-          </else-if>
-          <else-if type="paper-conference" variable="event-title" match="all">
-            <text macro="title-article-zh"/>
-            <text variable="event-title" prefix="「" suffix="」"/>
-            <text macro="imprint-conference-zh"/>
-          </else-if>
-          <else-if type="chapter paper-conference" variable="container-title" match="any">
-            <text macro="title-article-zh"/>
-            <group>
-              <choose>
-                <if variable="editor">
-                  <text term="in"/>
-                </if>
-              </choose>
-              <group delimiter="，">
-                <names variable="editor">
-                  <name delimiter="、"/>
-                  <label form="short"/>
-                </names>
-                <text macro="container-zh"/>
-              </group>
+    <group delimiter="，">
+      <text macro="creator-zh"/>
+      <choose>
+        <if type="document manuscript personal_communication" match="any">
+          <text macro="archive-zh"/>
+        </if>
+        <else-if type="article-journal article-magazine" match="any">
+          <text macro="title-article-zh"/>
+          <text macro="container-zh"/>
+          <text macro="journal-bib-zh"/>
+          <text macro="locator-zh"/>
+        </else-if>
+        <else-if type="article-newspaper post post-weblog webpage" match="any">
+          <text macro="title-article-zh"/>
+          <text macro="container-zh"/>
+          <text macro="date-full-zh"/>
+          <text macro="locator-zh"/>
+        </else-if>
+        <else-if type="thesis">
+          <text macro="title-article-zh"/>
+          <text macro="imprint-thesis-zh"/>
+          <text macro="locator-zh"/>
+        </else-if>
+        <else-if type="paper-conference" variable="event-title" match="all">
+          <text macro="title-article-zh"/>
+          <text variable="event-title" prefix="「" suffix="」"/>
+          <text macro="imprint-conference-zh"/>
+        </else-if>
+        <else-if type="chapter paper-conference" variable="container-title" match="any">
+          <text macro="title-article-zh"/>
+          <group>
+            <choose>
+              <if variable="editor">
+                <text term="in"/>
+              </if>
+            </choose>
+            <group delimiter="，">
+              <names variable="editor">
+                <name delimiter="、"/>
+                <label form="short"/>
+              </names>
+              <text macro="container-zh"/>
             </group>
-            <text macro="imprint-zh"/>
-            <text macro="volume-zh"/>
-            <text macro="locator-zh"/>
-          </else-if>
-          <else-if type="classic">
-            <text macro="title-book-zh"/>
-            <text macro="imprint-classic-zh"/>
-            <text macro="volume-zh"/>
-          </else-if>
-          <else>
-            <text macro="title-book-zh"/>
-            <text macro="imprint-zh"/>
-            <text macro="volume-zh"/>
-          </else>
-        </choose>
-      </group>
-      <text macro="online-zh" prefix="。"/>
+          </group>
+          <text macro="imprint-zh"/>
+          <text macro="volume-zh"/>
+          <text macro="locator-zh"/>
+        </else-if>
+        <else-if type="classic">
+          <text macro="title-book-zh"/>
+          <text macro="imprint-classic-zh"/>
+          <text macro="volume-zh"/>
+        </else-if>
+        <else>
+          <text macro="title-book-zh"/>
+          <text macro="imprint-zh"/>
+          <text macro="volume-zh"/>
+        </else>
+      </choose>
     </group>
+    <text macro="online-zh" prefix="。"/>
   </macro>
   <!-- ===== 西文 ===== -->
   <macro name="creator-en">
@@ -784,7 +778,7 @@
           <text variable="section" prefix="Sec. "/>
           <text macro="locator-en"/>
         </else-if>
-        <else-if type="webpage post post-weblog" match="any">
+        <else-if type="post post-weblog webpage" match="any">
           <text macro="title-article-en"/>
           <text macro="container-en"/>
           <text macro="date-full-en"/>
@@ -822,7 +816,7 @@
           </group>
           <text macro="locator-en"/>
         </else-if>
-        <else-if type="manuscript personal_communication document" match="any">
+        <else-if type="document manuscript personal_communication" match="any">
           <group delimiter=", ">
             <text variable="title" quotes="true"/>
             <text variable="collection-title"/>
@@ -852,7 +846,7 @@
             <text macro="volume-issue-en"/>
           </group>
         </if>
-        <else-if type="article-newspaper webpage post post-weblog thesis" match="any">
+        <else-if type="article-newspaper post post-weblog thesis webpage" match="any">
           <text macro="title-article-en"/>
         </else-if>
         <else-if type="chapter paper-conference" variable="container-title" match="any">
@@ -902,7 +896,7 @@
             <text macro="locator-en"/>
           </group>
         </else-if>
-        <else-if type="webpage post post-weblog" match="any">
+        <else-if type="post post-weblog webpage" match="any">
           <text macro="title-article-en"/>
           <group delimiter=", ">
             <text macro="container-en"/>
@@ -939,7 +933,7 @@
             <text macro="locator-en"/>
           </group>
         </else-if>
-        <else-if type="manuscript personal_communication document" match="any">
+        <else-if type="document manuscript personal_communication" match="any">
           <group delimiter=", ">
             <text variable="title" quotes="true"/>
             <text variable="collection-title"/>
