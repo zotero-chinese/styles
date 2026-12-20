@@ -1,0 +1,43 @@
+[
+  [
+    {
+      "id": "chen-2007",
+      "label": "page",
+      "locator": "94"
+    }
+  ],
+  [
+    {
+      "id": "chen-2005",
+      "label": "page",
+      "locator": "93-95"
+    }
+  ],
+  [
+    {
+      "id": "healy-2001",
+      "label": "page",
+      "locator": "410"
+    }
+  ],
+  [
+    {
+      "id": "kothari-2005",
+      "label": "page",
+      "locator": "165-167"
+    }
+  ],
+  [
+    {
+      "id": "loss-2011"
+    }
+  ],
+  [
+    {
+      "id": "chen-2005"
+    },
+    {
+      "id": "healy-2001"
+    }
+  ]
+]

@@ -1,0 +1,149 @@
+[
+  {
+    "id": "chen-2005",
+    "type": "article-journal",
+    "language": "zh-CN",
+    "title": "国有企业中的薪酬管制与在职消费",
+    "author": [
+      {
+        "literal": "陈冬华"
+      },
+      {
+        "literal": "陈信元"
+      },
+      {
+        "literal": "万华林"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "container-title": "经济研究",
+    "issue": "2",
+    "page": "92-101"
+  },
+  {
+    "id": "chen-2007",
+    "type": "article-journal",
+    "language": "zh-CN",
+    "title": "政府干预、多元化经营与公司业绩",
+    "author": [
+      {
+        "literal": "陈信元"
+      },
+      {
+        "literal": "黄俊"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "container-title": "管理世界",
+    "issue": "1",
+    "page": "92-97"
+  },
+  {
+    "id": "healy-2001",
+    "type": "article-journal",
+    "language": "en-US",
+    "author": [
+      {
+        "family": "Healy",
+        "given": "Paul M"
+      },
+      {
+        "family": "Palepu",
+        "given": "Krishna G"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "title": "Information asymmetry, corporate disclosure, and the capital markets: A review of the empirical disclosure literature",
+    "container-title": "Journal of Accounting and Economics",
+    "issue": "1-3",
+    "page": "405-440",
+    "volume": "31",
+    "DOI": "10.1016/s0165-4101(01)00018-0"
+  },
+  {
+    "id": "kothari-2005",
+    "type": "article-journal",
+    "language": "en-US",
+    "author": [
+      {
+        "family": "Kothari",
+        "given": "S.P."
+      },
+      {
+        "family": "Leone",
+        "given": "Andrew J."
+      },
+      {
+        "family": "Wasley",
+        "given": "Charles E."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "title": "Performance matched discretionary accrual measures",
+    "container-title": "Journal of Accounting and Economics",
+    "issue": "1",
+    "page": "163-197",
+    "volume": "39",
+    "DOI": "10.1016/j.jacceco.2004.11.002"
+  },
+  {
+    "id": "loss-2011",
+    "type": "article-journal",
+    "language": "en-US",
+    "author": [
+      {
+        "family": "Li",
+        "given": "Zining"
+      },
+      {
+        "family": "Shroff",
+        "given": "Pervin K."
+      },
+      {
+        "family": "Venkataraman",
+        "given": "Ramgopal"
+      },
+      {
+        "family": "Zhang",
+        "given": "Ivy Xiying"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "title": "Causes and consequences of goodwill impairment losses",
+    "container-title": "Review of Accounting Studies",
+    "issue": "4",
+    "page": "745-778",
+    "volume": "16",
+    "DOI": "10.1007/s11142-011-9167-2"
+  }
+]
