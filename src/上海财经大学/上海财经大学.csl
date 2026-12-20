@@ -15,8 +15,8 @@
     <category citation-format="author-date"/>
     <category field="generic-base"/>
     <category field="social_science"/>
-    <summary>《上海财经大学研究生学位论文写作规范》（校研发〔2007〕7 号，2007 年 4 月 5 日）第 3.5、3.6 节，收录于《上海财经大学研究生教学一览 2026》第 52–55 页。采用加括法，适用于含 MPAcc、MAud 在内的中文学位论文。规范未指定多人引注的连接词，本样式中英文均用“和”“等”。请填写条目语言（zh-CN 或 en）。</summary>
-    <updated>2026-12-20T10:04:22+08:00</updated>
+    <summary>《上海财经大学研究生学位论文写作规范》（校研发〔2007〕7 号，2007 年 4 月 5 日）第 3.5、3.6 节，收录于《上海财经大学研究生教学一览 2026》第 52–55 页。采用加括法，适用于含 MPAcc、MAud 在内的中文学位论文。正文标注作者和年份，页码可选。两位作者用“和”，三位及以上用“等”。文后先列中文再列外文，各组按第一作者和年份排序，整表连续编号。连接词和序号为本样式的编排选择。请填写条目语言（zh-CN 或 en）。</summary>
+    <updated>2026-12-20T10:49:01+08:00</updated>
     <rights license="http://creativecommons.org/licenses/by-sa/3.0/">This work is licensed under a Creative Commons Attribution-ShareAlike 3.0 License</rights>
   </info>
   <!-- 多人引注参考 Zeping Lee 的《上海财经大学（本科）》。文后书目、定位信息按研究生写作规范另行编排。 -->
@@ -446,7 +446,7 @@
       </group>
     </layout>
   </citation>
-  <bibliography entry-spacing="0">
+  <bibliography entry-spacing="0" second-field-align="flush">
     <sort>
       <key macro="language-group"/>
       <key macro="author-sort" names-min="2" names-use-first="1"/>
@@ -455,6 +455,7 @@
     </sort>
     <!-- 题名在默认环境中转换大小写，英文页码、月份和编者标签单独切换语言。 -->
     <layout>
+      <text variable="citation-number" prefix="[" suffix="]"/>
       <choose>
         <if locale="zh">
           <text macro="entry-zh" suffix="。"/>
