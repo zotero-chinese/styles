@@ -1,149 +1,243 @@
 [
-  {
-    "id": "chen-2005",
-    "type": "article-journal",
-    "language": "zh-CN",
-    "title": "国有企业中的薪酬管制与在职消费",
-    "author": [
-      {
-        "literal": "陈冬华"
-      },
-      {
-        "literal": "陈信元"
-      },
-      {
-        "literal": "万华林"
-      }
-    ],
-    "issued": {
-      "date-parts": [
-        [
-          2005
-        ]
-      ]
-    },
-    "container-title": "经济研究",
-    "issue": "2",
-    "page": "92-101"
-  },
-  {
-    "id": "chen-2007",
-    "type": "article-journal",
-    "language": "zh-CN",
-    "title": "政府干预、多元化经营与公司业绩",
-    "author": [
-      {
-        "literal": "陈信元"
-      },
-      {
-        "literal": "黄俊"
-      }
-    ],
-    "issued": {
-      "date-parts": [
-        [
-          2007
-        ]
-      ]
-    },
-    "container-title": "管理世界",
-    "issue": "1",
-    "page": "92-97"
-  },
-  {
-    "id": "healy-2001",
-    "type": "article-journal",
-    "language": "en-US",
-    "author": [
-      {
-        "family": "Healy",
-        "given": "Paul M"
-      },
-      {
-        "family": "Palepu",
-        "given": "Krishna G"
-      }
-    ],
-    "issued": {
-      "date-parts": [
-        [
-          2001
-        ]
-      ]
-    },
-    "title": "Information asymmetry, corporate disclosure, and the capital markets: A review of the empirical disclosure literature",
-    "container-title": "Journal of Accounting and Economics",
-    "issue": "1-3",
-    "page": "405-440",
-    "volume": "31",
-    "DOI": "10.1016/s0165-4101(01)00018-0"
-  },
-  {
-    "id": "kothari-2005",
-    "type": "article-journal",
-    "language": "en-US",
-    "author": [
-      {
-        "family": "Kothari",
-        "given": "S.P."
-      },
-      {
-        "family": "Leone",
-        "given": "Andrew J."
-      },
-      {
-        "family": "Wasley",
-        "given": "Charles E."
-      }
-    ],
-    "issued": {
-      "date-parts": [
-        [
-          2005
-        ]
-      ]
-    },
-    "title": "Performance matched discretionary accrual measures",
-    "container-title": "Journal of Accounting and Economics",
-    "issue": "1",
-    "page": "163-197",
-    "volume": "39",
-    "DOI": "10.1016/j.jacceco.2004.11.002"
-  },
-  {
-    "id": "loss-2011",
-    "type": "article-journal",
-    "language": "en-US",
-    "author": [
-      {
-        "family": "Li",
-        "given": "Zining"
-      },
-      {
-        "family": "Shroff",
-        "given": "Pervin K."
-      },
-      {
-        "family": "Venkataraman",
-        "given": "Ramgopal"
-      },
-      {
-        "family": "Zhang",
-        "given": "Ivy Xiying"
-      }
-    ],
-    "issued": {
-      "date-parts": [
-        [
-          2011
-        ]
-      ]
-    },
-    "title": "Causes and consequences of goodwill impairment losses",
-    "container-title": "Review of Accounting Studies",
-    "issue": "4",
-    "page": "745-778",
-    "volume": "16",
-    "DOI": "10.1007/s11142-011-9167-2"
-  }
+	{
+		"id": "sufe.3.6.1:1",
+		"citation-key": "sufe.3.6.1:1",
+		"type": "article-journal",
+		"language": "zh-CN",
+		"title": "论市场",
+		"author": [
+			{
+				"literal": "张三"
+			}
+		],
+		"issued": {
+			"date-parts": [[1989]]
+		},
+		"container-title": "经济研究",
+		"issue": "8"
+	},
+	{
+		"id": "sufe.3.6.1:2",
+		"citation-key": "sufe.3.6.1:2",
+		"type": "book",
+		"language": "zh-CN",
+		"title": "论计划",
+		"author": [
+			{
+				"literal": "李四"
+			}
+		],
+		"issued": {
+			"date-parts": [[1991]]
+		},
+		"publisher": "经济出版社"
+	},
+	{
+		"id": "sufe.3.6.1:3",
+		"citation-key": "sufe.3.6.1:3",
+		"type": "paper-conference",
+		"language": "zh-CN",
+		"title": "论计划与市场",
+		"author": [
+			{
+				"literal": "李四"
+			}
+		],
+		"editor": [
+			{
+				"literal": "王五"
+			}
+		],
+		"issued": {
+			"date-parts": [[1991]]
+		},
+		"container-title": "计划与市场",
+		"publisher": "经济出版社",
+		"page": "59-69"
+	},
+	{
+		"id": "sufe.3.6.2:1",
+		"citation-key": "sufe.3.6.2:1",
+		"type": "book",
+		"language": "zh-CN",
+		"title": "论需求",
+		"author": [
+			{
+				"literal": "约翰"
+			}
+		],
+		"translator": [
+			{
+				"literal": "佚名"
+			}
+		],
+		"issued": {
+			"date-parts": [[1978]]
+		},
+		"publisher": "译文出版社"
+	},
+	{
+		"id": "sufe.3.6.3:1",
+		"citation-key": "sufe.3.6.3:1",
+		"type": "article-journal",
+		"language": "en-US",
+		"title": "On Demand",
+		"author": [
+			{
+				"family": "John",
+				"given": "D."
+			}
+		],
+		"issued": {
+			"date-parts": [[1956]]
+		},
+		"container-title": "American Economic Review",
+		"volume": "9",
+		"issue": "Feb.",
+		"page": "15-25"
+	},
+	{
+		"id": "sufe.3.6.3:2",
+		"citation-key": "sufe.3.6.3:2",
+		"type": "book",
+		"language": "en-US",
+		"title": "On Demand",
+		"author": [
+			{
+				"family": "John",
+				"given": "D."
+			}
+		],
+		"issued": {
+			"date-parts": [[1956]]
+		},
+		"publisher": "Oxford Press"
+	},
+	{
+		"id": "chen-2005",
+		"type": "article-journal",
+		"language": "zh-CN",
+		"title": "国有企业中的薪酬管制与在职消费",
+		"author": [
+			{
+				"literal": "陈冬华"
+			},
+			{
+				"literal": "陈信元"
+			},
+			{
+				"literal": "万华林"
+			}
+		],
+		"issued": {
+			"date-parts": [[2005]]
+		},
+		"container-title": "经济研究",
+		"issue": "2",
+		"page": "92-101"
+	},
+	{
+		"id": "chen-2007",
+		"type": "article-journal",
+		"language": "zh-CN",
+		"title": "政府干预、多元化经营与公司业绩",
+		"author": [
+			{
+				"literal": "陈信元"
+			},
+			{
+				"literal": "黄俊"
+			}
+		],
+		"issued": {
+			"date-parts": [[2007]]
+		},
+		"container-title": "管理世界",
+		"issue": "1",
+		"page": "92-97"
+	},
+	{
+		"id": "healy-2001",
+		"type": "article-journal",
+		"language": "en-US",
+		"author": [
+			{
+				"family": "Healy",
+				"given": "Paul M"
+			},
+			{
+				"family": "Palepu",
+				"given": "Krishna G"
+			}
+		],
+		"issued": {
+			"date-parts": [[2001]]
+		},
+		"title": "Information asymmetry, corporate disclosure, and the capital markets: A review of the empirical disclosure literature",
+		"container-title": "Journal of Accounting and Economics",
+		"issue": "1-3",
+		"page": "405-440",
+		"volume": "31",
+		"DOI": "10.1016/s0165-4101(01)00018-0"
+	},
+	{
+		"id": "kothari-2005",
+		"type": "article-journal",
+		"language": "en-US",
+		"author": [
+			{
+				"family": "Kothari",
+				"given": "S.P."
+			},
+			{
+				"family": "Leone",
+				"given": "Andrew J."
+			},
+			{
+				"family": "Wasley",
+				"given": "Charles E."
+			}
+		],
+		"issued": {
+			"date-parts": [[2005]]
+		},
+		"title": "Performance matched discretionary accrual measures",
+		"container-title": "Journal of Accounting and Economics",
+		"issue": "1",
+		"page": "163-197",
+		"volume": "39",
+		"DOI": "10.1016/j.jacceco.2004.11.002"
+	},
+	{
+		"id": "loss-2011",
+		"type": "article-journal",
+		"language": "en-US",
+		"author": [
+			{
+				"family": "Li",
+				"given": "Zining"
+			},
+			{
+				"family": "Shroff",
+				"given": "Pervin K."
+			},
+			{
+				"family": "Venkataraman",
+				"given": "Ramgopal"
+			},
+			{
+				"family": "Zhang",
+				"given": "Ivy Xiying"
+			}
+		],
+		"issued": {
+			"date-parts": [[2011]]
+		},
+		"title": "Causes and consequences of goodwill impairment losses",
+		"container-title": "Review of Accounting Studies",
+		"issue": "4",
+		"page": "745-778",
+		"volume": "16",
+		"DOI": "10.1007/s11142-011-9167-2"
+	}
 ]

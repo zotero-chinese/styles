@@ -8,6 +8,12 @@
 
 ### 引注
 
+（张三，1989）<br>
+（李四，1991a）<br>
+（李四，1991b）<br>
+（约翰，1978）<br>
+（John，1956a）<br>
+（John，1956b）<br>
 （陈信元和黄俊，2007，第94页）<br>
 （陈冬华等，2005，第93—95页）<br>
 （Healy和Palepu，2001，p.410）<br>
@@ -18,7 +24,7 @@
 
 ### 参考文献表
 
-<div class="csl-bib-body maxoffset-3 second-field-align-flush hangingindent-false">
+<div class="csl-bib-body maxoffset-4 second-field-align-flush hangingindent-false">
   <div class="csl-entry">
     <div class="csl-left-margin">[1]</div><div class="csl-right-inline">陈冬华，陈信元，万华林，2005：《国有企业中的薪酬管制与在职消费》，《经济研究》第2期，第92—101页。</div>
   </div>
@@ -26,13 +32,31 @@
     <div class="csl-left-margin">[2]</div><div class="csl-right-inline">陈信元，黄俊，2007：《政府干预、多元化经营与公司业绩》，《管理世界》第1期，第92—97页。</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[3]</div><div class="csl-right-inline">Healy, P. M., Palepu, K. G., 2001, “Information Asymmetry, Corporate Disclosure, and the Capital Markets: A Review of the Empirical Disclosure Literature”, <i>Journal of Accounting and Economics</i>, Vol. 31, No. 1-3, pp. 405-440.</div>
+    <div class="csl-left-margin">[3]</div><div class="csl-right-inline">李四，1991a：《论计划》，经济出版社。</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[4]</div><div class="csl-right-inline">Kothari, S. P., Leone, A. J., Wasley, C. E., 2005, “Performance Matched Discretionary Accrual Measures”, <i>Journal of Accounting and Economics</i>, Vol. 39, No. 1, pp. 163-197.</div>
+    <div class="csl-left-margin">[4]</div><div class="csl-right-inline">李四，1991b：《论计划与市场》，载于王五编《计划与市场》（论文集），经济出版社，第59—69页。</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[5]</div><div class="csl-right-inline">Li, Z., Shroff, P. K., Venkataraman, R., Zhang, I. X., 2011, “Causes and Consequences of Goodwill Impairment Losses”, <i>Review of Accounting Studies</i>, Vol. 16, No. 4, pp. 745-778.</div>
+    <div class="csl-left-margin">[5]</div><div class="csl-right-inline">约翰，1978：《论需求》，佚名译，译文出版社。</div>
+  </div>
+  <div class="csl-entry">
+    <div class="csl-left-margin">[6]</div><div class="csl-right-inline">张三，1989：《论市场》，《经济研究》第8期。</div>
+  </div>
+  <div class="csl-entry">
+    <div class="csl-left-margin">[7]</div><div class="csl-right-inline">Healy, P. M., Palepu, K. G., 2001, “Information Asymmetry, Corporate Disclosure, and the Capital Markets: A Review of the Empirical Disclosure Literature”, <i>Journal of Accounting and Economics</i>, Vol. 31, No. 1-3, pp. 405-440.</div>
+  </div>
+  <div class="csl-entry">
+    <div class="csl-left-margin">[8]</div><div class="csl-right-inline">John, D., 1956a, “On Demand”, <i>American Economic Review</i>, Vol. 9, No. Feb., pp. 15-25.</div>
+  </div>
+  <div class="csl-entry">
+    <div class="csl-left-margin">[9]</div><div class="csl-right-inline">John, D., 1956b, On Demand, Oxford Press.</div>
+  </div>
+  <div class="csl-entry">
+    <div class="csl-left-margin">[10]</div><div class="csl-right-inline">Kothari, S. P., Leone, A. J., Wasley, C. E., 2005, “Performance Matched Discretionary Accrual Measures”, <i>Journal of Accounting and Economics</i>, Vol. 39, No. 1, pp. 163-197.</div>
+  </div>
+  <div class="csl-entry">
+    <div class="csl-left-margin">[11]</div><div class="csl-right-inline">Li, Z., Shroff, P. K., Venkataraman, R., Zhang, I. X., 2011, “Causes and Consequences of Goodwill Impairment Losses”, <i>Review of Accounting Studies</i>, Vol. 16, No. 4, pp. 745-778.</div>
   </div>
 </div>
 
@@ -40,7 +64,7 @@
 
 <!-- PLACEHOLDER FOR WEBSITE - BEFORE RESULT -->
 
-<div class="csl-bib-body maxoffset-3 second-field-align-flush hangingindent-false">
+<div class="csl-bib-body maxoffset-4 second-field-align-flush hangingindent-false">
   <div class="csl-entry">
     <div class="csl-left-margin">[1]</div><div class="csl-right-inline">陈冬华，陈信元，万华林，2005：《国有企业中的薪酬管制与在职消费》，《经济研究》第2期，第92—101页。</div>
   </div>
@@ -48,13 +72,31 @@
     <div class="csl-left-margin">[2]</div><div class="csl-right-inline">陈信元，黄俊，2007：《政府干预、多元化经营与公司业绩》，《管理世界》第1期，第92—97页。</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[3]</div><div class="csl-right-inline">Healy, P. M., Palepu, K. G., 2001, “Information Asymmetry, Corporate Disclosure, and the Capital Markets: A Review of the Empirical Disclosure Literature”, <i>Journal of Accounting and Economics</i>, Vol. 31, No. 1-3, pp. 405-440.</div>
+    <div class="csl-left-margin">[3]</div><div class="csl-right-inline">李四，1991a：《论计划》，经济出版社。</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[4]</div><div class="csl-right-inline">Kothari, S. P., Leone, A. J., Wasley, C. E., 2005, “Performance Matched Discretionary Accrual Measures”, <i>Journal of Accounting and Economics</i>, Vol. 39, No. 1, pp. 163-197.</div>
+    <div class="csl-left-margin">[4]</div><div class="csl-right-inline">李四，1991b：《论计划与市场》，载于王五编《计划与市场》（论文集），经济出版社，第59—69页。</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[5]</div><div class="csl-right-inline">Li, Z., Shroff, P. K., Venkataraman, R., Zhang, I. X., 2011, “Causes and Consequences of Goodwill Impairment Losses”, <i>Review of Accounting Studies</i>, Vol. 16, No. 4, pp. 745-778.</div>
+    <div class="csl-left-margin">[5]</div><div class="csl-right-inline">约翰，1978：《论需求》，佚名译，译文出版社。</div>
+  </div>
+  <div class="csl-entry">
+    <div class="csl-left-margin">[6]</div><div class="csl-right-inline">张三，1989：《论市场》，《经济研究》第8期。</div>
+  </div>
+  <div class="csl-entry">
+    <div class="csl-left-margin">[7]</div><div class="csl-right-inline">Healy, P. M., Palepu, K. G., 2001, “Information Asymmetry, Corporate Disclosure, and the Capital Markets: A Review of the Empirical Disclosure Literature”, <i>Journal of Accounting and Economics</i>, Vol. 31, No. 1-3, pp. 405-440.</div>
+  </div>
+  <div class="csl-entry">
+    <div class="csl-left-margin">[8]</div><div class="csl-right-inline">John, D., 1956a, “On Demand”, <i>American Economic Review</i>, Vol. 9, No. Feb., pp. 15-25.</div>
+  </div>
+  <div class="csl-entry">
+    <div class="csl-left-margin">[9]</div><div class="csl-right-inline">John, D., 1956b, On Demand, Oxford Press.</div>
+  </div>
+  <div class="csl-entry">
+    <div class="csl-left-margin">[10]</div><div class="csl-right-inline">Kothari, S. P., Leone, A. J., Wasley, C. E., 2005, “Performance Matched Discretionary Accrual Measures”, <i>Journal of Accounting and Economics</i>, Vol. 39, No. 1, pp. 163-197.</div>
+  </div>
+  <div class="csl-entry">
+    <div class="csl-left-margin">[11]</div><div class="csl-right-inline">Li, Z., Shroff, P. K., Venkataraman, R., Zhang, I. X., 2011, “Causes and Consequences of Goodwill Impairment Losses”, <i>Review of Accounting Studies</i>, Vol. 16, No. 4, pp. 745-778.</div>
   </div>
 </div>
 

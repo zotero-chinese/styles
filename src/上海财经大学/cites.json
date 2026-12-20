@@ -1,43 +1,73 @@
 [
-  [
-    {
-      "id": "chen-2007",
-      "label": "page",
-      "locator": "94"
-    }
-  ],
-  [
-    {
-      "id": "chen-2005",
-      "label": "page",
-      "locator": "93-95"
-    }
-  ],
-  [
-    {
-      "id": "healy-2001",
-      "label": "page",
-      "locator": "410"
-    }
-  ],
-  [
-    {
-      "id": "kothari-2005",
-      "label": "page",
-      "locator": "165-167"
-    }
-  ],
-  [
-    {
-      "id": "loss-2011"
-    }
-  ],
-  [
-    {
-      "id": "chen-2005"
-    },
-    {
-      "id": "healy-2001"
-    }
-  ]
+	[
+		{
+			"id": "sufe.3.6.1:1"
+		}
+	],
+	[
+		{
+			"id": "sufe.3.6.1:2"
+		}
+	],
+	[
+		{
+			"id": "sufe.3.6.1:3"
+		}
+	],
+	[
+		{
+			"id": "sufe.3.6.2:1"
+		}
+	],
+	[
+		{
+			"id": "sufe.3.6.3:1"
+		}
+	],
+	[
+		{
+			"id": "sufe.3.6.3:2"
+		}
+	],
+	[
+		{
+			"id": "chen-2007",
+			"label": "page",
+			"locator": "94"
+		}
+	],
+	[
+		{
+			"id": "chen-2005",
+			"label": "page",
+			"locator": "93-95"
+		}
+	],
+	[
+		{
+			"id": "healy-2001",
+			"label": "page",
+			"locator": "410"
+		}
+	],
+	[
+		{
+			"id": "kothari-2005",
+			"label": "page",
+			"locator": "165-167"
+		}
+	],
+	[
+		{
+			"id": "loss-2011"
+		}
+	],
+	[
+		{
+			"id": "chen-2005"
+		},
+		{
+			"id": "healy-2001"
+		}
+	]
 ]
