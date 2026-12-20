@@ -76,15 +76,15 @@ Wang等 （2009）<br>
 （赵一等，2008；Wolchik等，2009）<br>
 张三等 （2019a）<br>
 张三等 （2019b）<br>
-Qian等 （2020a）<br>
 Qian等 （2020b）<br>
-（张三等，2019a；Qian等，2020a）<br>
+Qian等 （2020a）<br>
+（张三等，2019a；Qian等，2020b）<br>
 张三等 （2020a）<br>
 张三等 （2020b）<br>
-Qian等 （2009a）<br>
 Qian等 （2009b）<br>
+Qian等 （2009a）<br>
 （张三等，2020a）<br>
-（Qian等，2009a）<br>
+（Qian等，2009b）<br>
 （Wong，2007）<br>
 （Wong，2008）<br>
 （Edeline和Weinberger，2002a，2002b，2005，n.d.）<br>
@@ -556,10 +556,10 @@ Qian等 （2009b）<br>
     <div class="csl-left-margin">[9]</div><div class="csl-right-inline">张三，2008c：《中国心理学的过去与未来》，《心理学报》第40卷，第210—215页。</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[10]</div><div class="csl-right-inline">张三，李四，2008a：《中国心理学的过去与未来》，《心理学报》第40卷，第210—215页。</div>
+    <div class="csl-left-margin">[10]</div><div class="csl-right-inline">张三，2008d：《中国心理学的过去与未来》，《心理学报》第40卷第增刊期，第210—215页。</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[11]</div><div class="csl-right-inline">张三，2008d：《中国心理学的过去与未来》，《心理学报》第40卷第增刊期，第210—215页。</div>
+    <div class="csl-left-margin">[11]</div><div class="csl-right-inline">张三，李四，2008a：《中国心理学的过去与未来》，《心理学报》第40卷，第210—215页。</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[12]</div><div class="csl-right-inline">张三，李四，2008b：《中国心理学与奥林匹克》，《新华日报》，8月8日，第2, 5—7版。</div>
