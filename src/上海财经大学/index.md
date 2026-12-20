@@ -11,7 +11,7 @@
 （陈信元和黄俊，2007，第94页）<br>
 （陈冬华等，2005，第93—95页）<br>
 （Healy和Palepu，2001，p.410）<br>
-（Kothari等，2005，pp.165—167）<br>
+（Kothari等，2005，pp.165-167）<br>
 （Li等，2011）<br>
 （陈冬华等，2005；Healy和Palepu，2001）<br>
 
@@ -26,13 +26,13 @@
     <div class="csl-left-margin">[2]</div><div class="csl-right-inline">陈信元，黄俊，2007：《政府干预、多元化经营与公司业绩》，《管理世界》第1期，第92—97页。</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[3]</div><div class="csl-right-inline">Healy, P. M., Palepu, K. G., 2001, “Information Asymmetry, Corporate Disclosure, and the Capital Markets: A Review of the Empirical Disclosure Literature”, <i>Journal of Accounting and Economics</i>, Vol. 31, No. 1—3, pp. 405—440.</div>
+    <div class="csl-left-margin">[3]</div><div class="csl-right-inline">Healy, P. M., Palepu, K. G., 2001, “Information Asymmetry, Corporate Disclosure, and the Capital Markets: A Review of the Empirical Disclosure Literature”, <i>Journal of Accounting and Economics</i>, Vol. 31, No. 1-3, pp. 405-440.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[4]</div><div class="csl-right-inline">Kothari, S. P., Leone, A. J., Wasley, C. E., 2005, “Performance Matched Discretionary Accrual Measures”, <i>Journal of Accounting and Economics</i>, Vol. 39, No. 1, pp. 163—197.</div>
+    <div class="csl-left-margin">[4]</div><div class="csl-right-inline">Kothari, S. P., Leone, A. J., Wasley, C. E., 2005, “Performance Matched Discretionary Accrual Measures”, <i>Journal of Accounting and Economics</i>, Vol. 39, No. 1, pp. 163-197.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[5]</div><div class="csl-right-inline">Li, Z., Shroff, P. K., Venkataraman, R., Zhang, I. X., 2011, “Causes and Consequences of Goodwill Impairment Losses”, <i>Review of Accounting Studies</i>, Vol. 16, No. 4, pp. 745—778.</div>
+    <div class="csl-left-margin">[5]</div><div class="csl-right-inline">Li, Z., Shroff, P. K., Venkataraman, R., Zhang, I. X., 2011, “Causes and Consequences of Goodwill Impairment Losses”, <i>Review of Accounting Studies</i>, Vol. 16, No. 4, pp. 745-778.</div>
   </div>
 </div>
 
@@ -48,13 +48,13 @@
     <div class="csl-left-margin">[2]</div><div class="csl-right-inline">陈信元，黄俊，2007：《政府干预、多元化经营与公司业绩》，《管理世界》第1期，第92—97页。</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[3]</div><div class="csl-right-inline">Healy, P. M., Palepu, K. G., 2001, “Information Asymmetry, Corporate Disclosure, and the Capital Markets: A Review of the Empirical Disclosure Literature”, <i>Journal of Accounting and Economics</i>, Vol. 31, No. 1—3, pp. 405—440.</div>
+    <div class="csl-left-margin">[3]</div><div class="csl-right-inline">Healy, P. M., Palepu, K. G., 2001, “Information Asymmetry, Corporate Disclosure, and the Capital Markets: A Review of the Empirical Disclosure Literature”, <i>Journal of Accounting and Economics</i>, Vol. 31, No. 1-3, pp. 405-440.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[4]</div><div class="csl-right-inline">Kothari, S. P., Leone, A. J., Wasley, C. E., 2005, “Performance Matched Discretionary Accrual Measures”, <i>Journal of Accounting and Economics</i>, Vol. 39, No. 1, pp. 163—197.</div>
+    <div class="csl-left-margin">[4]</div><div class="csl-right-inline">Kothari, S. P., Leone, A. J., Wasley, C. E., 2005, “Performance Matched Discretionary Accrual Measures”, <i>Journal of Accounting and Economics</i>, Vol. 39, No. 1, pp. 163-197.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[5]</div><div class="csl-right-inline">Li, Z., Shroff, P. K., Venkataraman, R., Zhang, I. X., 2011, “Causes and Consequences of Goodwill Impairment Losses”, <i>Review of Accounting Studies</i>, Vol. 16, No. 4, pp. 745—778.</div>
+    <div class="csl-left-margin">[5]</div><div class="csl-right-inline">Li, Z., Shroff, P. K., Venkataraman, R., Zhang, I. X., 2011, “Causes and Consequences of Goodwill Impairment Losses”, <i>Review of Accounting Studies</i>, Vol. 16, No. 4, pp. 745-778.</div>
   </div>
 </div>
 
@@ -388,10 +388,10 @@ Qian等 （2009a）<br>
     <div class="csl-left-margin">[97]</div><div class="csl-right-inline">Cairns, B. R., 1965, Infrared Spectroscopic Studies of Solid Oxygen, Doctoral dissertation, University of California, Berkeley, p. 15.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[98]</div><div class="csl-right-inline">Calkin, D. E., Ager, A. A., Thompson, M. P., 2011, A Comparative Risk Assessment Framework for Wildland Fire Management: The 2010 Cohesive Strategy Science Report, RMRS-GTR-262, pp. 8—9, <a href="https://www.fs.usda.gov/rm/pubs/rmrs_gtr262.pdf">https://www.fs.usda.gov/rm/pubs/rmrs_gtr262.pdf</a>.</div>
+    <div class="csl-left-margin">[98]</div><div class="csl-right-inline">Calkin, D. E., Ager, A. A., Thompson, M. P., 2011, A Comparative Risk Assessment Framework for Wildland Fire Management: The 2010 Cohesive Strategy Science Report, RMRS-GTR-262, pp. 8-9, <a href="https://www.fs.usda.gov/rm/pubs/rmrs_gtr262.pdf">https://www.fs.usda.gov/rm/pubs/rmrs_gtr262.pdf</a>.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[99]</div><div class="csl-right-inline">Caplan, P., 1993, “Cataloging Internet Resources”, <i>The Public-Access Computer Systems Review</i>, Vol. 4, No. 2, pp. 61—66.</div>
+    <div class="csl-left-margin">[99]</div><div class="csl-right-inline">Caplan, P., 1993, “Cataloging Internet Resources”, <i>The Public-Access Computer Systems Review</i>, Vol. 4, No. 2, pp. 61-66.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[100]</div><div class="csl-right-inline">Christou, A., 2024, Improving Knowledge Graph Understanding with Contextual Views, Doctoral dissertation, Wright State University, p. 18.</div>
@@ -403,19 +403,19 @@ Qian等 （2009a）<br>
     <div class="csl-left-margin">[102]</div><div class="csl-right-inline">Cribb, R., 2015, Historical Atlas of Indonesia, Routledge.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[103]</div><div class="csl-right-inline">Des Marais, D. J., Strauss, H., Summons, R. E., Hayes, J. M., 1992, “Carbon Isotope Evidence for the Stepwise Oxidation of the Proterozoic Environment”, <i>Nature</i>, Vol. 359, pp. 605—609.</div>
+    <div class="csl-left-margin">[103]</div><div class="csl-right-inline">Des Marais, D. J., Strauss, H., Summons, R. E., Hayes, J. M., 1992, “Carbon Isotope Evidence for the Stepwise Oxidation of the Proterozoic Environment”, <i>Nature</i>, Vol. 359, pp. 605-609.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[104]</div><div class="csl-right-inline">Deverell, W., Igler, D. (eds.), 2013, A Companion to California History, John Wiley &#38; Sons, pp. 21—22.</div>
+    <div class="csl-left-margin">[104]</div><div class="csl-right-inline">Deverell, W., Igler, D. (eds.), 2013, A Companion to California History, John Wiley &#38; Sons, pp. 21-22.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[105]</div><div class="csl-right-inline">Fitzwilliam, H., 1570, [Letter to Bess of Hardwick].</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[106]</div><div class="csl-right-inline">Fourney, M. E., 1971, “Advances in Holographic Photoelasticity”, in Gottenberg, W. G. (ed.), Symposium on Applications of Holography in Mechanics, August 23-25, 1971, University of Southern California, Los Angeles, California, ASME, pp. 17—38.</div>
+    <div class="csl-left-margin">[106]</div><div class="csl-right-inline">Fourney, M. E., 1971, “Advances in Holographic Photoelasticity”, in Gottenberg, W. G. (ed.), Symposium on Applications of Holography in Mechanics, August 23-25, 1971, University of Southern California, Los Angeles, California, ASME, pp. 17-38.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[107]</div><div class="csl-right-inline">Frese, K. S., Katus, H. A., Meder, B., 2013, “Next-Generation Sequencing: From Understanding Biology to Personalized Medicine”, <i>Biology</i>, Vol. 2, No. 1, pp. 378—398.</div>
+    <div class="csl-left-margin">[107]</div><div class="csl-right-inline">Frese, K. S., Katus, H. A., Meder, B., 2013, “Next-Generation Sequencing: From Understanding Biology to Personalized Medicine”, <i>Biology</i>, Vol. 2, No. 1, pp. 378-398.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[108]</div><div class="csl-right-inline">Anonymous, 2020, IEEE Approved Draft Standard for Information Technology--Telecommunications and Information Exchange between Systems Local and Metropolitan Area Networks--Specific Requirements Part 11: Wireless LAN Medium Access Control (MAC) and Physical Layer (PHY) Specifications Amendment 3: Wake-up Radio Operation, IEEE P802.11ba/D8.0-2020, IEEE.</div>
@@ -430,7 +430,7 @@ Qian等 （2009a）<br>
     <div class="csl-left-margin">[111]</div><div class="csl-right-inline">International Electrotechnical Commission (IEC), 2021, Software Interface for Maintenance Information Collection and Analysis (SIMICA): Exchanging Test Results and Session Information via the eXtensible Markup Language (XML), IEC/IEEE 61636-1:2021, IEEE.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[112]</div><div class="csl-right-inline">International Organization for Standardization, 年份不详, “ISO Homepage”, <a href="https://www.iso.org/home.html">https://www.iso.org/home.html</a>.</div>
+    <div class="csl-left-margin">[112]</div><div class="csl-right-inline">International Organization for Standardization, n.d., “ISO Homepage”, <a href="https://www.iso.org/home.html">https://www.iso.org/home.html</a>.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[113]</div><div class="csl-right-inline">ISO, 2016a, Atmosphères explosives — Partie 20-2: Caractéristiques des produits — Méthodes d’essai des poussières combustibles, ISO/IEC 80079-20-2:2016(fr).</div>
@@ -448,13 +448,13 @@ Qian等 （2009a）<br>
     <div class="csl-left-margin">[117]</div><div class="csl-right-inline">Kinchy, A., 2012, Seeds, Sciences, and Struggle: The Global Politics of Transgenic Crops, MIT Press, p. 50.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[118]</div><div class="csl-right-inline">Anonymous, 年份不详, “Library of Congress”, <a href="https://www.loc.gov/">https://www.loc.gov/</a>.</div>
+    <div class="csl-left-margin">[118]</div><div class="csl-right-inline">Anonymous, n.d., “Library of Congress”, <a href="https://www.loc.gov/">https://www.loc.gov/</a>.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[119]</div><div class="csl-right-inline">Myburg, A. A., Grattapaglia, D., Tuskan, G. A., Hellsten, U., Hayes, R. D., Grimwood, J., Jenkins, J., Lindquist, E., Tice, H., Bauer, D., Goodstein, D. M., Dubchak, I., Poliakov, A., Mizrachi, E., Kullan, A. R. K., Hussey, S. G., Pinard, D., van der Merwe, K., Singh, P., van Jaarsveld, I., Silva-Junior, O. B., Togawa, R. C., Pappas, M. R., Faria, D. A., Sansaloni, C. P., Petroli, C. D., Yang, X., Ranjan, P., Tschaplinski, T. J., Ye, C.-Y., Li, T., Sterck, L., Vanneste, K., Murat, F., Soler, M., Clemente, H. S., Saidi, N., Cassan-Wang, H., Dunand, C., Hefer, C. A., Bornberg-Bauer, E., Kersting, A. R., Vining, K., Amarasinghe, V., Ranik, M., Naithani, S., Elser, J., Boyd, A. E., Liston, A., Spatafora, J. W., Dharmwardhana, P., Raja, R., Sullivan, C., Romanel, E., Alves-Ferreira, M., Külheim, C., Foley, W., Carocha, V., Paiva, J., Kudrna, D., Brommonschenkel, S. H., Pasquali, G., Byrne, M., Rigault, P., Tibbits, J., Spokevicius, A., Jones, R. C., Steane, D. A., Vaillancourt, R. E., Potts, B. M., Joubert, F., Barry, K., Pappas, G. J., Strauss, S. H., Jaiswal, P., Grima-Pettenati, J., Salse, J., Van de Peer, Y., Rokhsar, D. S., Schmutz, J., 2014, “The Genome of <i>Eucalyptus grandis</i>”, <i>Nature</i>, Vol. 510, pp. 356—362.</div>
+    <div class="csl-left-margin">[119]</div><div class="csl-right-inline">Myburg, A. A., Grattapaglia, D., Tuskan, G. A., Hellsten, U., Hayes, R. D., Grimwood, J., Jenkins, J., Lindquist, E., Tice, H., Bauer, D., Goodstein, D. M., Dubchak, I., Poliakov, A., Mizrachi, E., Kullan, A. R. K., Hussey, S. G., Pinard, D., van der Merwe, K., Singh, P., van Jaarsveld, I., Silva-Junior, O. B., Togawa, R. C., Pappas, M. R., Faria, D. A., Sansaloni, C. P., Petroli, C. D., Yang, X., Ranjan, P., Tschaplinski, T. J., Ye, C.-Y., Li, T., Sterck, L., Vanneste, K., Murat, F., Soler, M., Clemente, H. S., Saidi, N., Cassan-Wang, H., Dunand, C., Hefer, C. A., Bornberg-Bauer, E., Kersting, A. R., Vining, K., Amarasinghe, V., Ranik, M., Naithani, S., Elser, J., Boyd, A. E., Liston, A., Spatafora, J. W., Dharmwardhana, P., Raja, R., Sullivan, C., Romanel, E., Alves-Ferreira, M., Külheim, C., Foley, W., Carocha, V., Paiva, J., Kudrna, D., Brommonschenkel, S. H., Pasquali, G., Byrne, M., Rigault, P., Tibbits, J., Spokevicius, A., Jones, R. C., Steane, D. A., Vaillancourt, R. E., Potts, B. M., Joubert, F., Barry, K., Pappas, G. J., Strauss, S. H., Jaiswal, P., Grima-Pettenati, J., Salse, J., Van de Peer, Y., Rokhsar, D. S., Schmutz, J., 2014, “The Genome of <i>Eucalyptus grandis</i>”, <i>Nature</i>, Vol. 510, pp. 356-362.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[120]</div><div class="csl-right-inline">Park, J.-R., Tosaka, Y., 2010, “Metadata Quality Control in Digital Repositories and Collections: Criteria, Semantics, and Mechanisms”, <i>Cataloging &#38; Classification Quarterly</i>, Vol. 48, No. 8, pp. 696—715.</div>
+    <div class="csl-left-margin">[120]</div><div class="csl-right-inline">Park, J.-R., Tosaka, Y., 2010, “Metadata Quality Control in Digital Repositories and Collections: Criteria, Semantics, and Mechanisms”, <i>Cataloging &#38; Classification Quarterly</i>, Vol. 48, No. 8, pp. 696-715.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[121]</div><div class="csl-right-inline">Peebles, P. Z., Jr., 2001, Probability, Random Variables, and Random Signal Principles, 4th ed., McGraw-Hill.</div>
@@ -472,7 +472,7 @@ Qian等 （2009a）<br>
     <div class="csl-left-margin">[125]</div><div class="csl-right-inline">Sadock, B. J., Sadock, V. A., Ruiz, P., Kaplan, H. I. (eds.), 2009, Kaplan &#38; Sadock’s Comprehensive Textbook of Psychiatry, 9th ed., Wolters Kluwer Health/Lippincott Williams &#38; Wilkins.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[126]</div><div class="csl-right-inline">Saito, M., Miyazaki, K., 2006, “Jadeite-Bearing Metagabbro in Serpentinite Melange of the ‘Kurosegawa Belt’ in Izumi Town, Yatsushiro City, Kumamoto Prefecture, Central Kyushu”, <i>Bulletin of the Geological Survey of Japan</i>, Vol. 57, No. 5/6, pp. 169—176.</div>
+    <div class="csl-left-margin">[126]</div><div class="csl-right-inline">Saito, M., Miyazaki, K., 2006, “Jadeite-Bearing Metagabbro in Serpentinite Melange of the ‘Kurosegawa Belt’ in Izumi Town, Yatsushiro City, Kumamoto Prefecture, Central Kyushu”, <i>Bulletin of the Geological Survey of Japan</i>, Vol. 57, No. 5/6, pp. 169-176.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[127]</div><div class="csl-right-inline">Santer, R. D., Akanyeti, O., 2025, “Using Artificial Neural Networks to Explain the Attraction of Jewel Beetles (Coleoptera: Buprestidae) to Colored Traps”, <i>Insect Science</i>, <a href="https://webofscience.clarivate.cn/wos/woscc/full-record/WOS:001398099800001">https://webofscience.clarivate.cn/wos/woscc/full-record/WOS:001398099800001</a>.</div>
@@ -493,19 +493,19 @@ Qian等 （2009a）<br>
     <div class="csl-left-margin">[132]</div><div class="csl-right-inline">Tristram, M., Skarshewski, P., Tristram, I., Mossel, B., 2022, Storage and delivery system, AU2022228203A1.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[133]</div><div class="csl-right-inline">United Nations Department of Economic and Social Affairs, 年份不详, United Nations E-Government Survey 2024: Accelerating Digital Transformation for Sustainable Development, <a href="https://publicadministration.un.org/egovkb/en-us/Reports/UN-E-Government-Survey-2024">https://publicadministration.un.org/egovkb/en-us/Reports/UN-E-Government-Survey-2024</a>.</div>
+    <div class="csl-left-margin">[133]</div><div class="csl-right-inline">United Nations Department of Economic and Social Affairs, n.d., United Nations E-Government Survey 2024: Accelerating Digital Transformation for Sustainable Development, <a href="https://publicadministration.un.org/egovkb/en-us/Reports/UN-E-Government-Survey-2024">https://publicadministration.un.org/egovkb/en-us/Reports/UN-E-Government-Survey-2024</a>.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[134]</div><div class="csl-right-inline">U.S. Department of Transportation Federal Highway Administration, 1990, Guidelines for Handling Excavated Acid-Producing Materials, PB 91-194001, U.S. Department of Commerce National Information Service, p. 25.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[135]</div><div class="csl-right-inline">Veen, P. H. van der, Muller, M., Vincken, K. L., Witkamp, T. D., Mali, W. P. T. M., van der Graaf, Y., Geerlings, M. I., SMART-MR Study Group, 2014, “Longitudinal Changes in Brain Volumes and Cerebrovascular Lesions on MRI in Patients with Manifest Arterial Disease: The SMART-MR Study”, <i>Journal of the Neurological Sciences</i>, Vol. 337, No. 1/2, pp. 112—118.</div>
+    <div class="csl-left-margin">[135]</div><div class="csl-right-inline">Veen, P. H. van der, Muller, M., Vincken, K. L., Witkamp, T. D., Mali, W. P. T. M., van der Graaf, Y., Geerlings, M. I., SMART-MR Study Group, 2014, “Longitudinal Changes in Brain Volumes and Cerebrovascular Lesions on MRI in Patients with Manifest Arterial Disease: The SMART-MR Study”, <i>Journal of the Neurological Sciences</i>, Vol. 337, No. 1/2, pp. 112-118.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[136]</div><div class="csl-right-inline">Wang, S., 2022, “Application of Improved SOM Neural Network in Intelligent Auditing of Hospital Financial Vouchers”, in 2022 6th Asian Conference on Artificial Intelligence Technology, p. 2.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[137]</div><div class="csl-right-inline">Weinstein, L., Swartz, M. N., 1974, “Pathogenic Properties of Invading Microorganisms”, in Sodeman, W. A., Jr., Sodeman, W. A. (eds.), Pathologic Physiology: Mechanisms of Disease, 5th ed., Saunders, pp. 457—472.</div>
+    <div class="csl-left-margin">[137]</div><div class="csl-right-inline">Weinstein, L., Swartz, M. N., 1974, “Pathogenic Properties of Invading Microorganisms”, in Sodeman, W. A., Jr., Sodeman, W. A. (eds.), Pathologic Physiology: Mechanisms of Disease, 5th ed., Saunders, pp. 457-472.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[138]</div><div class="csl-right-inline">Yu, Y., Pan, E., Wang, X., Wu, Y., Mei, X., Ma, J., 2024, “Unmixing before Fusion: A Generalized Paradigm for Multi-Source-Based Hyperspectral Image Synthesis”, in CVPR, p. 4.</div>
@@ -517,7 +517,7 @@ Qian等 （2009a）<br>
     <div class="csl-left-margin">[140]</div><div class="csl-right-inline">Zhong, X., Yan, Q., Li, G., 2022, Long Time Series Nighttime Light Dataset of China: 2000–2020, Global Change Research Data Publishing &#38; Repository, <a href="https://www.geodoi.ac.cn/edoi.aspx?DOI=10.3974/geodb.2022.06.01.V1">https://www.geodoi.ac.cn/edoi.aspx?DOI=10.3974/geodb.2022.06.01.V1</a>.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[141]</div><div class="csl-right-inline">Zotero, 年份不详, “[Zotero Download]”, <a href="https://www.zotero.org/download/">https://www.zotero.org/download/</a>.</div>
+    <div class="csl-left-margin">[141]</div><div class="csl-right-inline">Zotero, n.d., “[Zotero Download]”, <a href="https://www.zotero.org/download/">https://www.zotero.org/download/</a>.</div>
   </div>
 </div>
 
@@ -574,13 +574,13 @@ Qian等 （2009a）<br>
     <div class="csl-left-margin">[15]</div><div class="csl-right-inline">赵一一，钱二，孙三，李四，周五，吴六，郑七，王八，2008：《中国心理学的过去与未来》，《心理学报》第40卷，第210—215页。</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[16]</div><div class="csl-right-inline">Auerbach, J. S., 1993, “The Origins of Narcissism and Narcissistic Personality Disorder: A Theoretical and Empirical Reformulation”, in Bornstein, M. F. (ed.), Handbook of Child Psychology: Vol. 4. Socialization, Personality, and Social Development, 4th ed., Wiley, pp. 43—110.</div>
+    <div class="csl-left-margin">[16]</div><div class="csl-right-inline">Auerbach, J. S., 1993, “The Origins of Narcissism and Narcissistic Personality Disorder: A Theoretical and Empirical Reformulation”, in Bornstein, M. F. (ed.), Handbook of Child Psychology: Vol. 4. Socialization, Personality, and Social Development, 4th ed., Wiley, pp. 43-110.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[17]</div><div class="csl-right-inline">Australian Bureau of Statistics, 1991, Estimated Resident Population by Age and Sex in Statistical Local Areas, New South Wales, June 1990, 3209.1, Author.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[18]</div><div class="csl-right-inline">Bergmann, P. G., 1993, “Relativity”, in The New Encyclopedia Britannica, Encyclopedia Britannica, pp. 501—508.</div>
+    <div class="csl-left-margin">[18]</div><div class="csl-right-inline">Bergmann, P. G., 1993, “Relativity”, in The New Encyclopedia Britannica, Encyclopedia Britannica, pp. 501-508.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[19]</div><div class="csl-right-inline">Burin, D., Kilteni, K., Rabuffetti, M., Slater, M., Pia, L., 2019, “Body Ownership Increases the Interference between Observed and Executed Movements”, <i>PLOS ONE</i>, Vol. 14, No. 1.</div>
@@ -592,7 +592,7 @@ Qian等 （2009a）<br>
     <div class="csl-left-margin">[21]</div><div class="csl-right-inline">Huestegge, S. M., Raettig, T., Huestegge, L., 2019, “Are Face-Incongruent Voices Harder to Process? Effects of Face–Voice Gender Incongruency on Basic Cognitive Information Processing”, <i>Experimental Psychology</i>.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[22]</div><div class="csl-right-inline">Klatzky, R., 1998, “Allocentric and Egocentric Spatial Representations: Definitions, Distinctions, and Interconnections”, in Freksa, C., Habel, C., Wender, K. F. (eds.), Lecture Notes in Artificial Intelligence: Vol. 1404: Spatial Cognition: An Interdisciplinary Approach to Representing and Processing Spatial Knowledge, Springer-Verlag, pp. 1—17.</div>
+    <div class="csl-left-margin">[22]</div><div class="csl-right-inline">Klatzky, R., 1998, “Allocentric and Egocentric Spatial Representations: Definitions, Distinctions, and Interconnections”, in Freksa, C., Habel, C., Wender, K. F. (eds.), Lecture Notes in Artificial Intelligence: Vol. 1404: Spatial Cognition: An Interdisciplinary Approach to Representing and Processing Spatial Knowledge, Springer-Verlag, pp. 1-17.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[23]</div><div class="csl-right-inline">Lanktree, C. B., Briere, J. N., 1991, “Early Data on the Trauma Symptom Checklist for Children (TSC-C)”, in Paper presented at the meeting of the American Professional Society on the Abuse of Children.</div>
@@ -607,10 +607,10 @@ Qian等 （2009a）<br>
     <div class="csl-left-margin">[26]</div><div class="csl-right-inline">Mitchell, T. R., Larson, J. R., 1987, People in Organizations: An Introduction to Organizational Behavior, 3rd ed., McGraw-Hill series in management, McGraw-Hill.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[27]</div><div class="csl-right-inline">Mou, W., McNamara, T. P., 2002, “Intrinsic Frames of Reference in Spatial Memory”, <i>Journal of Experimental Psychology: Learning, Memory, and Cognition</i>, Vol. 28, pp. 162—170.</div>
+    <div class="csl-left-margin">[27]</div><div class="csl-right-inline">Mou, W., McNamara, T. P., 2002, “Intrinsic Frames of Reference in Spatial Memory”, <i>Journal of Experimental Psychology: Learning, Memory, and Cognition</i>, Vol. 28, pp. 162-170.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[28]</div><div class="csl-right-inline">Mou, W., Zhang, K., McNamara, T. P., 2004, “Frames of Reference in Spatial Memories Acquired from Language”, <i>Journal of Experimental Psychology: Learning, Memory, and Cognition</i>, Vol. 30, pp. 171—180.</div>
+    <div class="csl-left-margin">[28]</div><div class="csl-right-inline">Mou, W., Zhang, K., McNamara, T. P., 2004, “Frames of Reference in Spatial Memories Acquired from Language”, <i>Journal of Experimental Psychology: Learning, Memory, and Cognition</i>, Vol. 30, pp. 171-180.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[29]</div><div class="csl-right-inline">Ruby, J., Fulton, C., 1993, “Beyond Redlining: Editing Software That Works”, in Poster session presented at the annual meeting of the Society for Scholarly Publishing.</div>
@@ -619,10 +619,10 @@ Qian等 （2009a）<br>
     <div class="csl-left-margin">[30]</div><div class="csl-right-inline">Sadie, S. (ed.), 1980, The New Grove Dictionary of Music and Musicians, 6th ed., Macmillan.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[31]</div><div class="csl-right-inline">Wang, D. F., Cui, H., 2004, “Theoretical Analysis of the Seven Factor Model of Chinese Personality”, in Wang, D. F., Hou, Y. B. (eds.), Selected Papers on Personality and Social Psychology, Peking University Press, pp. 46—84.</div>
+    <div class="csl-left-margin">[31]</div><div class="csl-right-inline">Wang, D. F., Cui, H., 2004, “Theoretical Analysis of the Seven Factor Model of Chinese Personality”, in Wang, D. F., Hou, Y. B. (eds.), Selected Papers on Personality and Social Psychology, Peking University Press, pp. 46-84.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[32]</div><div class="csl-right-inline">Wolchik, S. A., West, S. G., Sandler, I. N., Tein, J. Y., Coatsworth, D., Lengua, L., Weiss, L., Anderson, E. R., Greene, S. M., Griffin, W. A., 2000, “An Experimental Evaluation of Theory-Based Mother and Mother-Child Programs for Children of Divorce”, <i>Journal of Consulting and Clinical Psychology</i>, Vol. 68, No. 5, pp. 843—856.</div>
+    <div class="csl-left-margin">[32]</div><div class="csl-right-inline">Wolchik, S. A., West, S. G., Sandler, I. N., Tein, J. Y., Coatsworth, D., Lengua, L., Weiss, L., Anderson, E. R., Greene, S. M., Griffin, W. A., 2000, “An Experimental Evaluation of Theory-Based Mother and Mother-Child Programs for Children of Divorce”, <i>Journal of Consulting and Clinical Psychology</i>, Vol. 68, No. 5, pp. 843-856.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[33]</div><div class="csl-right-inline">Yu, L., 2000, Phonological Representation and Processing in Chinese Spoken Language Production, Unpublished doctorial dissertation, Beijing Normal University.</div>
@@ -769,7 +769,7 @@ Qian等 （2009a）<br>
     <div class="csl-left-margin">[44]</div><div class="csl-right-inline">Brooks, P., 2000, Troubling Confessions: Speaking Guilt in Law and Literature, University of Chicago Press.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[45]</div><div class="csl-right-inline">Chamberlain, H. B., 1993, “On the Search for Civil Society in China”, <i>Modern China</i>, Vol. 19, No. 2, pp. 199—215.</div>
+    <div class="csl-left-margin">[45]</div><div class="csl-right-inline">Chamberlain, H. B., 1993, “On the Search for Civil Society in China”, <i>Modern China</i>, Vol. 19, No. 2, pp. 199-215.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[46]</div><div class="csl-right-inline">Anonymous, 1969, Nixon to Kissinger.</div>
@@ -778,7 +778,7 @@ Qian等 （2009a）<br>
     <div class="csl-left-margin">[47]</div><div class="csl-right-inline">Polo, M., 1997, The Travels of Marco Polo, translated by Marsden, W., Cumberland House.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[48]</div><div class="csl-right-inline">Schfield, R. S., 1983, “The Impact of Scarcity and Plenty on Population Change in England”, in Rotberg, R. I., Rabb, T. K. (eds.), Hunger and History: The Impact of Changing Food Production and Consumption Pattern on Society, Cambridge University Press, pp. 55—88.</div>
+    <div class="csl-left-margin">[48]</div><div class="csl-right-inline">Schfield, R. S., 1983, “The Impact of Scarcity and Plenty on Population Change in England”, in Rotberg, R. I., Rabb, T. K. (eds.), Hunger and History: The Impact of Changing Food Production and Consumption Pattern on Society, Cambridge University Press, pp. 55-88.</div>
   </div>
 </div>
 
@@ -1423,7 +1423,7 @@ Qian等 （2009a）<br>
     <div class="csl-left-margin">[211]</div><div class="csl-right-inline">Alford, W. P., 1995, To Steal a Book Is an Elegant Offense: Intellectual Property Law in Chinese Civilization, Stanford University Press.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[212]</div><div class="csl-right-inline">Brandeis, L. D., 1913, “What Publicity Can Do”, <i>Harper’s Weekly</i>, pp. 10—13, <a href="http://archive.org/details/sim_harpers-weekly_harpers-weekly_1913-12-20_58_2974">http://archive.org/details/sim_harpers-weekly_harpers-weekly_1913-12-20_58_2974</a>.</div>
+    <div class="csl-left-margin">[212]</div><div class="csl-right-inline">Brandeis, L. D., 1913, “What Publicity Can Do”, <i>Harper’s Weekly</i>, pp. 10-13, <a href="http://archive.org/details/sim_harpers-weekly_harpers-weekly_1913-12-20_58_2974">http://archive.org/details/sim_harpers-weekly_harpers-weekly_1913-12-20_58_2974</a>.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[213]</div><div class="csl-right-inline">Chevallier, J., 2003, L’Etat de droit, 4th ed., Montchrestien.</div>
@@ -1432,7 +1432,7 @@ Qian等 （2009a）<br>
     <div class="csl-left-margin">[214]</div><div class="csl-right-inline">Anonymous, 1984, Chevron U.S.A., Inc. <i>v.</i> Natural Resources Defense Council, Inc., p. 837.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[215]</div><div class="csl-right-inline">Cohen, J. E., 1986, “The Dynamics of the ‘Revolving Door’ on the FCC”, <i>American Journal of Political Science</i>, Vol. 30, No. 4, pp. 689—708.</div>
+    <div class="csl-left-margin">[215]</div><div class="csl-right-inline">Cohen, J. E., 1986, “The Dynamics of the ‘Revolving Door’ on the FCC”, <i>American Journal of Political Science</i>, Vol. 30, No. 4, pp. 689-708.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[216]</div><div class="csl-right-inline">Falzea, A., 1947, L’offerta reale e la liberazione coattiva del debitore, Giuffrè.</div>
@@ -1450,7 +1450,7 @@ Qian等 （2009a）<br>
     <div class="csl-left-margin">[220]</div><div class="csl-right-inline">Anonymous, 1987b, R. <i>v.</i> Panel on Take-Overs and Mergers, <i>Ex Parte</i> Datafin Plc, p. 815.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[221]</div><div class="csl-right-inline">Reich, C. A., 1964, “The New Property”, <i>The Yale Law Journal</i>, Vol. 73, No. 5, pp. 733—787.</div>
+    <div class="csl-left-margin">[221]</div><div class="csl-right-inline">Reich, C. A., 1964, “The New Property”, <i>The Yale Law Journal</i>, Vol. 73, No. 5, pp. 733-787.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[222]</div><div class="csl-right-inline">Roxin, C., 2005, Strafrecht Allgemeiner Teil, 4th ed.</div>
@@ -1471,7 +1471,7 @@ Qian等 （2009a）<br>
     <div class="csl-left-margin">[1]</div><div class="csl-right-inline">Anonymous, 2017, Accelerated Experiental Dynamic Psychotherapy (AEDP) Supervision, American Pychological Association.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[2]</div><div class="csl-right-inline">Ahmann, E., Tuttle, L. J., Saviet, M., Wright, S. D., 2018, “A Descriptive Review of ADHD Coaching Research: Implications for College Students”, <i>Journal of Postsecondary Education and Disability</i>, Vol. 31, No. 1, pp. 17—39.</div>
+    <div class="csl-left-margin">[2]</div><div class="csl-right-inline">Ahmann, E., Tuttle, L. J., Saviet, M., Wright, S. D., 2018, “A Descriptive Review of ADHD Coaching Research: Implications for College Students”, <i>Journal of Postsecondary Education and Disability</i>, Vol. 31, No. 1, pp. 17-39.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[3]</div><div class="csl-right-inline">Alonso-Tapia, J., Nieto, C., Merino-Tejedor, E., Huertas, J. A., Ruiz, M., 2018, Situated Goals Questionnaire for University Students (SGQ-U, CMS-U), PsycTESTS, <a href="https://doi.org/10.1037/t66267-000">https://doi.org/10.1037/t66267-000</a>.</div>
@@ -1492,22 +1492,22 @@ Qian等 （2009a）<br>
     <div class="csl-left-margin">[8]</div><div class="csl-right-inline">American Psychological Association, 2017, Ethical Principles of Psychologists and Code of Conduct, <a href="https://www.apa.org/ethics/code/index.aspx">https://www.apa.org/ethics/code/index.aspx</a>.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[9]</div><div class="csl-right-inline">American Psychological Association, 年份不详, APA Dictionary of Psychology.</div>
+    <div class="csl-left-margin">[9]</div><div class="csl-right-inline">American Psychological Association, n.d., APA Dictionary of Psychology.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[10]</div><div class="csl-right-inline">American Psychological Association, 年份不详, “Positive Transference”, in APA Dictionary of Psychology.</div>
+    <div class="csl-left-margin">[10]</div><div class="csl-right-inline">American Psychological Association, n.d., “Positive Transference”, in APA Dictionary of Psychology.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[11]</div><div class="csl-right-inline">Anonymous, 1990, American With Disabilities Act of 1990.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[12]</div><div class="csl-right-inline">Anderson, M., 2018, “Getting Consistent with Consequences”, <i>Educational Leadership</i>, Vol. 76, No. 1, pp. 26—33.</div>
+    <div class="csl-left-margin">[12]</div><div class="csl-right-inline">Anderson, M., 2018, “Getting Consistent with Consequences”, <i>Educational Leadership</i>, Vol. 76, No. 1, pp. 26-33.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[13]</div><div class="csl-right-inline">APA Education [@APAEducation], 2018, “College Students Are Forming Mental-Health Clubs—and They’re Making a Difference @washingtonpost [Thumbnail with Link Attached]”, Twitter, June 29, <a href="https://twitter.com/apaeducation/status/1012810490530140161">https://twitter.com/apaeducation/status/1012810490530140161</a>.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[14]</div><div class="csl-right-inline">APA Style [@APA_Style], 年份不详, “Tweets”, Twitter, <a href="https://twitter.com/APA_Style">https://twitter.com/APA_Style</a>.</div>
+    <div class="csl-left-margin">[14]</div><div class="csl-right-inline">APA Style [@APA_Style], n.d., “Tweets”, Twitter, <a href="https://twitter.com/APA_Style">https://twitter.com/APA_Style</a>.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[15]</div><div class="csl-right-inline">Aristotle, 1994, Poetics, translated by Butcher, S. H., The Internet Classics Archive.</div>
@@ -1528,10 +1528,10 @@ Qian等 （2009a）<br>
     <div class="csl-left-margin">[20]</div><div class="csl-right-inline">Baer, R. A., 2015, Unpublished Raw Data on the Correlations between the Five Facet Mindfulness Questionnaire and the Kentucky Inventory of Mindfulness Skills, University of Kentucky.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[21]</div><div class="csl-right-inline">Balsam, K. F., Martell, C. R., Jones, K. P., Safren, S. A., 2019, “Affirmative Cognitive Behavior Therapy with Sexual and Gender Minority People”, in Iwamasa, G. Y., Hays, P. A. (eds.), Culturally Responsive Cognitive Behavior Therapy: Practice and Supervision, 2nd ed., American Psychological Association, pp. 287—314.</div>
+    <div class="csl-left-margin">[21]</div><div class="csl-right-inline">Balsam, K. F., Martell, C. R., Jones, K. P., Safren, S. A., 2019, “Affirmative Cognitive Behavior Therapy with Sexual and Gender Minority People”, in Iwamasa, G. Y., Hays, P. A. (eds.), Culturally Responsive Cognitive Behavior Therapy: Practice and Supervision, 2nd ed., American Psychological Association, pp. 287-314.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[22]</div><div class="csl-right-inline">Bergeson, S., 2019, “Really Cool Neutral Plasmas”, <i>Science</i>, Vol. 363, No. 6422, pp. 33—34.</div>
+    <div class="csl-left-margin">[22]</div><div class="csl-right-inline">Bergeson, S., 2019, “Really Cool Neutral Plasmas”, <i>Science</i>, Vol. 363, No. 6422, pp. 33-34.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[23]</div><div class="csl-right-inline">Beyoncé, 2016, Formation, Parkwood; Columbia.</div>
@@ -1543,7 +1543,7 @@ Qian等 （2009a）<br>
     <div class="csl-left-margin">[25]</div><div class="csl-right-inline">Blair, C. B., 2015–2020, Stress, Self-Regulation and Psychopathology in Middle Childhood, Grant 5R01HD081252-04, Eunice Kennedy Shriver National Institute of Child Health &#38; Human Development, <a href="https://projectreporter.nih.gov/project_info_details.cfm?aid=9473071&#38;icde=40092311">https://projectreporter.nih.gov/project_info_details.cfm?aid=9473071&#38;icde=40092311</a>.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[26]</div><div class="csl-right-inline">Boddy, J., Neumann, T., Jennings, S., Morrow, V., Alderson, P., Rees, R., Gibson, W., 年份不详, “Ethics Principles”, The research ethics guidebook: A resource for social scientists, <a href="http://www.ethicsguidebook.ac.uk/EthicsPrinciples">http://www.ethicsguidebook.ac.uk/EthicsPrinciples</a>.</div>
+    <div class="csl-left-margin">[26]</div><div class="csl-right-inline">Boddy, J., Neumann, T., Jennings, S., Morrow, V., Alderson, P., Rees, R., Gibson, W., n.d., “Ethics Principles”, The research ethics guidebook: A resource for social scientists, <a href="http://www.ethicsguidebook.ac.uk/EthicsPrinciples">http://www.ethicsguidebook.ac.uk/EthicsPrinciples</a>.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[27]</div><div class="csl-right-inline">Bologna, C., 2018, “What Happens to Your Mind and Body When You Feel Homesick?”, HuffPost, June 27, <a href="https://www.huffingtonpost.com/entry/what-happens-mind-body-homesick_us_5b201ebde4b09d7a3d77eee1">https://www.huffingtonpost.com/entry/what-happens-mind-body-homesick_us_5b201ebde4b09d7a3d77eee1</a>.</div>
@@ -1561,7 +1561,7 @@ Qian等 （2009a）<br>
     <div class="csl-left-margin">[31]</div><div class="csl-right-inline">British Cardiovascular Society Working Group, 2016, British Cardiovascular Society Working Group Report: Out-of-Hours Cardiovascular Care: Management of Cardiac Emergencies and Hospital in-Patients, British Cardiovascular Society, <a href="http://www.bcs.com/documents/BCSOOHWP_Final_Report_05092016.pdf">http://www.bcs.com/documents/BCSOOHWP_Final_Report_05092016.pdf</a>.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[32]</div><div class="csl-right-inline">Bronfenbrenner, U., 2005, “The Social Ecology of Human Development: A Retrospective Conclusion”, in Bronfenbrenner, U. (ed.), Making Human Beings Human: Bioecological Perspectives on Human Development, SAGE Publications, pp. 27—40.</div>
+    <div class="csl-left-margin">[32]</div><div class="csl-right-inline">Bronfenbrenner, U., 2005, “The Social Ecology of Human Development: A Retrospective Conclusion”, in Bronfenbrenner, U. (ed.), Making Human Beings Human: Bioecological Perspectives on Human Development, SAGE Publications, pp. 27-40.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[33]</div><div class="csl-right-inline">Brown, L. S., 2018, Feminist Therapy, 2nd ed., American Psychological Association.</div>
@@ -1594,7 +1594,7 @@ Qian等 （2009a）<br>
     <div class="csl-left-margin">[42]</div><div class="csl-right-inline">Canan, E., Vasilev, J., 2019, Lecture Notes on Resource Allocation.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[43]</div><div class="csl-right-inline">Carcavilla González, N., 2015, “Auditory Sensory Therapy: Brain Activation through Music”, in Garcia Meilán, J. J. (ed.), Guía Práctica de Terapias Estimulativas En El Alzhéimer, Editorial Síntesis, pp. 67—86.</div>
+    <div class="csl-left-margin">[43]</div><div class="csl-right-inline">Carcavilla González, N., 2015, “Auditory Sensory Therapy: Brain Activation through Music”, in Garcia Meilán, J. J. (ed.), Guía Práctica de Terapias Estimulativas En El Alzhéimer, Editorial Síntesis, pp. 67-86.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[44]</div><div class="csl-right-inline">Cardoza, D., Morris, J. K., Myers, H. F., Rodriguez, N., 2000, Acculturative Stress Inventory (ASI), ETS TestLink.</div>
@@ -1603,7 +1603,7 @@ Qian等 （2009a）<br>
     <div class="csl-left-margin">[45]</div><div class="csl-right-inline">Centers for Disease Control and Prevention, 2018, “People at High Risk of Developing Flu-Related Complications”, January 23, <a href="https://www.cdc.gov/flu/about/disease/high_risk.htm">https://www.cdc.gov/flu/about/disease/high_risk.htm</a>.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[46]</div><div class="csl-right-inline">Chaves-Morillo, V., Gómez Calero, C., Fernández-Muñoz, J. J., Toledano-Muñoz, A., Fernández-Heute, J., Martinez-Monge, N., Palacios-Ceña, D., Peñacoba-Puente, C., 2018, “Sensorineural Anosmia: Relationship between Subtype, Recognition Time, and Age”, <i>Clínica y Salud</i>, Vol. 28, No. 3, pp. 155—161.</div>
+    <div class="csl-left-margin">[46]</div><div class="csl-right-inline">Chaves-Morillo, V., Gómez Calero, C., Fernández-Muñoz, J. J., Toledano-Muñoz, A., Fernández-Heute, J., Martinez-Monge, N., Palacios-Ceña, D., Peñacoba-Puente, C., 2018, “Sensorineural Anosmia: Relationship between Subtype, Recognition Time, and Age”, <i>Clínica y Salud</i>, Vol. 28, No. 3, pp. 155-161.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[47]</div><div class="csl-right-inline">Childish Gambino, 2018, This Is America, mcDJ; RCA.</div>
@@ -1627,7 +1627,7 @@ Qian等 （2009a）<br>
     <div class="csl-left-margin">[53]</div><div class="csl-right-inline">De Boer, D., LaFavor, T., 2018, The Art and Significance of Successfully Identifying Resilient Individuals A Person-Focused Approach.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[54]</div><div class="csl-right-inline">De Vries, R., Nieuwenhuijze, M., Buitendijk, S. E., the members of Midwifery Science Work Group, 2013, “What Does It Take to Have a Strong and Independent Profession of Midwifery? Lessons from the Netherlands”, <i>Midwifery</i>, Vol. 29, No. 10, pp. 1122—1128.</div>
+    <div class="csl-left-margin">[54]</div><div class="csl-right-inline">De Vries, R., Nieuwenhuijze, M., Buitendijk, S. E., the members of Midwifery Science Work Group, 2013, “What Does It Take to Have a Strong and Independent Profession of Midwifery? Lessons from the Netherlands”, <i>Midwifery</i>, Vol. 29, No. 10, pp. 1122-1128.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[55]</div><div class="csl-right-inline">Anonymous, 2016, Defining and Delimiting the Exemptions for Executive, Administrative, Professional, Outside Sales and Computer Employees, p. 32391.</div>
@@ -1687,7 +1687,7 @@ Qian等 （2009a）<br>
     <div class="csl-left-margin">[73]</div><div class="csl-right-inline">Gold, M. (ed.), 1999, The Complete Social Scientist: A Kurt Lewin Reader, American Psychological Association.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[74]</div><div class="csl-right-inline">Goldin-Meadow, S., 2015, “Gesture and Cognitive Development”, in Liben, L. S., Mueller, U. (eds.), Handbook of Child Psychology and Developmental Science, 7th ed., John Wiley &#38; Sons, pp. 339—380.</div>
+    <div class="csl-left-margin">[74]</div><div class="csl-right-inline">Goldin-Meadow, S., 2015, “Gesture and Cognitive Development”, in Liben, L. S., Mueller, U. (eds.), Handbook of Child Psychology and Developmental Science, 7th ed., John Wiley &#38; Sons, pp. 339-380.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[75]</div><div class="csl-right-inline">Goldman, C., 2018, “The Complicated Calibration of Love, Especially in Adoption”, <i>Chicago Tribune</i>, November 28.</div>
@@ -1696,7 +1696,7 @@ Qian等 （2009a）<br>
     <div class="csl-left-margin">[76]</div><div class="csl-right-inline">Anonymous, 1987, Goodbye Children, Nouvelles Éditions de Films.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[77]</div><div class="csl-right-inline">Google, 年份不详, Google Maps Directions for Driving from La Paz, Bolivia, to Lima, Peru.</div>
+    <div class="csl-left-margin">[77]</div><div class="csl-right-inline">Google, n.d., Google Maps Directions for Driving from La Paz, Bolivia, to Lima, Peru.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[78]</div><div class="csl-right-inline">Graham, G., 2019, “Behaviorism”, in Zalta, E. N. (ed.), The Stanford Encyclopedia of Philosophy, Summer 2019 ed., Stanford University.</div>
@@ -1717,7 +1717,7 @@ Qian等 （2009a）<br>
     <div class="csl-left-margin">[83]</div><div class="csl-right-inline">Harwell, M., 2018, Don’t Expect Too Much: The Limited Usefulness of Common SES Measures and a Prescription for Change, Policy brief, National Education Policy Center, <a href="https://nepc.colorado.edu/publication/SES">https://nepc.colorado.edu/publication/SES</a>.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[84]</div><div class="csl-right-inline">Heidegger, M., 2008, “On the Essence of Truth”, translated by Sallis, J., in Krell, D. F. (ed.), Basic Writings, Harper Perennial Modern Thought, pp. 111—138.</div>
+    <div class="csl-left-margin">[84]</div><div class="csl-right-inline">Heidegger, M., 2008, “On the Essence of Truth”, translated by Sallis, J., in Krell, D. F. (ed.), Basic Writings, Harper Perennial Modern Thought, pp. 111-138.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[85]</div><div class="csl-right-inline">Hess, A., 2019, “Cats Who Take Direction”, <i>The New York Times</i>, January 3, p. C1.</div>
@@ -1750,7 +1750,7 @@ Qian等 （2009a）<br>
     <div class="csl-left-margin">[94]</div><div class="csl-right-inline">Hutcheson, V. H., 2012, Dealing with Dual Differences: Social Coping Strategies of Gifted and Lesbian, Gay, Bisexual, Transgender, and Queer Adolescents, Master’s thesis, The College of William &#38; Mary.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[95]</div><div class="csl-right-inline">Kalnay, E., Kanamitsu, M., Kistler, R., Collins, W., Deaven, D., Gandin, L., Iredell, M., Saha, S., White, G., Wollen, J., Zhu, Y., Chelliah, M., Ebisuzaki, W., Higgins, W., Janowiak, J., Mo, K. C., Ropelewski, C., Wang, J., Leetma, A., Aaron, A., Court, B. B. C., Joseph, D., 1996, “The NCEP/NCAR 40-Year Reanalysis Project”, <i>Bulletin of the American Meteorological Society</i>, Vol. 77, No. 3, pp. 437—471.</div>
+    <div class="csl-left-margin">[95]</div><div class="csl-right-inline">Kalnay, E., Kanamitsu, M., Kistler, R., Collins, W., Deaven, D., Gandin, L., Iredell, M., Saha, S., White, G., Wollen, J., Zhu, Y., Chelliah, M., Ebisuzaki, W., Higgins, W., Janowiak, J., Mo, K. C., Ropelewski, C., Wang, J., Leetma, A., Aaron, A., Court, B. B. C., Joseph, D., 1996, “The NCEP/NCAR 40-Year Reanalysis Project”, <i>Bulletin of the American Meteorological Society</i>, Vol. 77, No. 3, pp. 437-471.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[96]</div><div class="csl-right-inline">Anonymous, 2017, King James Bible, King James Bible Online.</div>
@@ -1774,13 +1774,13 @@ Qian等 （2009a）<br>
     <div class="csl-left-margin">[102]</div><div class="csl-right-inline">Leuker, C., Samartzidis, L., Hertwig, R., Pleskac, T. J., 2018, “When Money Talks: Judging Risk and Coercion in High-Paying Clinical Trials”, PsyArXiv, <a href="https://doi.org/10.17605/OSF.IO/9P7CB">https://doi.org/10.17605/OSF.IO/9P7CB</a>.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[103]</div><div class="csl-right-inline">Lewin, K., 1999, “Group Decision and Social Change”, in Gold, M. (ed.), The Complete Social Scientist: A Kurt Lewin Reader, American Psychological Association, pp. 265—284.</div>
+    <div class="csl-left-margin">[103]</div><div class="csl-right-inline">Lewin, K., 1999, “Group Decision and Social Change”, in Gold, M. (ed.), The Complete Social Scientist: A Kurt Lewin Reader, American Psychological Association, pp. 265-284.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[104]</div><div class="csl-right-inline">Lichtenstein, J., 2013, Profile of Veteran Business Owners: More Young Veterans Appear to Be Starting Businesses, Issue brief 1, U.S. Small Business Administration, Office of Advocacy, <a href="https://www.sba.org/sites/default/files/Issue%20Brief%201,%20Veteran%20Business%20Owners.pdf">https://www.sba.org/sites/default/files/Issue%20Brief%201,%20Veteran%20Business%20Owners.pdf</a>.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[105]</div><div class="csl-right-inline">Lilienfeld, S. O. (ed.), 2018, Archives of Scientific Psychology, pp. 51—104.</div>
+    <div class="csl-left-margin">[105]</div><div class="csl-right-inline">Lilienfeld, S. O. (ed.), 2018, Archives of Scientific Psychology, pp. 51-104.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[106]</div><div class="csl-right-inline">Anonymous, 2009, Lilly Leadbetter Fair Play Act of 2009, p. 5.</div>
@@ -1801,13 +1801,13 @@ Qian等 （2009a）<br>
     <div class="csl-left-margin">[111]</div><div class="csl-right-inline">Madigan, S., 2019, Narrative Therapy, 2nd ed., Theories of psychotherapy series, American Psychological Association.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[112]</div><div class="csl-right-inline">Anonymous, 1981, “Marking Time in the Land of Plenty: Reflections on Mental Health in the United States”, <i>American Journal of Orthopsychiatry</i>, Vol. 51, No. 3, pp. 391—402.</div>
+    <div class="csl-left-margin">[112]</div><div class="csl-right-inline">Anonymous, 1981, “Marking Time in the Land of Plenty: Reflections on Mental Health in the United States”, <i>American Journal of Orthopsychiatry</i>, Vol. 51, No. 3, pp. 391-402.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[113]</div><div class="csl-right-inline">Martin Lillie, C. M., 2016, “Be Kind to Yourself: How Self-Compassion Can Improve Your Resiliency”, Mayo Clinic, December 29, <a href="https://www.mayoclinic.org/healthy-lifestyle/adult-health/in-depth/self-compassion-can-improve-your-resiliency/art-20267193">https://www.mayoclinic.org/healthy-lifestyle/adult-health/in-depth/self-compassion-can-improve-your-resiliency/art-20267193</a>.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[114]</div><div class="csl-right-inline">McCauley, S. M., Christiansen, M. H., 2019, “Language Learning as Language Use: A Cross-Linguistic Model of Child Language Development”, <i>Psychological Review</i>, Vol. 126, No. 1, pp. 1—51.</div>
+    <div class="csl-left-margin">[114]</div><div class="csl-right-inline">McCauley, S. M., Christiansen, M. H., 2019, “Language Learning as Language Use: A Cross-Linguistic Model of Child Language Development”, <i>Psychological Review</i>, Vol. 126, No. 1, pp. 1-51.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[115]</div><div class="csl-right-inline">McCurry, S., 1985, Afghan Girl.</div>
@@ -1825,13 +1825,13 @@ Qian等 （2009a）<br>
     <div class="csl-left-margin">[119]</div><div class="csl-right-inline">Anonymous, 2013, Mental Health on Campus Improvement Act.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[120]</div><div class="csl-right-inline">Merriam-Webster, 年份不详, Merriam-Webster.Com Dictionary.</div>
+    <div class="csl-left-margin">[120]</div><div class="csl-right-inline">Merriam-Webster, n.d., Merriam-Webster.Com Dictionary.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[121]</div><div class="csl-right-inline">Merriam-Webster, 年份不详, “Self-Report”, in Merriam-Webster.Com Dictionary.</div>
+    <div class="csl-left-margin">[121]</div><div class="csl-right-inline">Merriam-Webster, n.d., “Self-Report”, in Merriam-Webster.Com Dictionary.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[122]</div><div class="csl-right-inline">Mirabito, L. A., Heck, N. C., 2016, “Bringing LGBTQ Youth Theater into the Spotlight”, <i>Psychology of Sexual Orientation and Gender Diversity</i>, Vol. 3, No. 4, pp. 499—500.</div>
+    <div class="csl-left-margin">[122]</div><div class="csl-right-inline">Mirabito, L. A., Heck, N. C., 2016, “Bringing LGBTQ Youth Theater into the Spotlight”, <i>Psychology of Sexual Orientation and Gender Diversity</i>, Vol. 3, No. 4, pp. 499-500.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[123]</div><div class="csl-right-inline">Morey, M. C., 2019, “Physical Activity and Exercise in Older Adults”, <i>UpToDate</i>, <a href="https://www.uptodate.com/contents/physical-activity-and-exercise-in-older-adults">https://www.uptodate.com/contents/physical-activity-and-exercise-in-older-adults</a>.</div>
@@ -1849,7 +1849,7 @@ Qian等 （2009a）<br>
     <div class="csl-left-margin">[127]</div><div class="csl-right-inline">National Institute of Mental Health, 2018, “Suicide Affects All Ages, Genders, Races, and Ethnicities. Check out These 5 Action Steps for Helping Someone in Emotional Pain”, Facebook, November 28, <a href="http://bit.ly/321Qstq">http://bit.ly/321Qstq</a>.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[128]</div><div class="csl-right-inline">National Nurses United, 年份不详, “What Employers Should Do to Protect Nurses from Zika”, <a href="https://www.nationalnursesunited.org/pages/what-employers-should-do-to-protect-rns-from-zika">https://www.nationalnursesunited.org/pages/what-employers-should-do-to-protect-rns-from-zika</a>.</div>
+    <div class="csl-left-margin">[128]</div><div class="csl-right-inline">National Nurses United, n.d., “What Employers Should Do to Protect Nurses from Zika”, <a href="https://www.nationalnursesunited.org/pages/what-employers-should-do-to-protect-rns-from-zika">https://www.nationalnursesunited.org/pages/what-employers-should-do-to-protect-rns-from-zika</a>.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[129]</div><div class="csl-right-inline">News From Science, 2018, “These Frogs Walk Instead of Hop. Https://Scimag.2KlriwH”, Facebook, June 26, <a href="https://www.facebook.com/ScienceNOW/videos/10155508587605108">https://www.facebook.com/ScienceNOW/videos/10155508587605108</a>.</div>
@@ -1867,7 +1867,7 @@ Qian等 （2009a）<br>
     <div class="csl-left-margin">[133]</div><div class="csl-right-inline">O’Shea, M., 2018, Understanding Proactive Behavior in the Workplace as a Function of Gender.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[134]</div><div class="csl-right-inline">Pachur, T., Scheibehenne, B., 年份不详, “Unpacking Buyer-Seller Differences in Valuation from Experience: A Cognitive Modeling Approach”, <i>Psychonomic Bulletin &#38; Review</i>.</div>
+    <div class="csl-left-margin">[134]</div><div class="csl-right-inline">Pachur, T., Scheibehenne, B., n.d., “Unpacking Buyer-Seller Differences in Valuation from Experience: A Cognitive Modeling Approach”, <i>Psychonomic Bulletin &#38; Review</i>.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[135]</div><div class="csl-right-inline">Anonymous, 1972, Patsy Mink Equal Opportunity in Education Act.</div>
@@ -1888,19 +1888,19 @@ Qian等 （2009a）<br>
     <div class="csl-left-margin">[140]</div><div class="csl-right-inline">Piaget, J., Inhelder, B., 1969, The Psychology of the Child, translated by Weaver, H., 2nd ed., Basic Books.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[141]</div><div class="csl-right-inline">Piaget, J., 1972, “Intellectual Evolution from Adolescence to Adulthood”, translated by Bliss, J., Furth, H., <i>Human Development</i>, Vol. 15, No. 1, pp. 1—12.</div>
+    <div class="csl-left-margin">[141]</div><div class="csl-right-inline">Piaget, J., 1972, “Intellectual Evolution from Adolescence to Adulthood”, translated by Bliss, J., Furth, H., <i>Human Development</i>, Vol. 15, No. 1, pp. 1-12.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[142]</div><div class="csl-right-inline">Pridham, K. F., Limbo, R., Schroeder, M. (eds.), 2018, Guided Participation in Pediatric Nursing Practice: Relationship-Based Teaching and Learning with Parents, Children and Adolescents, Springer Publishing Company.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[143]</div><div class="csl-right-inline">Project Implicit, 年份不详, Gender-Science IAT.</div>
+    <div class="csl-left-margin">[143]</div><div class="csl-right-inline">Project Implicit, n.d., Gender-Science IAT.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[144]</div><div class="csl-right-inline">Anonymous, 2009, Protection of Human Subjects.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[145]</div><div class="csl-right-inline">Richardson, F. (ed.), 1973, Brain and Intelligence: The Ecology of Child Development, National Educational Press, pp. 113—123.</div>
+    <div class="csl-left-margin">[145]</div><div class="csl-right-inline">Richardson, F. (ed.), 1973, Brain and Intelligence: The Ecology of Child Development, National Educational Press, pp. 113-123.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[146]</div><div class="csl-right-inline">Rinaldi, J., 2016, Photograph Series of a Boy Who Finds His Footing after Abuse by Those He Trusted.</div>
@@ -1915,16 +1915,16 @@ Qian等 （2009a）<br>
     <div class="csl-left-margin">[149]</div><div class="csl-right-inline">Anonymous, 2016, S. Res. 438, p. 2394.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[150]</div><div class="csl-right-inline">Sacchett, C., Humphreys, G. W., 1992, “Calling a Squirrel and Squirrel but a Canoe a Wigwam: A Category-Specific Deficit for Artefactual Objects and Body Parts”, <i>Cognitive Neuropsychology</i>, Vol. 9, No. 1, pp. 73—86.</div>
+    <div class="csl-left-margin">[150]</div><div class="csl-right-inline">Sacchett, C., Humphreys, G. W., 1992, “Calling a Squirrel and Squirrel but a Canoe a Wigwam: A Category-Specific Deficit for Artefactual Objects and Body Parts”, <i>Cognitive Neuropsychology</i>, Vol. 9, No. 1, pp. 73-86.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[151]</div><div class="csl-right-inline">Sacchett, C., Humphreys, G. W., 2004, “Calling a Squirrel and Squirrel but a Canoe a Wigwam: A Category-Specific Deficit for Artefactual Objects and Body Parts”, in Balota, D. A., Marsh, E. J. (eds.), Cognitive Psychology: Key Readings in Cognition, Psychology Press, pp. 100—108.</div>
+    <div class="csl-left-margin">[151]</div><div class="csl-right-inline">Sacchett, C., Humphreys, G. W., 2004, “Calling a Squirrel and Squirrel but a Canoe a Wigwam: A Category-Specific Deficit for Artefactual Objects and Body Parts”, in Balota, D. A., Marsh, E. J. (eds.), Cognitive Psychology: Key Readings in Cognition, Psychology Press, pp. 100-108.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[152]</div><div class="csl-right-inline">Santos, F., 2019, “Reframing Refugee Children’s Stories”, <i>The New York Times</i>, January 11.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[153]</div><div class="csl-right-inline">Anonymous, 年份不详, S.C. Const. Art. XI, § 3.</div>
+    <div class="csl-left-margin">[153]</div><div class="csl-right-inline">Anonymous, n.d., S.C. Const. Art. XI, § 3.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[154]</div><div class="csl-right-inline">Schmid, H.-J. (ed.), 2017, Entrenchment and the Psychology of Language Learning: How We Reorganize and Adapt Linguistic Knowledge, American Psychological Association; De Gruyter Mouton.</div>
@@ -1936,10 +1936,10 @@ Qian等 （2009a）<br>
     <div class="csl-left-margin">[156]</div><div class="csl-right-inline">Shakespeare, W., 1995, Much Ado about Nothing, Washington Square Press.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[157]</div><div class="csl-right-inline">Shore, M. F., 2014, “Marking Time in the Land of Plenty: Reflections on Mental Health in the United States”, <i>American Journal of Orthopsychiatry</i>, Vol. 84, No. 6, pp. 611—618.</div>
+    <div class="csl-left-margin">[157]</div><div class="csl-right-inline">Shore, M. F., 2014, “Marking Time in the Land of Plenty: Reflections on Mental Health in the United States”, <i>American Journal of Orthopsychiatry</i>, Vol. 84, No. 6, pp. 611-618.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[158]</div><div class="csl-right-inline">Smithsonian’s National Zoo and Conservation Biology Institute, 年份不详, “Home”, Facebook, <a href="https://www.facebookcom/nationalzoo">https://www.facebookcom/nationalzoo</a>.</div>
+    <div class="csl-left-margin">[158]</div><div class="csl-right-inline">Smithsonian’s National Zoo and Conservation Biology Institute, n.d., “Home”, Facebook, <a href="https://www.facebookcom/nationalzoo">https://www.facebookcom/nationalzoo</a>.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[159]</div><div class="csl-right-inline">Anonymous, 2018, Somewhere Else.</div>
@@ -1960,7 +1960,7 @@ Qian等 （2009a）<br>
     <div class="csl-left-margin">[164]</div><div class="csl-right-inline">Tactile Labs, 2015, Latero Tactile Display, <a href="https://www.tactilelabs.com/products/haptics/latero-tactile-display/">https://www.tactilelabs.com/products/haptics/latero-tactile-display/</a>.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[165]</div><div class="csl-right-inline">Tafoya, N., Del Vecchio, A., 2005, “Back to the Future: An Examination of the Native American Holocaust Experience”, in McGoldrick, M., Giordano, J., Garcia-Preto, N. (eds.), Ethnicity and Family Therapy, 3rd ed., Guilford Press, pp. 55—63.</div>
+    <div class="csl-left-margin">[165]</div><div class="csl-right-inline">Tafoya, N., Del Vecchio, A., 2005, “Back to the Future: An Examination of the Native American Holocaust Experience”, in McGoldrick, M., Giordano, J., Garcia-Preto, N. (eds.), Ethnicity and Family Therapy, 3rd ed., Guilford Press, pp. 55-63.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[166]</div><div class="csl-right-inline">Anonymous, 1976, Tarasoff v. Regents of the University of California, p. 425.</div>
@@ -1978,7 +1978,7 @@ Qian等 （2009a）<br>
     <div class="csl-left-margin">[170]</div><div class="csl-right-inline">Anonymous, 2001, The Lord of the Rings: The Fellowship of the Ring, WingNut Films; The Saul Zaentz Company.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[171]</div><div class="csl-right-inline">The New York Public Library [@nypl], 年份不详, “The Raven”, Instagram, <a href="https://bitly.com/2FV8bu3">https://bitly.com/2FV8bu3</a>.</div>
+    <div class="csl-left-margin">[171]</div><div class="csl-right-inline">The New York Public Library [@nypl], n.d., “The Raven”, Instagram, <a href="https://bitly.com/2FV8bu3">https://bitly.com/2FV8bu3</a>.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[172]</div><div class="csl-right-inline">Anonymous, 2004, The Qur’an, translated by Abdel Haleem, M. A. S., Oxford University Press.</div>
@@ -1996,25 +1996,25 @@ Qian等 （2009a）<br>
     <div class="csl-left-margin">[176]</div><div class="csl-right-inline">Travis, C. B., White, J. W. (eds.), 2018, APA Handbook of the Psychology of Women, American Psychological Association.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[177]</div><div class="csl-right-inline">Anonymous, 年份不详, U.N. Charter Art. 1, Para. 3.</div>
+    <div class="csl-left-margin">[177]</div><div class="csl-right-inline">Anonymous, n.d., U.N. Charter Art. 1, Para. 3.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[178]</div><div class="csl-right-inline">Anonymous, 1989, United Nations Convention on the Rights of the Child.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[179]</div><div class="csl-right-inline">U.S. Census Bureau, 年份不详, “U.S. and World Population Clock”, U.S. Department of Commerce, <a href="https://www.census.gov/popclock/">https://www.census.gov/popclock/</a>.</div>
+    <div class="csl-left-margin">[179]</div><div class="csl-right-inline">U.S. Census Bureau, n.d., “U.S. and World Population Clock”, U.S. Department of Commerce, <a href="https://www.census.gov/popclock/">https://www.census.gov/popclock/</a>.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[180]</div><div class="csl-right-inline">Anonymous, 年份不详, U.S. Const. Amend. I-X.</div>
+    <div class="csl-left-margin">[180]</div><div class="csl-right-inline">Anonymous, n.d., U.S. Const. Amend. I-X.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[181]</div><div class="csl-right-inline">Anonymous, 年份不详, U.S. Const. Amend. XIX.</div>
+    <div class="csl-left-margin">[181]</div><div class="csl-right-inline">Anonymous, n.d., U.S. Const. Amend. XIX.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[182]</div><div class="csl-right-inline">Anonymous, 年份不详, U.S. Const. Amend. XVIII (Repealed 1933).</div>
+    <div class="csl-left-margin">[182]</div><div class="csl-right-inline">Anonymous, n.d., U.S. Const. Amend. XVIII (Repealed 1933).</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[183]</div><div class="csl-right-inline">Anonymous, 年份不详, U.S. Const. Art. I, § 3.</div>
+    <div class="csl-left-margin">[183]</div><div class="csl-right-inline">Anonymous, n.d., U.S. Const. Art. I, § 3.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[184]</div><div class="csl-right-inline">U.S. Food and Drug Administration, 2019, FDA Authorizes First Interoperable Insulin Pup Intended to Allow Patients to Customize Treatment through Their Individual Diabetes Management Devices, Press release, U.S. Food and Drug Administration, <a href="https://www.fds.gov/NewsEvents/Newsroom/PressAnnouncements/ucm631412.htm">https://www.fds.gov/NewsEvents/Newsroom/PressAnnouncements/ucm631412.htm</a>.</div>
@@ -2026,7 +2026,7 @@ Qian等 （2009a）<br>
     <div class="csl-left-margin">[186]</div><div class="csl-right-inline">Vedantam, S., 2015, Hidden Brain, NPR.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[187]</div><div class="csl-right-inline">Weinstock, R., Leong, G. B., Silva, J. A., 2003, “Defining Forensic Psychiatry: Roles and Responsibilities”, in Rosner, R. (ed.), Principles and Practise of Forensic Psychiatry, 2nd ed., CRC Press, pp. 7—13.</div>
+    <div class="csl-left-margin">[187]</div><div class="csl-right-inline">Weinstock, R., Leong, G. B., Silva, J. A., 2003, “Defining Forensic Psychiatry: Roles and Responsibilities”, in Rosner, R. (ed.), Principles and Practise of Forensic Psychiatry, 2nd ed., CRC Press, pp. 7-13.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[188]</div><div class="csl-right-inline">Weir, K., 2017, “Forgiveness Can Improve Mental and Physical Health”, <i>Monitor on Psychology</i>, Vol. 48, No. 1, p. 30.</div>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<style xmlns="http://purl.org/net/xbiblio/csl" version="1.0" class="in-text" default-locale-sort="zh-CN" name-as-sort-order="all" sort-separator=", " initialize-with=". " initialize-with-hyphen="true" demote-non-dropping-particle="never" page-range-format="expanded" default-locale="zh-CN">
+<style xmlns="http://purl.org/net/xbiblio/csl" version="1.0" class="in-text" default-locale-sort="zh-CN" name-as-sort-order="all" sort-separator=", " initialize-with=". " initialize-with-hyphen="true" demote-non-dropping-particle="never" page-range-format="expanded" default-locale="en-US">
   <info>
     <title>上海财经大学</title>
     <id>https://zotero-chinese.com/styles/上海财经大学</id>
@@ -15,15 +15,15 @@
     <category citation-format="author-date"/>
     <category field="generic-base"/>
     <category field="social_science"/>
-    <summary>《上海财经大学研究生学位论文写作规范》（校研发〔2007〕7 号，2007 年 4 月 5 日）第 3.5、3.6 节，收录于《上海财经大学研究生教学一览 2026》第 52–55 页。采用加括法，适用于含 MPAcc、MAud 在内的中文学位论文。正文标注作者和年份，页码可选。两位作者用“和”，三位及以上用“等”。文后先列中文再列外文，各组按第一作者和出版年排列。两者相同时，先按合作者、再按题名排序。整表连续编号。多人引注的连接词、同年排序细则和文后序号为本样式的编排选择。请填写条目语言（zh-CN 或 en）。</summary>
-    <updated>2026-12-20T11:00:30+08:00</updated>
+    <summary>《上海财经大学研究生学位论文写作规范》（校研发〔2007〕7 号，2007 年 4 月 5 日）第 3.5、3.6 节，收录于《上海财经大学研究生教学一览 2026》第 52–55 页。采用加括法，适用于含 MPAcc、MAud 在内的中文学位论文。正文标注作者和年份，页码可选。页码范围中文用长横（—），英文用短横（-）。两位作者用“和”，三位及以上用“等”。文后先列中文再列外文，各组按第一作者和出版年排列。两者相同时，先按合作者、再按题名排序。整表连续编号。多人引注的连接词、同年排序细则和文后序号为本样式的编排选择。请填写条目语言（zh-CN 或 en）。</summary>
+    <updated>2026-12-20T11:32:43+08:00</updated>
     <rights license="http://creativecommons.org/licenses/by-sa/3.0/">This work is licensed under a Creative Commons Attribution-ShareAlike 3.0 License</rights>
   </info>
   <!-- 多人引注参考 Zeping Lee 的《上海财经大学（本科）》。文后书目、定位信息按研究生写作规范另行编排。 -->
+  <!-- 对照第 3.6.1 节和第 3.6.3 节。citeproc-js 先用默认语言处理页码，默认用短横，再在中文环境中转换为长横。 -->
   <locale xml:lang="zh">
     <style-options punctuation-in-quote="false"/>
     <terms>
-      <!-- 版次中的英文序数词在最终输出时按默认区域取词。中文用数值加“版”。 -->
       <term name="ordinal">th</term>
       <term name="ordinal-01">st</term>
       <term name="ordinal-02">nd</term>
@@ -43,7 +43,7 @@
   <locale xml:lang="en">
     <style-options punctuation-in-quote="false"/>
     <terms>
-      <term name="page-range-delimiter">&#8212;</term>
+      <term name="page-range-delimiter">-</term>
       <term name="open-quote">“</term>
       <term name="close-quote">”</term>
       <term name="open-inner-quote">‘</term>
@@ -59,9 +59,12 @@
   <!-- 第 3.6.4 节。先分语言，再按第一作者和年份排序。 -->
   <macro name="language-group">
     <choose>
-      <if locale="zh">
+      <if variable="language" match="none">
         <text value="1"/>
       </if>
+      <else-if locale="zh">
+        <text value="1"/>
+      </else-if>
       <else>
         <text value="2"/>
       </else>
@@ -424,6 +427,21 @@
       <text macro="online"/>
     </group>
   </macro>
+  <!-- 先匹配有明确语言标记的英文。语言留空时引擎按默认英文匹配，随后用 zh en 条件将这类条目按中文处理。 -->
+  <macro name="citation-zh">
+    <group delimiter="，">
+      <text macro="author-cite-zh"/>
+      <text macro="year"/>
+      <text macro="locator-zh"/>
+    </group>
+  </macro>
+  <macro name="citation-en">
+    <group delimiter="，">
+      <text macro="author-cite-en"/>
+      <text macro="year"/>
+      <text macro="locator-en"/>
+    </group>
+  </macro>
   <citation et-al-min="3" et-al-use-first="1" disambiguate-add-year-suffix="true" collapse="year" cite-group-delimiter="，">
     <sort>
       <key macro="language-group"/>
@@ -431,19 +449,18 @@
       <key macro="year"/>
       <key variable="title"/>
     </sort>
-    <layout prefix="（" suffix="）" delimiter="；" locale="en">
-      <group delimiter="，">
-        <text macro="author-cite-en"/>
-        <text macro="year"/>
-        <text macro="locator-en"/>
-      </group>
-    </layout>
     <layout prefix="（" suffix="）" delimiter="；">
-      <group delimiter="，">
-        <text macro="author-cite-zh"/>
-        <text macro="year"/>
-        <text macro="locator-zh"/>
-      </group>
+      <choose>
+        <if variable="language" locale="en" match="all">
+          <text macro="citation-en"/>
+        </if>
+        <else-if locale="zh en">
+          <text macro="citation-zh"/>
+        </else-if>
+        <else>
+          <text macro="citation-zh"/>
+        </else>
+      </choose>
     </layout>
   </citation>
   <bibliography entry-spacing="0" second-field-align="flush">
@@ -454,13 +471,15 @@
       <key macro="author-sort"/>
       <key variable="title"/>
     </sort>
-    <!-- 题名在默认环境中转换大小写，英文页码、月份和编者标签单独切换语言。 -->
     <layout>
       <text variable="citation-number" prefix="[" suffix="]"/>
       <choose>
-        <if locale="zh">
-          <text macro="entry-zh" suffix="。"/>
+        <if variable="language" locale="en" match="all">
+          <text macro="entry-en" suffix="."/>
         </if>
+        <else-if locale="zh en">
+          <text macro="entry-zh" suffix="。"/>
+        </else-if>
         <else>
           <text macro="entry-en" suffix="."/>
         </else>
