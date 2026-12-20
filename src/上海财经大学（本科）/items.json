@@ -1,0 +1,290 @@
+[
+	{
+		"id": "sufe.6.35:1",
+		"type": "book",
+		"citation-key": "sufe.6.35:1",
+		"language": "zh-CN",
+		"title": "消费社会",
+		"author": [
+			{
+				"literal": "鲍德里亚"
+			}
+		],
+		"edition": "第四版",
+		"translator": [
+			{
+				"literal": "刘成富"
+			},
+			{
+				"literal": "全志钢"
+			}
+		],
+		"publisher-place": "南京",
+		"publisher": "南京大学出版社",
+		"issued": {
+			"date-parts": [[2014]]
+		},
+		"page": "43-45"
+	},
+	{
+		"id": "sufe.6.35:2",
+		"type": "article-journal",
+		"citation-key": "sufe.6.35:2",
+		"language": "zh-CN",
+		"title": "顾客参与是一把“双刃剑”——顾客参与影响价值创造的研究述评",
+		"author": [
+			{
+				"literal": "范秀成"
+			},
+			{
+				"literal": "杜琰琰"
+			}
+		],
+		"container-title": "管理评论",
+		"issued": {
+			"date-parts": [[2012]]
+		},
+		"volume": "24",
+		"issue": "12",
+		"page": "64-71"
+	},
+	{
+		"id": "sufe.6.35:3",
+		"type": "report",
+		"citation-key": "sufe.6.35:3",
+		"language": "zh-CN",
+		"title": "国际服务贸易成本：国际规律与我国经验",
+		"author": [
+			{
+				"literal": "胡宗彪"
+			},
+			{
+				"literal": "王恕立"
+			}
+		],
+		"collection-title": "经济研究工作论文",
+		"issued": {
+			"date-parts": [[2013]]
+		}
+	},
+	{
+		"id": "sufe.6.35:4",
+		"type": "book",
+		"citation-key": "sufe.6.35:4",
+		"language": "zh-CN",
+		"title": "流行病学(第六版)",
+		"author": [
+			{
+				"literal": "李立明"
+			}
+		],
+		"publisher-place": "北京",
+		"publisher": "人民卫生出版社",
+		"issued": {
+			"date-parts": [[2007]]
+		}
+	},
+	{
+		"id": "sufe.6.35:5",
+		"type": "article-newspaper",
+		"citation-key": "sufe.6.35:5",
+		"language": "zh-CN",
+		"title": "中国妇女第十三次全国代表大会闭幕",
+		"author": [
+			{
+				"literal": "杨昊"
+			}
+		],
+		"container-title": "人民日报",
+		"issued": {
+			"date-parts": [[2023, 10, 27]]
+		},
+		"page": "003"
+	},
+	{
+		"id": "sufe.6.35:6",
+		"type": "article-journal",
+		"citation-key": "sufe.6.35:6",
+		"language": "zh-CN",
+		"title": "论法哲学视野中的法律思想概念",
+		"author": [
+			{
+				"literal": "姚建宗"
+			}
+		],
+		"container-title": "政法论坛",
+		"issued": {
+			"date-parts": [[2023, 10, 27]]
+		},
+		"page": "1-17",
+		"URL": "http://kns.cnki.net/kcms/detail/11.5608.D.20231027.1333.002.html"
+	},
+	{
+		"id": "sufe.6.35:7",
+		"type": "thesis",
+		"citation-key": "sufe.6.35:7",
+		"language": "zh-CN",
+		"title": "基于分层线性模型的中高考数据挖掘",
+		"author": [
+			{
+				"literal": "姚远"
+			}
+		],
+		"publisher": "北京邮电大学",
+		"issued": {
+			"date-parts": [[2019]]
+		}
+	},
+	{
+		"id": "sufe.6.35:8",
+		"type": "paper-conference",
+		"citation-key": "sufe.6.35:8",
+		"language": "zh-CN",
+		"title": "非线性规划在可燃毒物配置中的应用",
+		"author": [
+			{
+				"literal": "钟文发"
+			}
+		],
+		"editor": [
+			{
+				"literal": "赵玮"
+			}
+		],
+		"container-title": "运筹学的理论与应用——中国运筹学会第五届大会论文集",
+		"publisher-place": "西安",
+		"publisher": "西安电子科技大学出版社",
+		"issued": {
+			"date-parts": [[1996]]
+		},
+		"page": "468-471"
+	},
+	{
+		"id": "sufe.6.35:9",
+		"type": "report",
+		"citation-key": "sufe.6.35:9",
+		"language": "en-US",
+		"title": "From Groundnuts to Globalization:A Structural Estimate of Trade and Growth",
+		"author": [
+			{
+				"family": "Broda",
+				"given": "C"
+			},
+			{
+				"family": "Greenfield",
+				"given": "J"
+			},
+			{
+				"family": "Weinstein",
+				"given": "D"
+			}
+		],
+		"collection-title": "NBER Working Paper",
+		"issued": {
+			"date-parts": [[2006]]
+		}
+	},
+	{
+		"id": "sufe.6.35:10",
+		"type": "paper-conference",
+		"citation-key": "sufe.6.35:10",
+		"language": "en-US",
+		"title": "Emerging social forces in Thailand",
+		"author": [
+			{
+				"family": "Hewison",
+				"given": "K"
+			}
+		],
+		"editor": [
+			{
+				"family": "Robison",
+				"given": "R"
+			},
+			{
+				"family": "Goodman",
+				"given": "D S G"
+			}
+		],
+		"container-title": "The new rich in Asia: Mobile phones, McDonald’s and middle-class revolution",
+		"publisher-place": "London",
+		"publisher": "Routledge",
+		"issued": {
+			"date-parts": [[1996]]
+		},
+		"page": "137-140"
+	},
+	{
+		"id": "sufe.6.35:11",
+		"type": "article-journal",
+		"citation-key": "sufe.6.35:11",
+		"language": "en-US",
+		"title": "AIMQ: a methodology for information quality assessment",
+		"author": [
+			{
+				"family": "Lee",
+				"given": "Y"
+			},
+			{
+				"family": "Strong",
+				"given": "D M"
+			},
+			{
+				"family": "Kahn",
+				"given": "B K"
+			},
+			{
+				"literal": "others"
+			}
+		],
+		"container-title": "Information & Management",
+		"issued": {
+			"date-parts": [[2002]]
+		},
+		"volume": "40",
+		"issue": "2",
+		"page": "133–146"
+	},
+	{
+		"id": "sufe.6.35:12",
+		"type": "article-journal",
+		"citation-key": "sufe.6.35:12",
+		"language": "en-US",
+		"title": "Alliance management: A view from the past and a look to the future",
+		"author": [
+			{
+				"family": "Speckman",
+				"given": "R E"
+			},
+			{
+				"family": "Hesterly",
+				"given": "J M"
+			}
+		],
+		"container-title": "Journal of Management Studies",
+		"issued": {
+			"date-parts": [[1998]]
+		},
+		"volume": "35",
+		"issue": "6",
+		"page": "102-110"
+	},
+	{
+		"id": "sufe.6.35:13",
+		"type": "book",
+		"citation-key": "sufe.6.35:13",
+		"language": "en-US",
+		"title": "Intelligent capital: the new wealth of organizations",
+		"author": [
+			{
+				"literal": "Tom A Stewart"
+			}
+		],
+		"publisher-place": "London",
+		"publisher": "Nicholas Bbready",
+		"issued": {
+			"date-parts": [[1997]]
+		},
+		"page": "24-26"
+	}
+]

@@ -5,16 +5,21 @@
     <id>https://zotero-chinese.com/styles/上海财经大学（本科）</id>
     <link href="https://zotero-chinese.com/styles/上海财经大学（本科）" rel="self"/>
     <link href="https://zotero-chinese.com/styles/GB-T-7714—2015（著者-出版年，双语，半角符号，姓名不大写，无URL，无DOI）" rel="template"/>
-    <link href="https://portal.sufe.edu.cn/main.html#/newsDetail?id=8aaa81d292bdb5dc019318df70b16990" rel="documentation"/>
+    <link href="https://jwc.sufe.edu.cn/25/03/c5126a206083/page.htm" rel="documentation"/>
+    <link href="https://jwc.sufe.edu.cn/_upload/article/files/b5/0f/cc3ee62d4bfda6c7b6e577a6547f/bb760396-8f43-43c9-80fd-2476db9ea0a7.pdf" rel="documentation"/>
     <author>
       <name>Zeping Lee</name>
       <email>zepinglee@gmail.com</email>
     </author>
+    <contributor>
+      <name>wyih</name>
+      <uri>https://github.com/wyih</uri>
+    </contributor>
     <category citation-format="author-date"/>
     <category field="generic-base"/>
     <category field="social_science"/>
     <summary>《上海财经大学本科学生毕业论文（设计）工作的规定（2024年5月修订）》（上财行规〔2024〕21 号）</summary>
-    <updated>2026-03-17T21:41:57+08:00</updated>
+    <updated>2026-12-20T23:46:38+08:00</updated>
     <rights license="http://creativecommons.org/licenses/by-sa/3.0/">This work is licensed under a Creative Commons Attribution-ShareAlike 3.0 License</rights>
   </info>
   <locale xml:lang="zh">
@@ -36,12 +41,11 @@
     <terms>
       <term name="and">和</term>
       <term name="and others">等</term>
-      <term name="citation-range-delimiter">-</term>
       <term name="page-range-delimiter">-</term>
     </terms>
   </locale>
   <!-- 主要责任者 -->
-  <macro name="author">
+  <macro name="author-en">
     <names variable="author">
       <name/>
       <substitute>
@@ -53,6 +57,23 @@
             <names variable="editor"/>
           </if>
         </choose>
+        <text macro="anon"/>
+      </substitute>
+    </names>
+  </macro>
+  <macro name="author-zh">
+    <names variable="author">
+      <name delimiter="，"/>
+      <substitute>
+        <names variable="composer"/>
+        <names variable="illustrator"/>
+        <names variable="director"/>
+        <choose>
+          <if variable="container-title" match="none">
+            <names variable="editor"/>
+          </if>
+        </choose>
+        <text macro="anon"/>
       </substitute>
     </names>
   </macro>
@@ -78,6 +99,8 @@
   <macro name="author-intext-zh">
     <names variable="author">
       <name and="text"/>
+      <!-- 国标 10.2.2 节要求姓氏与“et al.”“等”之间留适当空隙 -->
+      <et-al term="and others"/>
       <substitute>
         <names variable="composer"/>
         <names variable="illustrator"/>
@@ -95,7 +118,7 @@
     <text term="anonymous" form="short" strip-periods="true" text-case="capitalize-first"/>
   </macro>
   <!-- 题名 -->
-  <macro name="title">
+  <macro name="title-en">
     <group delimiter=": ">
       <text variable="title"/>
       <group delimiter="&#8195;">
@@ -120,8 +143,37 @@
       </group>
     </group>
     <group delimiter="/" prefix="[" suffix="]">
-      <text macro="type-id"/>
-      <text macro="medium-id"/>
+      <text macro="entry-type-id"/>
+      <text macro="entry-medium-id"/>
+    </group>
+  </macro>
+  <macro name="title-zh">
+    <group delimiter="：">
+      <text variable="title"/>
+      <group delimiter="&#8195;">
+        <choose>
+          <if variable="container-title" type="chapter entry-dictionary entry-encyclopedia paper-conference" match="none">
+            <text macro="volume"/>
+            <text variable="volume-title"/>
+          </if>
+        </choose>
+        <choose>
+          <if type="article article-journal" match="none">
+            <!-- 预印本和期刊文章的编号用于其他位置 -->
+            <text variable="number"/>
+          </if>
+        </choose>
+        <choose>
+          <if type="collection manuscript personal_communication" match="any">
+            <!-- 档案的卷宗号 -->
+            <text variable="archive_location"/>
+          </if>
+        </choose>
+      </group>
+    </group>
+    <group delimiter="/" prefix="[" suffix="]">
+      <text macro="entry-type-id"/>
+      <text macro="entry-medium-id"/>
     </group>
   </macro>
   <!-- 书籍的卷号（“第 x 卷”或“第 x 册”） -->
@@ -143,7 +195,7 @@
     </choose>
   </macro>
   <!-- 文献类型标识 -->
-  <macro name="type-id">
+  <macro name="entry-type-id">
     <choose>
       <if type="article">
         <!-- 预印本使用“EB”（2005 和 2015 版国标） -->
@@ -189,36 +241,67 @@
       <else-if type="thesis">
         <text value="D"/>
       </else-if>
+      <else-if variable="archive">
+        <text value="A"/>
+      </else-if>
+      <else-if variable="DOI URL" match="any">
+        <text value="EB"/>
+      </else-if>
       <else>
         <text value="Z"/>
       </else>
     </choose>
   </macro>
   <!-- 文献载体标识 -->
-  <macro name="medium-id">
+  <macro name="entry-medium-id">
     <choose>
-      <if type="dataset post post-weblog software webpage" match="any">
-        <!-- 仅当纯电子资源显示 URL 时才出现“OL” -->
+      <if variable="medium">
+        <text variable="medium"/>
+      </if>
+      <else-if variable="DOI URL" match="any">
         <choose>
-          <if variable="medium">
-            <text variable="medium"/>
+          <if type="article-journal">
+            <choose>
+              <if variable="volume issue" match="none">
+                <!-- 在线出版的期刊文章 -->
+                <text value="OL"/>
+              </if>
+            </choose>
           </if>
-          <else-if variable="URL">
+          <else-if type="article-magazine article-newspaper bill book chapter classic collection dataset entry-dictionary entry-encyclopedia hearing legal_case legislation manuscript map paper-conference patent periodical personal_communication regulation report standard thesis treaty" variable="archive" match="none">
+            <!-- 网站、网页、预印本 -->
             <text value="OL"/>
           </else-if>
         </choose>
-      </if>
+      </else-if>
     </choose>
   </macro>
   <!-- 其他责任者 -->
-  <macro name="secondary-contributors">
+  <macro name="secondary-contributors-en">
     <names variable="translator">
       <name/>
       <label form="short" prefix=", "/>
     </names>
   </macro>
+  <macro name="secondary-contributors-zh">
+    <names variable="translator">
+      <name delimiter="，"/>
+      <label form="short"/>
+    </names>
+  </macro>
   <!-- 专著主要责任者 -->
-  <macro name="container-contributors">
+  <macro name="container-contributors-en">
+    <names variable="editor">
+      <name/>
+      <label form="short" prefix="(" suffix=")" text-case="capitalize-first"/>
+      <substitute>
+        <names variable="editorial-director"/>
+        <names variable="collection-editor"/>
+        <names variable="container-author"/>
+      </substitute>
+    </names>
+  </macro>
+  <macro name="container-contributors-zh">
     <names variable="editor">
       <name/>
       <substitute>
@@ -229,9 +312,9 @@
     </names>
   </macro>
   <!-- 专著题名 -->
-  <macro name="container-booklike">
+  <macro name="container-booklike-en">
     <group delimiter=". ">
-      <text macro="container-contributors"/>
+      <text macro="container-contributors-en"/>
       <group>
         <choose>
           <if variable="container-title">
@@ -246,22 +329,36 @@
             <text variable="event-title"/>
           </else-if>
         </choose>
+        <text value="[C]"/>
+      </group>
+    </group>
+  </macro>
+  <macro name="container-booklike-zh">
+    <group delimiter=". ">
+      <text macro="container-contributors-zh"/>
+      <group>
         <choose>
-          <if type="paper-conference">
-            <text value="[C]"/>
+          <if variable="container-title">
+            <!-- 优先使用专著或会议论文集的题名 -->
+            <group delimiter="：">
+              <text variable="container-title"/>
+              <text macro="volume"/>
+            </group>
           </if>
-          <else>
-            <text value="[M]"/>
-          </else>
+          <else-if type="paper-conference">
+            <!-- 有些会议没有论文集，使用会议名代替 -->
+            <text variable="event-title"/>
+          </else-if>
         </choose>
+        <text value="[C]"/>
       </group>
     </group>
   </macro>
   <!-- 连续出版物中的出处项 -->
-  <macro name="container-periodical">
+  <macro name="container-periodical-en">
     <choose>
       <if type="article-newspaper">
-        <!-- 报纸的出处项：“刊名, 出版日期(版次): 页码[引用日期]” -->
+        <!-- 报纸的出处项：“刊名，出版日期（版次）：页码[引用日期]” -->
         <group delimiter=", ">
           <text variable="container-title"/>
           <text macro="issued-date"/>
@@ -269,12 +366,87 @@
         <text variable="page" prefix="(" suffix=")"/>
       </if>
       <else>
-        <!-- 期刊、杂志的出处项：“刊名, 年, 卷(期): 页码[引用日期]” -->
+        <!-- 期刊、杂志的出处项：“刊名，卷(期)：页码[引用日期]” -->
         <group delimiter=": ">
           <group>
             <group delimiter=", ">
               <text variable="container-title"/>
-              <text macro="issued-year"/>
+              <choose>
+                <if type="article-journal">
+                  <choose>
+                    <if variable="volume issue" match="none">
+                      <choose>
+                        <if variable="URL">
+                          <!-- 网络首发期刊不著录年卷期 -->
+                        </if>
+                        <else>
+                          <text macro="issued-year"/>
+                        </else>
+                      </choose>
+                    </if>
+                    <else>
+                      <text macro="issued-year"/>
+                    </else>
+                  </choose>
+                </if>
+                <else>
+                  <text macro="issued-year"/>
+                </else>
+              </choose>
+              <text variable="volume"/>
+            </group>
+            <text variable="issue" prefix="(" suffix=")"/>
+          </group>
+          <choose>
+            <if variable="page">
+              <text variable="page"/>
+            </if>
+            <else>
+              <text variable="number"/>
+            </else>
+          </choose>
+        </group>
+      </else>
+    </choose>
+  </macro>
+  <macro name="container-periodical-zh">
+    <choose>
+      <if type="article-newspaper">
+        <!-- 报纸的出处项：“刊名，出版日期（版次）：页码[引用日期]” -->
+        <group delimiter="，">
+          <text variable="container-title"/>
+          <text macro="issued-date"/>
+        </group>
+        <text variable="page" prefix="(" suffix=")"/>
+      </if>
+      <else>
+        <!-- 期刊、杂志的出处项：“刊名，卷(期)：页码[引用日期]” -->
+        <group delimiter="：">
+          <group>
+            <group delimiter="，">
+              <text variable="container-title"/>
+              <choose>
+                <if type="article-journal">
+                  <choose>
+                    <if variable="volume issue" match="none">
+                      <choose>
+                        <if variable="URL">
+                          <!-- 网络首发期刊不著录年卷期 -->
+                        </if>
+                        <else>
+                          <text macro="issued-year"/>
+                        </else>
+                      </choose>
+                    </if>
+                    <else>
+                      <text macro="issued-year"/>
+                    </else>
+                  </choose>
+                </if>
+                <else>
+                  <text macro="issued-year"/>
+                </else>
+              </choose>
               <text variable="volume"/>
             </group>
             <text variable="issue" prefix="(" suffix=")"/>
@@ -306,22 +478,29 @@
     </choose>
   </macro>
   <!-- 连续出版物的年卷期 -->
-  <macro name="year-volume-issue">
+  <macro name="year-volume-issue-en">
     <group delimiter=", ">
       <text macro="issued-year"/>
       <text variable="volume"/>
     </group>
     <text variable="issue" prefix="(" suffix=")"/>
   </macro>
+  <macro name="year-volume-issue-zh">
+    <group delimiter="，">
+      <text macro="issued-year"/>
+      <text variable="volume"/>
+    </group>
+    <text variable="issue" prefix="(" suffix=")"/>
+  </macro>
   <!-- 出版项 -->
-  <macro name="publisher">
+  <macro name="publisher-en">
     <choose>
       <if type="patent">
         <!-- 专利的出版项格式“公告日期[引用日期]” -->
         <text macro="issued-date"/>
       </if>
-      <else-if type="book chapter paper-conference periodical thesis" variable="archive archive-place publisher publisher-place page" match="any">
-        <!-- 非纯电子资源的格式“出版地: 出版者, 出版年: 页码[引用日期]” -->
+      <else-if type="book chapter paper-conference periodical report thesis" variable="archive archive-place publisher publisher-place page" match="any">
+        <!-- 非纯电子资源的格式“出版地：出版者，出版年：页码” -->
         <group delimiter=": ">
           <group delimiter=", ">
             <group delimiter=": ">
@@ -342,31 +521,48 @@
           <text variable="page"/>
         </group>
       </else-if>
-      <else-if variable="URL">
-        <!-- 纯电子资源联机网络文献的格式“(更新或修改日期)[引用日期]”。
-          原国标中，电子公告、无出版社的报告、法规等文献都可以作为“纯电子文献”。
-        -->
-        <choose>
-          <if type="dataset post post-weblog software webpage" match="any">
-            <!-- 限制更少的类型作为“纯电子文献“ -->
-            <choose>
-              <if has-day="issued">
-                <text macro="issued-date" prefix="(" suffix=")"/>
-              </if>
-              <else-if variable="issued">
-                <text macro="issued-year"/>
-              </else-if>
-            </choose>
-            <text macro="accessed-date"/>
-          </if>
-          <else>
-            <text macro="issued-year"/>
-          </else>
-        </choose>
-      </else-if>
-      <else>
+      <else-if type="article-magazine article-newspaper bill classic collection dataset entry-dictionary entry-encyclopedia hearing legal_case legislation manuscript map patent periodical personal_communication regulation report standard thesis treaty" variable="archive" match="any">
         <text macro="issued-year"/>
-      </else>
+      </else-if>
+      <else-if variable="DOI URL" match="none">
+        <text macro="issued-year"/>
+      </else-if>
+    </choose>
+  </macro>
+  <macro name="publisher-zh">
+    <choose>
+      <if type="patent">
+        <!-- 专利的出版项格式“公告日期[引用日期]” -->
+        <text macro="issued-date"/>
+      </if>
+      <else-if type="book chapter paper-conference periodical report thesis" variable="archive archive-place publisher publisher-place page" match="any">
+        <!-- 非纯电子资源的格式“出版地：出版者，出版年：页码” -->
+        <group delimiter="：">
+          <group delimiter="，">
+            <group delimiter="：">
+              <choose>
+                <if variable="publisher publisher-place" match="any">
+                  <text variable="publisher-place"/>
+                  <text variable="publisher"/>
+                </if>
+                <else>
+                  <!-- 档案的馆藏地以及收藏机构或单位 -->
+                  <text variable="archive-place"/>
+                  <text variable="archive"/>
+                </else>
+              </choose>
+            </group>
+            <text macro="issued-year"/>
+          </group>
+          <text variable="page"/>
+        </group>
+      </else-if>
+      <else-if type="article-magazine article-newspaper bill classic collection dataset entry-dictionary entry-encyclopedia hearing legal_case legislation manuscript map patent periodical personal_communication regulation report standard thesis treaty" variable="archive" match="any">
+        <text macro="issued-year"/>
+      </else-if>
+      <else-if variable="DOI URL" match="none">
+        <text macro="issued-year"/>
+      </else-if>
     </choose>
   </macro>
   <!-- 出版年 -->
@@ -393,78 +589,203 @@
   <macro name="issued-date">
     <date variable="issued" form="numeric"/>
   </macro>
-  <!-- 引用日期 -->
-  <macro name="accessed-date">
+  <!-- 获取和访问路径、数字对象唯一标识符 -->
+  <macro name="access-en">
     <choose>
-      <if type="dataset post post-weblog software webpage" match="any">
-        <!-- 仅当纯电子资源显示 URL 时才出现引用日期 -->
+      <if variable="DOI URL" match="any">
         <choose>
-          <if variable="URL">
-            <date variable="accessed" form="numeric" prefix="[" suffix="]"/>
+          <if type="article-journal">
+            <choose>
+              <if variable="volume issue" match="none">
+                <!-- 在线出版的期刊文章 -->
+                <group delimiter=", ">
+                  <text macro="access-url"/>
+                  <text macro="issued-date"/>
+                </group>
+              </if>
+            </choose>
           </if>
+          <else-if type="article-magazine article-newspaper bill book chapter classic collection dataset entry-dictionary entry-encyclopedia hearing legal_case legislation manuscript map paper-conference patent periodical personal_communication regulation report standard thesis treaty" variable="archive" match="none">
+            <!-- 网站、网页、预印本 -->
+            <group delimiter=", ">
+              <text macro="access-url"/>
+              <text macro="issued-date"/>
+            </group>
+          </else-if>
         </choose>
       </if>
     </choose>
   </macro>
-  <!-- 获取和访问路径、数字对象唯一标识符 -->
-  <macro name="access">
+  <macro name="access-zh">
     <choose>
-      <if type="dataset post post-weblog software webpage" match="any">
-        <!-- 仅纯电子资源显示 URL -->
-        <text variable="URL"/>
+      <if variable="DOI URL" match="any">
+        <choose>
+          <if type="article-journal">
+            <choose>
+              <if variable="volume issue" match="none">
+                <!-- 在线出版的期刊文章 -->
+                <group delimiter="，">
+                  <text macro="access-url"/>
+                  <text macro="issued-date"/>
+                </group>
+              </if>
+            </choose>
+          </if>
+          <else-if type="article-magazine article-newspaper bill book chapter classic collection dataset entry-dictionary entry-encyclopedia hearing legal_case legislation manuscript map paper-conference patent periodical personal_communication regulation report standard thesis treaty" variable="archive" match="none">
+            <!-- 网站、网页、预印本 -->
+            <group delimiter="，">
+              <text macro="access-url"/>
+              <text macro="issued-date"/>
+            </group>
+          </else-if>
+        </choose>
       </if>
     </choose>
   </macro>
+  <macro name="access-url">
+    <choose>
+      <if variable="URL">
+        <text variable="URL"/>
+      </if>
+      <else>
+        <text variable="DOI" prefix="https://doi.org/"/>
+      </else>
+    </choose>
+  </macro>
   <!-- 参考文献表格式 -->
-  <macro name="entry-layout">
+  <macro name="entry-layout-en">
     <group delimiter=". ">
-      <text macro="author"/>
+      <text macro="author-en"/>
       <choose>
         <if type="periodical">
           <!-- 4.3 连续出版物 -->
-          <text macro="title"/>
-          <text macro="year-volume-issue"/>
-          <text macro="publisher"/>
+          <text macro="title-en"/>
+          <text macro="year-volume-issue-en"/>
+          <text macro="publisher-en"/>
         </if>
         <else-if type="article-journal article-magazine article-newspaper" match="any">
           <!-- 4.4 连续出版物中的析出文献 -->
-          <text macro="title"/>
-          <text macro="container-periodical"/>
+          <text macro="title-en"/>
+          <text macro="container-periodical-en"/>
         </else-if>
         <else-if type="patent">
           <!-- 4.5 专利文献 -->
-          <text macro="title"/>
-          <text macro="publisher"/>
+          <text macro="title-en"/>
+          <text macro="publisher-en"/>
         </else-if>
         <else-if type="dataset post post-weblog software webpage" match="any">
           <!-- 4.6 电子资源 -->
-          <text macro="title"/>
-          <text macro="publisher"/>
+          <text macro="title-en"/>
+          <text macro="publisher-en"/>
+        </else-if>
+        <else-if type="report">
+          <text macro="title-en"/>
+          <choose>
+            <if variable="collection-title container-title" match="any">
+              <!-- 工作论文：系列名, 出版年（校规示例 [3][9]） -->
+              <group delimiter=", ">
+                <choose>
+                  <if variable="collection-title">
+                    <text variable="collection-title"/>
+                  </if>
+                  <else>
+                    <text variable="container-title"/>
+                  </else>
+                </choose>
+                <text macro="issued-year"/>
+              </group>
+            </if>
+            <else>
+              <text macro="publisher-en"/>
+            </else>
+          </choose>
         </else-if>
         <else-if type="chapter entry-dictionary entry-encyclopedia paper-conference" variable="container-title" match="any">
-          <!-- 4.2 专著中的析出文献 -->
-          <group delimiter="//">
-            <group delimiter=". ">
-              <text macro="title"/>
-              <text macro="secondary-contributors"/>
-            </group>
-            <text macro="container-booklike"/>
-          </group>
+          <!-- 4.2 专著中的析出文献（校规示例 [8][10]） -->
+          <text macro="title-en"/>
+          <text macro="secondary-contributors-en"/>
+          <text macro="container-booklike-en"/>
           <text macro="edition"/>
-          <text macro="publisher"/>
+          <text macro="publisher-en"/>
         </else-if>
         <else>
           <!-- 4.1 专著 -->
-          <text macro="title"/>
-          <text macro="secondary-contributors"/>
+          <text macro="title-en"/>
           <text macro="edition"/>
-          <text macro="publisher"/>
+          <text macro="secondary-contributors-en"/>
+          <text macro="publisher-en"/>
         </else>
       </choose>
-      <text macro="access"/>
+      <text macro="access-en"/>
     </group>
   </macro>
-  <citation et-al-min="3" et-al-use-first="1" disambiguate-add-givenname="true" disambiguate-add-year-suffix="true" collapse="year" cite-group-delimiter="，">
+  <macro name="entry-layout-zh">
+    <group delimiter=". ">
+      <text macro="author-zh"/>
+      <choose>
+        <if type="periodical">
+          <!-- 4.3 连续出版物 -->
+          <text macro="title-zh"/>
+          <text macro="year-volume-issue-zh"/>
+          <text macro="publisher-zh"/>
+        </if>
+        <else-if type="article-journal article-magazine article-newspaper" match="any">
+          <!-- 4.4 连续出版物中的析出文献 -->
+          <text macro="title-zh"/>
+          <text macro="container-periodical-zh"/>
+        </else-if>
+        <else-if type="patent">
+          <!-- 4.5 专利文献 -->
+          <text macro="title-zh"/>
+          <text macro="publisher-zh"/>
+        </else-if>
+        <else-if type="dataset post post-weblog software webpage" match="any">
+          <!-- 4.6 电子资源 -->
+          <text macro="title-zh"/>
+          <text macro="publisher-zh"/>
+        </else-if>
+        <else-if type="report">
+          <text macro="title-zh"/>
+          <choose>
+            <if variable="collection-title container-title" match="any">
+              <!-- 工作论文：系列名, 出版年（校规示例 [3][9]） -->
+              <group delimiter="，">
+                <choose>
+                  <if variable="collection-title">
+                    <text variable="collection-title"/>
+                  </if>
+                  <else>
+                    <text variable="container-title"/>
+                  </else>
+                </choose>
+                <text macro="issued-year"/>
+              </group>
+            </if>
+            <else>
+              <text macro="publisher-zh"/>
+            </else>
+          </choose>
+        </else-if>
+        <else-if type="chapter entry-dictionary entry-encyclopedia paper-conference" variable="container-title" match="any">
+          <!-- 4.2 专著中的析出文献（校规示例 [8][10]） -->
+          <text macro="title-zh"/>
+          <text macro="secondary-contributors-zh"/>
+          <text macro="container-booklike-zh"/>
+          <text macro="edition"/>
+          <text macro="publisher-zh"/>
+        </else-if>
+        <else>
+          <!-- 4.1 专著 -->
+          <text macro="title-zh"/>
+          <text macro="edition"/>
+          <text macro="secondary-contributors-zh"/>
+          <text macro="publisher-zh"/>
+        </else>
+      </choose>
+      <text macro="access-zh"/>
+    </group>
+  </macro>
+  <citation et-al-min="3" et-al-use-first="1" disambiguate-add-givenname="true" disambiguate-add-year-suffix="true">
     <sort>
       <key macro="author-intext-en"/>
       <key macro="issued-year"/>
@@ -484,16 +805,16 @@
   </citation>
   <bibliography entry-spacing="0" et-al-min="4" et-al-use-first="3" second-field-align="flush">
     <sort>
-      <key macro="author"/>
+      <key macro="author-en"/>
       <key macro="issued-year"/>
     </sort>
     <layout locale="en">
       <text variable="citation-number" prefix="[" suffix="]"/>
-      <text macro="entry-layout" suffix="."/>
+      <text macro="entry-layout-en" suffix="."/>
     </layout>
     <layout>
       <text variable="citation-number" prefix="[" suffix="]"/>
-      <text macro="entry-layout" suffix="."/>
+      <text macro="entry-layout-zh" suffix="."/>
     </layout>
   </bibliography>
 </style>
