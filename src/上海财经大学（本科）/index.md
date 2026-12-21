@@ -242,148 +242,148 @@ Qian等 （2009b）<br>
     <div class="csl-left-margin">[45]</div><div class="csl-right-inline">石顺祥，许海平，孙艳玲，等. 光折变自适应光外差探测方法：CN1338652A[P]. 2002-03-06.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[46]</div><div class="csl-right-inline">史国华，樊金宇，何益，等. 光コヒーレンス断層拡張現実に基づく手術顕微鏡撮像システム及び方法：JP2022539784A[P]. 2022-09-13.</div>
+    <div class="csl-left-margin">[46]</div><div class="csl-right-inline">谭其骧. 中国历史地图集：第2册[CM]. 北京：地图出版社，1982：6.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[47]</div><div class="csl-right-inline">谭其骧. 中国历史地图集：第2册[CM]. 北京：地图出版社，1982：6.</div>
+    <div class="csl-left-margin">[47]</div><div class="csl-right-inline">汤万金，杨跃翔，刘文，等. 人体安全重要技术标准研制最终报告：7178999X-2006BAK04A10/10.2013[R]. 2013.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[48]</div><div class="csl-right-inline">汤万金，杨跃翔，刘文，等. 人体安全重要技术标准研制最终报告：7178999X-2006BAK04A10/10.2013[R]. 2013.</div>
+    <div class="csl-left-margin">[48]</div><div class="csl-right-inline">童世亨. 京兆直隶图[CM]. 上海：商务印书馆，1926.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[49]</div><div class="csl-right-inline">童世亨. 京兆直隶图[CM]. 上海：商务印书馆，1926.</div>
+    <div class="csl-left-margin">[49]</div><div class="csl-right-inline">汪学军. 中国农业转基因生物研发进展与安全管理[A]. 国家环境保护总局生物安全管理办公室. 中国国家生物安全框架实施国际合作项目研讨会论文集[C]. 北京：中国环境科学出版社，2005：22-25.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[50]</div><div class="csl-right-inline">図書館用語辞典編集委員会. 最新図書館用語大辞典[M]. 東京：柏書房株式會社，2004：154.</div>
+    <div class="csl-left-margin">[50]</div><div class="csl-right-inline">王夫之. 宋论[M]. 刻本. 金陵：湘乡曾国荃，1865.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[51]</div><div class="csl-right-inline">汪学军. 中国农业转基因生物研发进展与安全管理[A]. 国家环境保护总局生物安全管理办公室. 中国国家生物安全框架实施国际合作项目研讨会论文集[C]. 北京：中国环境科学出版社，2005：22-25.</div>
+    <div class="csl-left-margin">[51]</div><div class="csl-right-inline">王继民，罗鹏程，赵常煜，等. 人文社会科学数据集检索方法研究的数据集[DS]. 北京大学开放研究数据平台，2025.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[52]</div><div class="csl-right-inline">王夫之. 宋论[M]. 刻本. 金陵：湘乡曾国荃，1865.</div>
+    <div class="csl-left-margin">[52]</div><div class="csl-right-inline">王利平，王福新，刘洪. 过冷大水滴环境粒径分布模拟方法研究进展[J]. 航空学报，2024，45(增刊1)：730570.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[53]</div><div class="csl-right-inline">王继民，罗鹏程，赵常煜，等. 人文社会科学数据集检索方法研究的数据集[DS]. 北京大学开放研究数据平台，2025.</div>
+    <div class="csl-left-margin">[53]</div><div class="csl-right-inline">王琦. 融合星载GNSS-R和SAR数据的高时空分辨率土壤湿度反演方法研究[D]. 武汉：武汉大学，2022：87.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[54]</div><div class="csl-right-inline">王利平，王福新，刘洪. 过冷大水滴环境粒径分布模拟方法研究进展[J]. 航空学报，2024，45(增刊1)：730570.</div>
+    <div class="csl-left-margin">[54]</div><div class="csl-right-inline">吴自银，温珍河. 中国南部海域海底地形图[CM]. 北京：科学出版社，2019.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[55]</div><div class="csl-right-inline">王琦. 融合星载GNSS-R和SAR数据的高时空分辨率土壤湿度反演方法研究[D]. 武汉：武汉大学，2022：87.</div>
+    <div class="csl-left-margin">[55]</div><div class="csl-right-inline">肖玲，张雪，王永. 数据要素的统计测算方法探究[EB/OL]. PSSXiv，2024. <a href="https://zsyyb.cn/abs/202408.01096">https://zsyyb.cn/abs/202408.01096</a>，2024-07-02.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[56]</div><div class="csl-right-inline">吴自银，温珍河. 中国南部海域海底地形图[CM]. 北京：科学出版社，2019.</div>
+    <div class="csl-left-margin">[56]</div><div class="csl-right-inline">肖希明，石庆功，刘奕. 民国图书馆学教育的社会贡献[A]. 纪念北京大学图书馆学教育100周年研讨会论文集[C]. 北京：北京大学信息管理系，2024：134-147.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[57]</div><div class="csl-right-inline">肖玲，张雪，王永. 数据要素的统计测算方法探究[EB/OL]. PSSXiv，2024. <a href="https://zsyyb.cn/abs/202408.01096">https://zsyyb.cn/abs/202408.01096</a>，2024-07-02.</div>
+    <div class="csl-left-margin">[57]</div><div class="csl-right-inline">徐建委. 历史的起点：《史记》中的时间设置及其意义[J]. 北京大学学报（哲学社会科学版），2025，62(2)：117-127.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[58]</div><div class="csl-right-inline">肖希明，石庆功，刘奕. 民国图书馆学教育的社会贡献[A]. 纪念北京大学图书馆学教育100周年研讨会论文集[C]. 北京：北京大学信息管理系，2024：134-147.</div>
+    <div class="csl-left-margin">[58]</div><div class="csl-right-inline">扬奎斯特，萨金特. 递归宏观经济理论[M]. 2 版. 杨斌，王忠玉，陈彦斌，等译. 北京：中国人民大学出版社，2010：798.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[59]</div><div class="csl-right-inline">徐建委. 历史的起点：《史记》中的时间设置及其意义[J]. 北京大学学报（哲学社会科学版），2025，62(2)：117-127.</div>
+    <div class="csl-left-margin">[59]</div><div class="csl-right-inline">杨洪升. 四库馆私家抄校书考略[J]. 文献，2013(1)：56-75.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[60]</div><div class="csl-right-inline">扬奎斯特，萨金特. 递归宏观经济理论[M]. 2 版. 杨斌，王忠玉，陈彦斌，等译. 北京：中国人民大学出版社，2010：798.</div>
+    <div class="csl-left-margin">[60]</div><div class="csl-right-inline">杨立华. 《庄子》读不懂？看完这一篇“导读”就明白了[EB/OL]. <a href="https://www.bilibili.com/video/BV1t84y1B7vv/">https://www.bilibili.com/video/BV1t84y1B7vv/</a>，2022-10-26.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[61]</div><div class="csl-right-inline">杨洪升. 四库馆私家抄校书考略[J]. 文献，2013(1)：56-75.</div>
+    <div class="csl-left-margin">[61]</div><div class="csl-right-inline">佚名. 中国人民解放军武汉市军事管制委员会接管国立武汉大学的文告[A]. 武汉：武汉大学档案馆，1949.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[62]</div><div class="csl-right-inline">杨立华. 《庄子》读不懂？看完这一篇“导读”就明白了[EB/OL]. <a href="https://www.bilibili.com/video/BV1t84y1B7vv/">https://www.bilibili.com/video/BV1t84y1B7vv/</a>，2022-10-26.</div>
+    <div class="csl-left-margin">[62]</div><div class="csl-right-inline">佚名. 康熙字典：巳集上：水部[M]. 影印本. 北京：中华书局，1962：50.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[63]</div><div class="csl-right-inline">佚名. 中国人民解放军武汉市军事管制委员会接管国立武汉大学的文告[A]. 武汉：武汉大学档案馆，1949.</div>
+    <div class="csl-left-margin">[63]</div><div class="csl-right-inline">佚名. 周易外传：卷5[A]. 王夫之. 船山全书：第1册[C]. 修订版. 长沙：岳麓书社，2011：983-1029.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[64]</div><div class="csl-right-inline">佚名. 康熙字典：巳集上：水部[M]. 影印本. 北京：中华书局，1962：50.</div>
+    <div class="csl-left-margin">[64]</div><div class="csl-right-inline">佚名. [《昨日之歌》图书封面][EB/OL]. <a href="http://www.luxunmuseum.com.cn/uploads/allimg/150813/1-150Q31952110-L.jpg">http://www.luxunmuseum.com.cn/uploads/allimg/150813/1-150Q31952110-L.jpg</a>，2015-09-18.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[65]</div><div class="csl-right-inline">Anon. Public library quarterly[J]. 1979, 1979，1（1）-. Philadelphia: Taylor &#38; Francis, 1979.</div>
+    <div class="csl-left-margin">[65]</div><div class="csl-right-inline">佚名. 大黄[A]. 国家药典委员会. 中华人民共和国药典：一部[C]. 2020版. 北京：中国医药科技出版社，2020：24-25.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[66]</div><div class="csl-right-inline">佚名. 周易外传：卷5[A]. 王夫之. 船山全书：第1册[C]. 修订版. 长沙：岳麓书社，2011：983-1029.</div>
+    <div class="csl-left-margin">[66]</div><div class="csl-right-inline">佚名. 西黄丸[EB/OL]. <a href="https://ydz.chp.org.cn/#/item?bookId=1&#38;entryId=1154">https://ydz.chp.org.cn/#/item?bookId=1&#38;entryId=1154</a>，2023-10-07.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[67]</div><div class="csl-right-inline">佚名. [《昨日之歌》图书封面][EB/OL]. <a href="http://www.luxunmuseum.com.cn/uploads/allimg/150813/1-150Q31952110-L.jpg">http://www.luxunmuseum.com.cn/uploads/allimg/150813/1-150Q31952110-L.jpg</a>，2015-09-18.</div>
+    <div class="csl-left-margin">[67]</div><div class="csl-right-inline">佚名. 许振超：“好好干，当一个好工人”[EB/OL]. <a href="https://cpc.people.com.cn/n1/2025/0217/c443712-40419790.html">https://cpc.people.com.cn/n1/2025/0217/c443712-40419790.html</a>，2025-02-17.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[68]</div><div class="csl-right-inline">佚名. 大黄[A]. 国家药典委员会. 中华人民共和国药典：一部[C]. 2020版. 北京：中国医药科技出版社，2020：24-25.</div>
+    <div class="csl-left-margin">[68]</div><div class="csl-right-inline">于潇，刘义，柴跃廷，等. 互联网药品可信交易环境中主体资质审核备案模式[J]. 清华大学学报（自然科学版），2012，52(11)：1518-1523.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[69]</div><div class="csl-right-inline">Anon. IEEE approved draft standard for information technology--telecommunications and information exchange between systems local and metropolitan area networks--specific requirements Part 11: wireless LAN Medium Access Control (MAC) and Physical Layer (PHY) specifications amendment 3: wake-up radio operation: IEEE P802.11ba/D8.0-2020[S]. New York: IEEE, 2020.</div>
+    <div class="csl-left-margin">[69]</div><div class="csl-right-inline">云南省企业联合会，云南省企业家协会，云南民族新闻文化发展研究院. 改革开放三十年：云南企业家奋斗史[M]. 芒市：德宏民族出版社，2009.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[70]</div><div class="csl-right-inline">Anon. Library of Congress[EB/OL]. <a href="https://www.loc.gov/">https://www.loc.gov/</a>.</div>
+    <div class="csl-left-margin">[70]</div><div class="csl-right-inline">战德臣，张丽杰. 大学计算机：计算思维与信息素养[M]. 3 版. 北京：高等教育出版社，2019.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[71]</div><div class="csl-right-inline">佚名. 西黄丸[EB/OL]. <a href="https://ydz.chp.org.cn/#/item?bookId=1&#38;entryId=1154">https://ydz.chp.org.cn/#/item?bookId=1&#38;entryId=1154</a>，2023-10-07.</div>
+    <div class="csl-left-margin">[71]</div><div class="csl-right-inline">张伯伟. 全唐五代诗格汇考[M]. 南京：江苏古籍出版社，2002：288.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[72]</div><div class="csl-right-inline">Anon. Coastal wetlands map of China continent[CM]. Beijing: China Ocean Press, 2024: 50.</div>
+    <div class="csl-left-margin">[72]</div><div class="csl-right-inline">张凯军，赵永杰，陈朝岗. 轨道火车及高速轨道火车紧急安全制动辅助装置：CN202827616U[P]. 2013-03-27.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[73]</div><div class="csl-right-inline">佚名. 许振超：“好好干，当一个好工人”[EB/OL]. <a href="https://cpc.people.com.cn/n1/2025/0217/c443712-40419790.html">https://cpc.people.com.cn/n1/2025/0217/c443712-40419790.html</a>，2025-02-17.</div>
+    <div class="csl-left-margin">[73]</div><div class="csl-right-inline">张群，程志宝，石志飞. 惯性增强动力吸振器-浮置板轨道低频减振性能研究[J/OL]. 铁道学报. <a href="http://kns.cnki.net/kcms/detail/11.2104.u.20240507.1737.002.html">http://kns.cnki.net/kcms/detail/11.2104.u.20240507.1737.002.html</a>，2024a-05-09.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[74]</div><div class="csl-right-inline">于潇，刘义，柴跃廷，等. 互联网药品可信交易环境中主体资质审核备案模式[J]. 清华大学学报（自然科学版），2012，52(11)：1518-1523.</div>
+    <div class="csl-left-margin">[74]</div><div class="csl-right-inline">张群，程志宝，石志飞. 惯性增强动力吸振器-浮置板轨道低频减振性能研究[J]. 铁道学报，2024b，46(8)：102-111.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[75]</div><div class="csl-right-inline">云南省企业联合会，云南省企业家协会，云南民族新闻文化发展研究院. 改革开放三十年：云南企业家奋斗史[M]. 芒市：德宏民族出版社，2009.</div>
+    <div class="csl-left-margin">[75]</div><div class="csl-right-inline">仉尚航. 开放世界中的实体基础模型[EB/OL]. <a href="https://www.ppthub.com.cn/view/19309">https://www.ppthub.com.cn/view/19309</a>，2024-12-24.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[76]</div><div class="csl-right-inline">战德臣，张丽杰. 大学计算机：计算思维与信息素养[M]. 3 版. 北京：高等教育出版社，2019.</div>
+    <div class="csl-left-margin">[76]</div><div class="csl-right-inline">赵学功. 当代美国外交[M]. 北京：社会科学文献出版社，2001.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[77]</div><div class="csl-right-inline">张伯伟. 全唐五代诗格汇考[M]. 南京：江苏古籍出版社，2002：288.</div>
+    <div class="csl-left-margin">[77]</div><div class="csl-right-inline">郑涵，于贵瑞，朱先进，等. 2000—2010年中国典型陆地生态系统实际蒸散量和水分利用效率数据集[DS]. Science Data Bank，2018.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[78]</div><div class="csl-right-inline">张凯军，赵永杰，陈朝岗. 轨道火车及高速轨道火车紧急安全制动辅助装置：CN202827616U[P]. 2013-03-27.</div>
+    <div class="csl-left-margin">[78]</div><div class="csl-right-inline">中工武大设计研究有限公司. 阳新县标准地名图[CM]. 武汉：武汉大学出版社，2019.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[79]</div><div class="csl-right-inline">张群，程志宝，石志飞. 惯性增强动力吸振器-浮置板轨道低频减振性能研究[J/OL]. 铁道学报. <a href="http://kns.cnki.net/kcms/detail/11.2104.u.20240507.1737.002.html">http://kns.cnki.net/kcms/detail/11.2104.u.20240507.1737.002.html</a>，2024a-05-09.</div>
+    <div class="csl-left-margin">[79]</div><div class="csl-right-inline">中国互联网络信息中心. 第29次中国互联网络发展状况统计报告[R]. 2012.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[80]</div><div class="csl-right-inline">张群，程志宝，石志飞. 惯性增强动力吸振器-浮置板轨道低频减振性能研究[J]. 铁道学报，2024b，46(8)：102-111.</div>
+    <div class="csl-left-margin">[80]</div><div class="csl-right-inline">中国科学院文献情报中心. 中国科学院科技论文预发布平台[EB/OL]. <a href="https://chinaxiv.org/home.htm">https://chinaxiv.org/home.htm</a>.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[81]</div><div class="csl-right-inline">仉尚航. 开放世界中的实体基础模型[EB/OL]. <a href="https://www.ppthub.com.cn/view/19309">https://www.ppthub.com.cn/view/19309</a>，2024-12-24.</div>
+    <div class="csl-left-margin">[81]</div><div class="csl-right-inline">中国社会科学院台湾史研究中心. 台湾光复六十五周年暨抗战史实学术研讨会论文集[M]. 北京：九州出版社，2012.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[82]</div><div class="csl-right-inline">赵学功. 当代美国外交[M]. 北京：社会科学文献出版社，2001.</div>
+    <div class="csl-left-margin">[82]</div><div class="csl-right-inline">中国图书馆学会. 图书馆学通讯[J]. 1957/1990，1957（1）-1990（4）. 北京：北京图书馆，1957/1990.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[83]</div><div class="csl-right-inline">郑涵，于贵瑞，朱先进，等. 2000—2010年中国典型陆地生态系统实际蒸散量和水分利用效率数据集[DS]. Science Data Bank，2018.</div>
+    <div class="csl-left-margin">[83]</div><div class="csl-right-inline">中国信息通信研究院，中国电信股份有限公司研究院，中国移动通信研究院，等. 电信业发展白皮书：2023：新时代高质量发展探索[R]. 2023.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[84]</div><div class="csl-right-inline">中工武大设计研究有限公司. 阳新县标准地名图[CM]. 武汉：武汉大学出版社，2019.</div>
+    <div class="csl-left-margin">[84]</div><div class="csl-right-inline">中国造纸学会. 中国造纸年鉴：2003[M]. 北京：中国轻工业出版社，2003.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[85]</div><div class="csl-right-inline">中国互联网络信息中心. 第29次中国互联网络发展状况统计报告[R]. 2012.</div>
+    <div class="csl-left-margin">[85]</div><div class="csl-right-inline">中华医学会湖北分会. 临床内科杂志[J]. 1984，1984，1（1）-. 武汉：中华医学会湖北分会，1984.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[86]</div><div class="csl-right-inline">中国科学院文献情报中心. 中国科学院科技论文预发布平台[EB/OL]. <a href="https://chinaxiv.org/home.htm">https://chinaxiv.org/home.htm</a>.</div>
+    <div class="csl-left-margin">[86]</div><div class="csl-right-inline">周壮，李盛阳，吴薇，等. 天宫二号遥感图像自然景物分类数据集[DS]. 国家基础学科公共科学数据中心，2023.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[87]</div><div class="csl-right-inline">中国社会科学院台湾史研究中心. 台湾光复六十五周年暨抗战史实学术研讨会论文集[M]. 北京：九州出版社，2012.</div>
+    <div class="csl-left-margin">[87]</div><div class="csl-right-inline">訾冬梅，高秀静. 内蒙古自治区地图册[CM]. 新版. 北京：中国地图出版社，2006.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[88]</div><div class="csl-right-inline">中国图书馆学会. 图书馆学通讯[J]. 1957/1990，1957（1）-1990（4）. 北京：北京图书馆，1957/1990.</div>
+    <div class="csl-left-margin">[88]</div><div class="csl-right-inline">史国华，樊金宇，何益，等. 光コヒーレンス断層拡張現実に基づく手術顕微鏡撮像システム及び方法：JP2022539784A[P]. 2022-09-13.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[89]</div><div class="csl-right-inline">中国信息通信研究院，中国电信股份有限公司研究院，中国移动通信研究院，等. 电信业发展白皮书：2023：新时代高质量发展探索[R]. 2023.</div>
+    <div class="csl-left-margin">[89]</div><div class="csl-right-inline">図書館用語辞典編集委員会. 最新図書館用語大辞典[M]. 東京：柏書房株式會社，2004：154.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[90]</div><div class="csl-right-inline">中国造纸学会. 中国造纸年鉴：2003[M]. 北京：中国轻工业出版社，2003.</div>
+    <div class="csl-left-margin">[90]</div><div class="csl-right-inline">Anon. Public library quarterly[J]. 1979, 1979，1（1）-. Philadelphia: Taylor &#38; Francis, 1979.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[91]</div><div class="csl-right-inline">中华医学会湖北分会. 临床内科杂志[J]. 1984，1984，1（1）-. 武汉：中华医学会湖北分会，1984.</div>
+    <div class="csl-left-margin">[91]</div><div class="csl-right-inline">Anon. IEEE approved draft standard for information technology--telecommunications and information exchange between systems local and metropolitan area networks--specific requirements Part 11: wireless LAN Medium Access Control (MAC) and Physical Layer (PHY) specifications amendment 3: wake-up radio operation: IEEE P802.11ba/D8.0-2020[S]. New York: IEEE, 2020.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[92]</div><div class="csl-right-inline">周壮，李盛阳，吴薇，等. 天宫二号遥感图像自然景物分类数据集[DS]. 国家基础学科公共科学数据中心，2023.</div>
+    <div class="csl-left-margin">[92]</div><div class="csl-right-inline">Anon. Library of Congress[EB/OL]. <a href="https://www.loc.gov/">https://www.loc.gov/</a>.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[93]</div><div class="csl-right-inline">訾冬梅，高秀静. 内蒙古自治区地图册[CM]. 新版. 北京：中国地图出版社，2006.</div>
+    <div class="csl-left-margin">[93]</div><div class="csl-right-inline">Anon. Coastal wetlands map of China continent[CM]. Beijing: China Ocean Press, 2024: 50.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[94]</div><div class="csl-right-inline">American Association for the Advancement of Science. Science[J]. 1883, 1883，1（1）-. Washington, D.C.: American Association for the Advancement of Science, 1883.</div>
@@ -449,10 +449,10 @@ Qian等 （2009b）<br>
     <div class="csl-left-margin">[114]</div><div class="csl-right-inline">International Organization for Standardization. ISO homepage[EB/OL]. <a href="https://www.iso.org/home.html">https://www.iso.org/home.html</a>.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[115]</div><div class="csl-right-inline">ISO. Explosive atmospheres — Part 20-2: Material characteristics — Combustible dusts test methods: ISO/IEC 80079-20-2:2016(en)[S]. 2016a.</div>
+    <div class="csl-left-margin">[115]</div><div class="csl-right-inline">ISO. Atmosphères explosives — Partie 20-2: Caractéristiques des produits — Méthodes d’essai des poussières combustibles：ISO/IEC 80079-20-2:2016(fr)[S]. 2016a.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[116]</div><div class="csl-right-inline">ISO. Atmosphères explosives — Partie 20-2: Caractéristiques des produits — Méthodes d’essai des poussières combustibles：ISO/IEC 80079-20-2:2016(fr)[S]. 2016b.</div>
+    <div class="csl-left-margin">[116]</div><div class="csl-right-inline">ISO. Explosive atmospheres — Part 20-2: Material characteristics — Combustible dusts test methods: ISO/IEC 80079-20-2:2016(en)[S]. 2016b.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[117]</div><div class="csl-right-inline">ISO. Audit data collection: ISO 21378:2019[S]. 2019.</div>
@@ -557,16 +557,16 @@ Qian等 （2009b）<br>
     <div class="csl-left-margin">[6]</div><div class="csl-right-inline">余林. 汉语语言产生中的语音表征与加工[D]. 北京师范大学，2000.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[7]</div><div class="csl-right-inline">张三. 中国心理学的过去与未来[J]. 心理学报，2008a，40：210-215.</div>
+    <div class="csl-left-margin">[7]</div><div class="csl-right-inline">张三. 心理学史[M]. 北京：未名出版社，2008a.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[8]</div><div class="csl-right-inline">张三. 中国心理学的过去与未来[J]. 心理学报，2008b，40(增刊)：210-215.</div>
+    <div class="csl-left-margin">[8]</div><div class="csl-right-inline">张三. 心理学史[M]. 北京：未名出版社，2008b.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[9]</div><div class="csl-right-inline">张三. 心理学史[M]. 北京：未名出版社，2008c.</div>
+    <div class="csl-left-margin">[9]</div><div class="csl-right-inline">张三. 中国心理学的过去与未来[J]. 心理学报，2008c，40：210-215.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[10]</div><div class="csl-right-inline">张三. 心理学史[M]. 北京：未名出版社，2008d.</div>
+    <div class="csl-left-margin">[10]</div><div class="csl-right-inline">张三. 中国心理学的过去与未来[J]. 心理学报，2008d，40(增刊)：210-215.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[11]</div><div class="csl-right-inline">张三，李四. 中国心理学的过去与未来[J]. 心理学报，2008a，40：210-215.</div>
@@ -743,40 +743,40 @@ Qian等 （2009b）<br>
     <div class="csl-left-margin">[32]</div><div class="csl-right-inline">佚名. 党外人士座谈会记录：李劼人档案[A]. 中共四川省委统战部档案室，1950.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[33]</div><div class="csl-right-inline">Anon. Nixon to Kissinger: Box 1032, NSC Files, Nixon Presidential Material Project (NPMP)[A]. National Archives II, College Park, MD, 1969.</div>
+    <div class="csl-left-margin">[33]</div><div class="csl-right-inline">佚名. 旧唐书：卷 9 玄宗纪下[M]. 标点本. 北京：中华书局，1975.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[34]</div><div class="csl-right-inline">佚名. 旧唐书：卷 9 玄宗纪下[M]. 标点本. 北京：中华书局，1975.</div>
+    <div class="csl-left-margin">[34]</div><div class="csl-right-inline">佚名. 方苞集：卷 6 答程夔州书[M]. 标点本. 上海：上海古籍出版社，1983.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[35]</div><div class="csl-right-inline">佚名. 方苞集：卷 6 答程夔州书[M]. 标点本. 上海：上海古籍出版社，1983.</div>
+    <div class="csl-left-margin">[35]</div><div class="csl-right-inline">佚名. 太平御览：卷 690 服章部七[M]. 影印本. 北京：中华书局，1985.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[36]</div><div class="csl-right-inline">佚名. 太平御览：卷 690 服章部七[M]. 影印本. 北京：中华书局，1985.</div>
+    <div class="csl-left-margin">[36]</div><div class="csl-right-inline">佚名. 荣庆日记[M]. 西安：西北大学出版社，1986.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[37]</div><div class="csl-right-inline">佚名. 荣庆日记[M]. 西安：西北大学出版社，1986.</div>
+    <div class="csl-left-margin">[37]</div><div class="csl-right-inline">佚名. 清德宗实录：卷 435[M]. 影印本. 北京：中华书局，1987.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[38]</div><div class="csl-right-inline">佚名. 清德宗实录：卷 435[M]. 影印本. 北京：中华书局，1987.</div>
+    <div class="csl-left-margin">[38]</div><div class="csl-right-inline">佚名. 广东通志[M]. 稀见中国地方志汇刊：卷 15[C]. 影印本. 北京：中国书店，1992.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[39]</div><div class="csl-right-inline">佚名. 广东通志[M]. 稀见中国地方志汇刊：卷 15[C]. 影印本. 北京：中国书店，1992.</div>
+    <div class="csl-left-margin">[39]</div><div class="csl-right-inline">佚名. 马克思恩格斯全集：卷 31[M]. 北京：人民出版社，1998a.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[40]</div><div class="csl-right-inline">佚名. 晚清洋务运动事类汇钞五十七种：上册[M]. 北京：全国图书馆文献缩微复制中心，1998a.</div>
+    <div class="csl-left-margin">[40]</div><div class="csl-right-inline">佚名. 晚清洋务运动事类汇钞五十七种：上册[M]. 北京：全国图书馆文献缩微复制中心，1998b.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[41]</div><div class="csl-right-inline">佚名. 马克思恩格斯全集：卷 31[M]. 北京：人民出版社，1998b.</div>
+    <div class="csl-left-margin">[41]</div><div class="csl-right-inline">佚名. 嘉定县志：卷 12 风俗[M].</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[42]</div><div class="csl-right-inline">佚名. 嘉定县志：卷 12 风俗[M].</div>
+    <div class="csl-left-margin">[42]</div><div class="csl-right-inline">佚名. 上海县续志：卷 1 疆域[M].</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[43]</div><div class="csl-right-inline">佚名. 上海县续志：卷 1 疆域[M].</div>
+    <div class="csl-left-margin">[43]</div><div class="csl-right-inline">赵景深. 文坛忆旧[M]. 上海：北新书局，1948.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[44]</div><div class="csl-right-inline">赵景深. 文坛忆旧[M]. 上海：北新书局，1948.</div>
+    <div class="csl-left-margin">[44]</div><div class="csl-right-inline">Anon. Nixon to Kissinger: Box 1032, NSC Files, Nixon Presidential Material Project (NPMP)[A]. National Archives II, College Park, MD, 1969.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[45]</div><div class="csl-right-inline">Brooks P. Troubling confessions: Speaking guilt in law and literature[M]. Chicago: University of Chicago Press, 2000.</div>
@@ -800,10 +800,10 @@ Qian等 （2009b）<br>
 
 <div class="csl-bib-body maxoffset-5 second-field-align-flush hangingindent-false">
   <div class="csl-entry">
-    <div class="csl-left-margin">[1]</div><div class="csl-right-inline">车丕照. 论国际系约对私人的效力[A]. 朱晓青, 黄列. 国际条约与国内法的关系：中德国际条约与国内品关系研讨会论文集[C]. 世界知识出版社，2000a.</div>
+    <div class="csl-left-margin">[1]</div><div class="csl-right-inline">车丕照. 论国际条约对私人的效力[A]. 朱晓青, 黄列. 国际条约与国内法的关系：中德国际条约与国内法关系研讨会论文集[C]. 世界知识出版社，2000a.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[2]</div><div class="csl-right-inline">车丕照. 论国际条约对私人的效力[A]. 朱晓青, 黄列. 国际条约与国内法的关系：中德国际条约与国内法关系研讨会论文集[C]. 世界知识出版社，2000b.</div>
+    <div class="csl-left-margin">[2]</div><div class="csl-right-inline">车丕照. 论国际系约对私人的效力[A]. 朱晓青, 黄列. 国际条约与国内法的关系：中德国际条约与国内品关系研讨会论文集[C]. 世界知识出版社，2000b.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[3]</div><div class="csl-right-inline">陈鹏. 基本权利保障中的法律保留：历史变迁与本土建构[A]. 第五届中国宪法学青年论坛会议论文集[C]. 2022.</div>
@@ -914,10 +914,10 @@ Qian等 （2009b）<br>
     <div class="csl-left-margin">[38]</div><div class="csl-right-inline">李克强. 政府工作报告[R]. 国务院公报，2023.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[39]</div><div class="csl-right-inline">李松锋. 游走在上帝与凯撒之间一—美国宪法第一修正案中的政教关系研究[D]. 中国政法大学，2013a.</div>
+    <div class="csl-left-margin">[39]</div><div class="csl-right-inline">李松锋. 游走在上帝与凯撒之间——美国宪法第一修正案中的政教关系研究[D]. 北京：中国政法大学，2013a.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[40]</div><div class="csl-right-inline">李松锋. 游走在上帝与凯撒之间——美国宪法第一修正案中的政教关系研究[D]. 北京：中国政法大学，2013b.</div>
+    <div class="csl-left-margin">[40]</div><div class="csl-right-inline">李松锋. 游走在上帝与凯撒之间一—美国宪法第一修正案中的政教关系研究[D]. 中国政法大学，2013b.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[41]</div><div class="csl-right-inline">里赞. 晚清州县诉讼中的审断问题：侧重四川南部县的实暇[M]. 法律出版社，2010.</div>
@@ -1052,418 +1052,418 @@ Qian等 （2009b）<br>
     <div class="csl-left-margin">[84]</div><div class="csl-right-inline">翁岳生. 行政法：上[M]. 元照出版有限公司，2020.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[85]</div><div class="csl-right-inline">我妻栄. 新訂担保物権法（民法講義III）[M]. 有斐閣，1971.</div>
+    <div class="csl-left-margin">[85]</div><div class="csl-right-inline">伍跃. 传统中国行政诉讼的一个场景：民告官[A]. ［日］夫马进, 范愉, 赵晶. 中国诉讼社会史研究[C]. 浙江大学出版社，2019.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[86]</div><div class="csl-right-inline">伍跃. 传统中国行政诉讼的一个场景：民告官[A]. ［日］夫马进, 范愉, 赵晶. 中国诉讼社会史研究[C]. 浙江大学出版社，2019.</div>
+    <div class="csl-left-margin">[86]</div><div class="csl-right-inline">习超. 证券监管有偏私吗？[A]. “迈向数据法学”研讨会[C]. 2017a.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[87]</div><div class="csl-right-inline">习超. 证券监管有偏私吗？[A]. “迈向数据法学”研讨会[C]. 2017a.</div>
+    <div class="csl-left-margin">[87]</div><div class="csl-right-inline">习超. 证券监管有偏私吗？[A]. “迈向数据法学”研讨会[C]. 2017b.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[88]</div><div class="csl-right-inline">习超. 证券监管有偏私吗？[A]. “迈向数据法学”研讨会[C]. 2017b.</div>
+    <div class="csl-left-margin">[88]</div><div class="csl-right-inline">夏新华，胡旭晟，刘鄂，等. 近代中国宪政历程：史料荟萃[M]. 中国政法大学出版社，2004.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[89]</div><div class="csl-right-inline">夏新华，胡旭晟，刘鄂，等. 近代中国宪政历程：史料荟萃[M]. 中国政法大学出版社，2004.</div>
+    <div class="csl-left-margin">[89]</div><div class="csl-right-inline">《宪法学》编写组. 宪法学[M]. 2 版. 高等教育出版社；人民出版社，2020.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[90]</div><div class="csl-right-inline">《宪法学》编写组. 宪法学[M]. 2 版. 高等教育出版社；人民出版社，2020.</div>
+    <div class="csl-left-margin">[90]</div><div class="csl-right-inline">新浪微博 xiaolwl. [EB/OL]. <a href="https://weibo.com/1139098205/4466768535861595">https://weibo.com/1139098205/4466768535861595</a>，2020-01-31.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[91]</div><div class="csl-right-inline">新浪微博 xiaolwl. [EB/OL]. <a href="https://weibo.com/1139098205/4466768535861595">https://weibo.com/1139098205/4466768535861595</a>，2020-01-31.</div>
+    <div class="csl-left-margin">[91]</div><div class="csl-right-inline">信春鹰. 关于〈中华人民共和国行政诉讼法修正案（草案）〉的说明[R]. 2013.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[92]</div><div class="csl-right-inline">信春鹰. 关于〈中华人民共和国行政诉讼法修正案（草案）〉的说明[R]. 2013.</div>
+    <div class="csl-left-margin">[92]</div><div class="csl-right-inline">熊元翰. 京师地方审判厅法曹会判牍汇编：第一集民事·下编[M]. 商务印书馆天津印刷局，1914.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[93]</div><div class="csl-right-inline">熊元翰. 京师地方审判厅法曹会判牍汇编：第一集民事·下编[M]. 商务印书馆天津印刷局，1914.</div>
+    <div class="csl-left-margin">[93]</div><div class="csl-right-inline">盐野宏. 行政法II：行政救济法[M].</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[94]</div><div class="csl-right-inline">盐野宏. 行政法II：行政救济法[M].</div>
+    <div class="csl-left-margin">[94]</div><div class="csl-right-inline">杨小君. 行政诉讼问题研究及制度改革[M]. 中国人民公安大学出版社，2007.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[95]</div><div class="csl-right-inline">杨小君. 行政诉讼问题研究及制度改革[M]. 中国人民公安大学出版社，2007.</div>
+    <div class="csl-left-margin">[95]</div><div class="csl-right-inline">姚际恒. 古今伪书考[M]. 活字本（江氏聚珍板印）. 苏州江氏文学山房，1924a.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[96]</div><div class="csl-right-inline">姚际恒. 古今伪书考[M]. 活字本（江氏聚珍板印）. 苏州江氏文学山房，1924a.</div>
+    <div class="csl-left-margin">[96]</div><div class="csl-right-inline">姚际恒. 古今伪书考：卷三[M]. 活字本（江氏聚珍板印）. 苏州江氏文学山房，1924b.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[97]</div><div class="csl-right-inline">姚际恒. 古今伪书考：卷三[M]. 活字本（江氏聚珍板印）. 苏州江氏文学山房，1924b.</div>
+    <div class="csl-left-margin">[97]</div><div class="csl-right-inline">姚际恒. 古今伪书考[M]. 朴社，1933.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[98]</div><div class="csl-right-inline">姚际恒. 古今伪书考[M]. 朴社，1933.</div>
+    <div class="csl-left-margin">[98]</div><div class="csl-right-inline">佚名. 统一买卖法[A]. 1906.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[99]</div><div class="csl-right-inline">佚名. 统一买卖法[A]. 1906.</div>
+    <div class="csl-left-margin">[99]</div><div class="csl-right-inline">佚名. 世界人权宣言：217A(III)[R]. 联合国大会决议，1948.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[100]</div><div class="csl-right-inline">佚名. 世界人权宣言：217A(III)[R]. 联合国大会决议，1948.</div>
+    <div class="csl-left-margin">[100]</div><div class="csl-right-inline">佚名. 司法部关于可否张贴判决书及应注意事项的批复：国发〔2007〕19号[A]. 中华人民共和国司法部. 中华人民共和国司法行政历史文件汇编（1950—1985）[C]. 法律出版社，1956.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[101]</div><div class="csl-right-inline">佚名. 司法部关于可否张贴判决书及应注意事项的批复：国发〔2007〕19号[A]. 中华人民共和国司法部. 中华人民共和国司法行政历史文件汇编（1950—1985）[C]. 法律出版社，1956.</div>
+    <div class="csl-left-margin">[101]</div><div class="csl-right-inline">佚名. 中国大百科全书·法学[M]. 中国大百科全书出版社，1984a.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[102]</div><div class="csl-right-inline">Anon. Chevron U.S.A., Inc. <i>v.</i> Natural Resources Defense Council, Inc.[A]. U.S.: Vol. 467[C]. 1984: 837.</div>
+    <div class="csl-left-margin">[102]</div><div class="csl-right-inline">佚名. 中国大百科全书·法学[M]. 中国大百科全书出版社，1984b.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[103]</div><div class="csl-right-inline">佚名. 中国大百科全书·法学[M]. 中国大百科全书出版社，1984a.</div>
+    <div class="csl-left-margin">[103]</div><div class="csl-right-inline">佚名. 中国大百科全书·法学[M]. 中国大百科全书出版社，1984c.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[104]</div><div class="csl-right-inline">佚名. 中国大百科全书·法学[M]. 中国大百科全书出版社，1984b.</div>
+    <div class="csl-left-margin">[104]</div><div class="csl-right-inline">佚名. 包郑照等诉苍南县人民政府强制拆除房屋案：（1988）浙法民上字7号[A]. 1988a.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[105]</div><div class="csl-right-inline">佚名. 中国大百科全书·法学[M]. 中国大百科全书出版社，1984c.</div>
+    <div class="csl-left-margin">[105]</div><div class="csl-right-inline">佚名. 最高人民法院关于雇工合同“工伤概不负责”是否有效的批复：［88］民他字第1号[A]. 1988b.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[106]</div><div class="csl-right-inline">Anon. R. <i>v.</i> Panel on Take-overs and Mergers, <i>ex parte</i> Datafin plc[A]. QB[C]. 1987a: 815.</div>
+    <div class="csl-left-margin">[106]</div><div class="csl-right-inline">佚名. 行政诉讼法[A]. 1989.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[107]</div><div class="csl-right-inline">Anon. R. <i>v.</i> Panel on Take-overs and Mergers, <i>ex parte</i> Datafin plc[A]. QB[C]. 1987b: 815.</div>
+    <div class="csl-left-margin">[107]</div><div class="csl-right-inline">佚名. 全国人民代表大会常务委员会关于严禁卖淫嫖娼的决定[A]. 1991.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[108]</div><div class="csl-right-inline">佚名. 包郑照等诉苍南县人民政府强制拆除房屋案：（1988）浙法民上字7号[A]. 1988a.</div>
+    <div class="csl-left-margin">[108]</div><div class="csl-right-inline">佚名. 和平纲领：预防性外交、建立和平与维持和平：A/47/1277[R]. 联合国秘书长报告，1992a.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[109]</div><div class="csl-right-inline">佚名. 最高人民法院关于雇工合同“工伤概不负责”是否有效的批复：［88］民他字第1号[A]. 1988b.</div>
+    <div class="csl-left-margin">[109]</div><div class="csl-right-inline">佚名. 全球努力打击恐怖主义的宣言：A/47/1277[R]. 联合国安理会决议，1992b.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[110]</div><div class="csl-right-inline">佚名. 行政诉讼法[A]. 1989.</div>
+    <div class="csl-left-margin">[110]</div><div class="csl-right-inline">佚名. 美国法典·宪法行政法卷[M]. 中国社会科学出版社，1993.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[111]</div><div class="csl-right-inline">佚名. 全国人民代表大会常务委员会关于严禁卖淫嫖娼的决定[A]. 1991.</div>
+    <div class="csl-left-margin">[111]</div><div class="csl-right-inline">佚名. [A]. 梁慧星. 民商法论丛：卷 1[C]. 法律出版社，1994.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[112]</div><div class="csl-right-inline">佚名. 全球努力打击恐怖主义的宣言：A/47/1277[R]. 联合国安理会决议，1992a.</div>
+    <div class="csl-left-margin">[112]</div><div class="csl-right-inline">佚名. 宁德市大众影院诉宁德地区工商行政管理局行政处罚案[A]. 最高人民法院中国应用法学研究所. 人民法院案例选（1992—1999年合订本）·行政卷[C]. 中国法制出版社，2000a.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[113]</div><div class="csl-right-inline">佚名. 和平纲领：预防性外交、建立和平与维持和平：A/47/1277[R]. 联合国秘书长报告，1992b.</div>
+    <div class="csl-left-margin">[113]</div><div class="csl-right-inline">佚名. 香港的刑事责任年龄[R]. 2000b.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[114]</div><div class="csl-right-inline">佚名. 美国法典·宪法行政法卷[M]. 中国社会科学出版社，1993.</div>
+    <div class="csl-left-margin">[114]</div><div class="csl-right-inline">佚名. [Z/电话]. 2001.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[115]</div><div class="csl-right-inline">佚名. [A]. 梁慧星. 民商法论丛：卷 1[C]. 法律出版社，1994.</div>
+    <div class="csl-left-margin">[115]</div><div class="csl-right-inline">佚名. [A]. 北大法律评论：第4卷第2辑[C]. 法律出版社，2002.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[116]</div><div class="csl-right-inline">佚名. 香港的刑事责任年龄[R]. 2000a.</div>
+    <div class="csl-left-margin">[116]</div><div class="csl-right-inline">佚名. 公司法[A]. 修订. 2005.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[117]</div><div class="csl-right-inline">佚名. 宁德市大众影院诉宁德地区工商行政管理局行政处罚案[A]. 最高人民法院中国应用法学研究所. 人民法院案例选（1992—1999年合订本）·行政卷[C]. 中国法制出版社，2000b.</div>
+    <div class="csl-left-margin">[117]</div><div class="csl-right-inline">佚名. 国务院关于在全国建立农村最低生活保障制度的通知：国发〔2007〕19号[A]. 2007a.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[118]</div><div class="csl-right-inline">佚名. [Z/电话]. 2001.</div>
+    <div class="csl-left-margin">[118]</div><div class="csl-right-inline">佚名. 国务院关于在全国建立农村最低生活保障制度的通知：国发〔2007〕19号[A]. 2007b.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[119]</div><div class="csl-right-inline">佚名. [A]. 北大法律评论：第4卷第2辑[C]. 法律出版社，2002.</div>
+    <div class="csl-left-margin">[119]</div><div class="csl-right-inline">佚名. 国务院关于在全国建立农村最低生活保障制度的通知：国发〔2007〕19号[A]. 2007c.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[120]</div><div class="csl-right-inline">佚名. 公司法[A]. 修订. 2005.</div>
+    <div class="csl-left-margin">[120]</div><div class="csl-right-inline">佚名. 国务院关于在全国建立农村最低生活保障制度的通知：国发〔2007〕19号[A]. 2007d.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[121]</div><div class="csl-right-inline">佚名. 国务院关于在全国建立农村最低生活保障制度的通知：国发〔2007〕19号[A]. 2007a.</div>
+    <div class="csl-left-margin">[121]</div><div class="csl-right-inline">佚名. 英国2006年公司法[M]. 葛伟军译. 法律出版社，2008.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[122]</div><div class="csl-right-inline">佚名. 国务院关于在全国建立农村最低生活保障制度的通知：国发〔2007〕19号[A]. 2007b.</div>
+    <div class="csl-left-margin">[122]</div><div class="csl-right-inline">佚名. 全国人大常委会法工委行政诉讼法修改座谈会[Z]. 2009.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[123]</div><div class="csl-right-inline">佚名. 国务院关于在全国建立农村最低生活保障制度的通知：国发〔2007〕19号[A]. 2007c.</div>
+    <div class="csl-left-margin">[123]</div><div class="csl-right-inline">佚名. 公司法[A]. 修订. 2013a.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[124]</div><div class="csl-right-inline">佚名. 国务院关于在全国建立农村最低生活保障制度的通知：国发〔2007〕19号[A]. 2007d.</div>
+    <div class="csl-left-margin">[124]</div><div class="csl-right-inline">佚名. 荣宝英诉王阳、永诚财产保险股份有限公司江阴支公司机动车交通事故责任纠纷案：（2013）锡民终字第497号[A]. 最高人民法院公报[C]. 2013b.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[125]</div><div class="csl-right-inline">佚名. 英国2006年公司法[M]. 葛伟军译. 法律出版社，2008.</div>
+    <div class="csl-left-margin">[125]</div><div class="csl-right-inline">佚名. [J]. 政大法学评论，2013c(132).</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[126]</div><div class="csl-right-inline">佚名. 全国人大常委会法工委行政诉讼法修改座谈会[Z]. 2009.</div>
+    <div class="csl-left-margin">[126]</div><div class="csl-right-inline">佚名. 中共中央关于全面推进依法治国若干重大问题的决定[A]. 2014a.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[127]</div><div class="csl-right-inline">佚名. [J]. 政大法学评论，2013a(132).</div>
+    <div class="csl-left-margin">[127]</div><div class="csl-right-inline">佚名. 中共中央关于全面推进依法治国若干重大问题的决定[A]. 2014b.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[128]</div><div class="csl-right-inline">佚名. 公司法[A]. 修订. 2013b.</div>
+    <div class="csl-left-margin">[128]</div><div class="csl-right-inline">佚名. 陆红霞诉南通市发展和改革委员会政府信息公开答复案[A]. 最高人民法院公报[C]. 2015a.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[129]</div><div class="csl-right-inline">佚名. 荣宝英诉王阳、永诚财产保险股份有限公司江阴支公司机动车交通事故责任纠纷案：（2013）锡民终字第497号[A]. 最高人民法院公报[C]. 2013c.</div>
+    <div class="csl-left-margin">[129]</div><div class="csl-right-inline">佚名. 陆红霞诉南通市发展和改革委员会政府信息公开答复案[A]. 最高人民法院公报[C]. 2015b.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[130]</div><div class="csl-right-inline">佚名. 中共中央关于全面推进依法治国若干重大问题的决定[A]. 2014a.</div>
+    <div class="csl-left-margin">[130]</div><div class="csl-right-inline">佚名. 苏嘉鸿内幕交易行政处罚案：〔2016〕56号[A]. 2016.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[131]</div><div class="csl-right-inline">佚名. 中共中央关于全面推进依法治国若干重大问题的决定[A]. 2014b.</div>
+    <div class="csl-left-margin">[131]</div><div class="csl-right-inline">佚名. 苏嘉鸿不服中国证监会行政处罚行政复议案：［2017］63号[A]. 2017a.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[132]</div><div class="csl-right-inline">佚名. 陆红霞诉南通市发展和改革委员会政府信息公开答复案[A]. 最高人民法院公报[C]. 2015a.</div>
+    <div class="csl-left-margin">[132]</div><div class="csl-right-inline">佚名. 榆林市凯奇莱能源投资有限公司与西安地质矿产勘查开发院合作勘查合同纠纷上诉案：（2011）民一终字第81号[A]. 2017b.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[133]</div><div class="csl-right-inline">佚名. 陆红霞诉南通市发展和改革委员会政府信息公开答复案[A]. 最高人民法院公报[C]. 2015b.</div>
+    <div class="csl-left-margin">[133]</div><div class="csl-right-inline">佚名. 清华大学学报（哲学社会科学版）[J]. 2018a(4).</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[134]</div><div class="csl-right-inline">佚名. 苏嘉鸿内幕交易行政处罚案：〔2016〕56号[A]. 2016.</div>
+    <div class="csl-left-margin">[134]</div><div class="csl-right-inline">佚名. 苏嘉鸿诉中国证监会行政处罚案：（2018）京行终445号[A]. 2018b.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[135]</div><div class="csl-right-inline">佚名. 苏嘉鸿不服中国证监会行政处罚行政复议案：［2017］63号[A]. 2017a.</div>
+    <div class="csl-left-margin">[135]</div><div class="csl-right-inline">佚名. [J]. 台大法学论丛，2018c，47(4).</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[136]</div><div class="csl-right-inline">佚名. 榆林市凯奇莱能源投资有限公司与西安地质矿产勘查开发院合作勘查合同纠纷上诉案：（2011）民一终字第81号[A]. 2017b.</div>
+    <div class="csl-left-margin">[136]</div><div class="csl-right-inline">佚名. 被告人李宁、张磊贪污案一审开庭[EB/OL]. <a href="http://www.xinhuanet.com/legal/2019-12/31/c_1125406056.htm">http://www.xinhuanet.com/legal/2019-12/31/c_1125406056.htm</a>，2019a-12-31.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[137]</div><div class="csl-right-inline">佚名. 清华大学学报（哲学社会科学版）[J]. 2018a(4).</div>
+    <div class="csl-left-margin">[137]</div><div class="csl-right-inline">佚名. 驾驶人无过失及情节轻微之肇事逃逸案：“司法院大法官”释字第777号[A]. 2019b.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[138]</div><div class="csl-right-inline">佚名. [J]. 台大法学论丛，2018b，47(4).</div>
+    <div class="csl-left-margin">[138]</div><div class="csl-right-inline">佚名. 德国民法典[M]. 5 版. 陈卫佐译. 法律出版社，2020a.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[139]</div><div class="csl-right-inline">佚名. 苏嘉鸿诉中国证监会行政处罚案：（2018）京行终445号[A]. 2018c.</div>
+    <div class="csl-left-margin">[139]</div><div class="csl-right-inline">佚名. 德国民法典[M]. 5 版. 陈卫佐译. 法律出版社，2020b.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[140]</div><div class="csl-right-inline">佚名. 被告人李宁、张磊贪污案一审开庭[EB/OL]. <a href="http://www.xinhuanet.com/legal/2019-12/31/c_1125406056.htm">http://www.xinhuanet.com/legal/2019-12/31/c_1125406056.htm</a>，2019a-12-31.</div>
+    <div class="csl-left-margin">[140]</div><div class="csl-right-inline">佚名. 新型冠状病毒肺炎，情况如何？[EB/OL]. 中央电视台“新闻1+1”栏目[C]. <a href="https://tv.cctv.com/2020/01/20/VIDECRZF7PWXb80z86QyB0db200120.shtml">https://tv.cctv.com/2020/01/20/VIDECRZF7PWXb80z86QyB0db200120.shtml</a>，2020c-01-20.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[141]</div><div class="csl-right-inline">佚名. 驾驶人无过失及情节轻微之肇事逃逸案：“司法院大法官”释字第777号[A]. 2019b.</div>
+    <div class="csl-left-margin">[141]</div><div class="csl-right-inline">佚名. 中共中央关于制定国民经济和社会发展第十四个五年规划和二〇三五年远景目标的建议[A]. 2020d.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[142]</div><div class="csl-right-inline">佚名. 德国民法典[M]. 5 版. 陈卫佐译. 法律出版社，2020a.</div>
+    <div class="csl-left-margin">[142]</div><div class="csl-right-inline">佚名. 中国人大网“已结束的征求意见”栏目[EB/OL]. <a href="http://www.npc.gov.cn/flcaw/more.html">http://www.npc.gov.cn/flcaw/more.html</a>.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[143]</div><div class="csl-right-inline">佚名. 中国人大网“已结束的征求意见”栏目[EB/OL]. <a href="http://www.npc.gov.cn/flcaw/more.html">http://www.npc.gov.cn/flcaw/more.html</a>.</div>
+    <div class="csl-left-margin">[143]</div><div class="csl-right-inline">佚名. 全国人民代表大会常务委员会关于授权上海市人民代表大会及其常务委员会制定浦东新区法规的决定[A]. 2021a.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[144]</div><div class="csl-right-inline">佚名. 新型冠状病毒肺炎，情况如何？[EB/OL]. 中央电视台“新闻1+1”栏目[C]. <a href="https://tv.cctv.com/2020/01/20/VIDECRZF7PWXb80z86QyB0db200120.shtml">https://tv.cctv.com/2020/01/20/VIDECRZF7PWXb80z86QyB0db200120.shtml</a>，2020b-01-20.</div>
+    <div class="csl-left-margin">[144]</div><div class="csl-right-inline">佚名. 中华人民共和国国民经济和社会发展第十四个五年规划和2035年远景目标纲要[A]. 2021b.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[145]</div><div class="csl-right-inline">佚名. 中共中央关于制定国民经济和社会发展第十四个五年规划和二〇三五年远景目标的建议[A]. 2020c.</div>
+    <div class="csl-left-margin">[145]</div><div class="csl-right-inline">佚名. 车某玲诉朱某芳相邻关系纠纷案：（2022）粤01民终1669号[A]. 人民法院案例库，2022a.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[146]</div><div class="csl-right-inline">佚名. 德国民法典[M]. 5 版. 陈卫佐译. 法律出版社，2020d.</div>
+    <div class="csl-left-margin">[146]</div><div class="csl-right-inline">佚名. 车某玲诉朱某芳相邻关系纠纷案：（2022）粤01民终1669号[A]. 人民法院案例库，2022b.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[147]</div><div class="csl-right-inline">佚名. 中华人民共和国国民经济和社会发展第十四个五年规划和2035年远景目标纲要[A]. 2021a.</div>
+    <div class="csl-left-margin">[147]</div><div class="csl-right-inline">佚名. 行政复议法（修订草案）[A]. 2022c.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[148]</div><div class="csl-right-inline">佚名. 全国人民代表大会常务委员会关于授权上海市人民代表大会及其常务委员会制定浦东新区法规的决定[A]. 2021b.</div>
+    <div class="csl-left-margin">[148]</div><div class="csl-right-inline">佚名. 行政复议法（修订草案）[A]. 2023.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[149]</div><div class="csl-right-inline">佚名. 车某玲诉朱某芳相邻关系纠纷案：（2022）粤01民终1669号[A]. 人民法院案例库，2022a.</div>
+    <div class="csl-left-margin">[149]</div><div class="csl-right-inline">佚名. 法国最高行政法院网站[EB/OL]. <a href="https://conseil-etat.fr/zh">https://conseil-etat.fr/zh</a>.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[150]</div><div class="csl-right-inline">佚名. 行政复议法（修订草案）[A]. 2022b.</div>
+    <div class="csl-left-margin">[150]</div><div class="csl-right-inline">佚名. 法国最高行政法院网站[EB/OL]. <a href="https://conseil-etat.fr/zh">https://conseil-etat.fr/zh</a>.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[151]</div><div class="csl-right-inline">佚名. 车某玲诉朱某芳相邻关系纠纷案：（2022）粤01民终1669号[A]. 人民法院案例库，2022c.</div>
+    <div class="csl-left-margin">[151]</div><div class="csl-right-inline">佚名. 中共中央、国务院关于实施就业优先战略促进高质量充分就业的意见[A]. 2024.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[152]</div><div class="csl-right-inline">佚名. 行政复议法（修订草案）[A]. 2023.</div>
+    <div class="csl-left-margin">[152]</div><div class="csl-right-inline">佚名. 维护国家安全（中央人民政府驻香港特别行政区维护国家安全公署）规例：77[A]. 2025.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[153]</div><div class="csl-right-inline">佚名. 法国最高行政法院网站[EB/OL]. <a href="https://conseil-etat.fr/zh">https://conseil-etat.fr/zh</a>.</div>
+    <div class="csl-left-margin">[153]</div><div class="csl-right-inline">佚名. 1996年仲裁法[A].</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[154]</div><div class="csl-right-inline">佚名. 法国最高行政法院网站[EB/OL]. <a href="https://conseil-etat.fr/zh">https://conseil-etat.fr/zh</a>.</div>
+    <div class="csl-left-margin">[154]</div><div class="csl-right-inline">佚名. 1996年仲裁法[A].</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[155]</div><div class="csl-right-inline">佚名. 中共中央、国务院关于实施就业优先战略促进高质量充分就业的意见[A]. 2024.</div>
+    <div class="csl-left-margin">[155]</div><div class="csl-right-inline">佚名. 奥本海国际法：上卷第1分册[M]. 8 版.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[156]</div><div class="csl-right-inline">佚名. 维护国家安全（中央人民政府驻香港特别行政区维护国家安全公署）规例：77[A]. 2025.</div>
+    <div class="csl-left-margin">[156]</div><div class="csl-right-inline">佚名. 澳门特别行政区廉政公署组织法：第17/2024号法律修改[A].</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[157]</div><div class="csl-right-inline">佚名. 论语·述而[M].</div>
+    <div class="csl-left-margin">[157]</div><div class="csl-right-inline">佚名. 车某玲诉朱某芳相邻关系纠纷案[A].</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[158]</div><div class="csl-right-inline">佚名. 民法典[A].</div>
+    <div class="csl-left-margin">[158]</div><div class="csl-right-inline">佚名. 陈辉（化名）诉大庆日月星有限公司劳动争议案[A].</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[159]</div><div class="csl-right-inline">佚名. 执行难，难于上青天？[J].</div>
+    <div class="csl-left-margin">[159]</div><div class="csl-right-inline">佚名. 打赢蓝天保卫战三年行动计划：国发〔2018］22号[A].</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[160]</div><div class="csl-right-inline">佚名. 行政诉讼证据规则：原理与规范[J].</div>
+    <div class="csl-left-margin">[160]</div><div class="csl-right-inline">佚名. 邓小平文选：卷 2[M]. 2 版.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[161]</div><div class="csl-right-inline">佚名. 何以合法？——对“二奶继承案”的追问[J].</div>
+    <div class="csl-left-margin">[161]</div><div class="csl-right-inline">佚名. 关于拓展跨境电商出口推进海外仓建设的意见[A].</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[162]</div><div class="csl-right-inline">佚名. 陕西国土厅否决法院判决 施压最高院要求改判[N].</div>
+    <div class="csl-left-margin">[162]</div><div class="csl-right-inline">佚名. 何以合法？——对“二奶继承案”的追问[J].</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[163]</div><div class="csl-right-inline">佚名. 抓实抓好公正与效率 为大局服务为人民司法[N].</div>
+    <div class="csl-left-margin">[163]</div><div class="csl-right-inline">佚名. “夹江打假案”[A].</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[164]</div><div class="csl-right-inline">佚名. 中国大百科全书·法学[M].</div>
+    <div class="csl-left-margin">[164]</div><div class="csl-right-inline">佚名. 联合国海洋法公约[A].</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[165]</div><div class="csl-right-inline">佚名. 邓小平文选：卷 2[M]. 2 版.</div>
+    <div class="csl-left-margin">[165]</div><div class="csl-right-inline">佚名. 联合国海洋法公约[A].</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[166]</div><div class="csl-right-inline">佚名. 民商法论丛：卷 61[M].</div>
+    <div class="csl-left-margin">[166]</div><div class="csl-right-inline">佚名. 论语·述而[M].</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[167]</div><div class="csl-right-inline">佚名. 奥本海国际法：上卷第1分册[M]. 8 版.</div>
+    <div class="csl-left-margin">[167]</div><div class="csl-right-inline">佚名. 论语·述而[M].</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[168]</div><div class="csl-right-inline">佚名. 论语·述而[M].</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[169]</div><div class="csl-right-inline">佚名. 论语·述而[M].</div>
+    <div class="csl-left-margin">[169]</div><div class="csl-right-inline">佚名. 民法典[A].</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[170]</div><div class="csl-right-inline">佚名. 圣经·出埃及记[M].</div>
+    <div class="csl-left-margin">[170]</div><div class="csl-right-inline">佚名. 民法典[A].</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[171]</div><div class="csl-right-inline">佚名. 元典章：卷一九 户部五·田宅·家财[M].</div>
+    <div class="csl-left-margin">[171]</div><div class="csl-right-inline">佚名. 民商法论丛：卷 61[M].</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[172]</div><div class="csl-right-inline">佚名. 中华人民共和国民事诉讼法（试行）[A].</div>
+    <div class="csl-left-margin">[172]</div><div class="csl-right-inline">佚名. 民事诉讼法（试行）[A].</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[173]</div><div class="csl-right-inline">佚名. 民事诉讼法（试行）[A].</div>
+    <div class="csl-left-margin">[173]</div><div class="csl-right-inline">佚名. 全国法院民商事审判工作会议纪要：法〔2019〕254号[A].</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[174]</div><div class="csl-right-inline">佚名. 中华人民共和国刑法修正案（十）[A].</div>
+    <div class="csl-left-margin">[174]</div><div class="csl-right-inline">佚名. 全国人民代表大会常务委员会关于〈中华人民共和国民法通则》第九十九条第一款、〈中华人民共和国婚姻法〉第二十二条的解释[A].</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[175]</div><div class="csl-right-inline">佚名. 刑法修正案（十）[A].</div>
+    <div class="csl-left-margin">[175]</div><div class="csl-right-inline">佚名. 陕西国土厅否决法院判决 施压最高院要求改判[N].</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[176]</div><div class="csl-right-inline">佚名. 全国法院民商事审判工作会议纪要：法〔2019〕254号[A].</div>
+    <div class="csl-left-margin">[176]</div><div class="csl-right-inline">佚名. 圣经·出埃及记[M].</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[177]</div><div class="csl-right-inline">佚名. 最高人民法院关于适用〈中华人民共和国行政诉讼法〉的解释：法释〔2018〕1号[A].</div>
+    <div class="csl-left-margin">[177]</div><div class="csl-right-inline">佚名. 统一买卖法[A].</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[178]</div><div class="csl-right-inline">佚名. 行政处罚法[A].</div>
+    <div class="csl-left-margin">[178]</div><div class="csl-right-inline">佚名. 我国台湾地区“民法”[A].</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[179]</div><div class="csl-right-inline">佚名. 最高人民法院、最高人民检察院关于依法严惩破坏计划生育犯罪活动的通知：法发〔1993〕36号[A].</div>
+    <div class="csl-left-margin">[179]</div><div class="csl-right-inline">佚名. 宪法[A].</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[180]</div><div class="csl-right-inline">佚名. 民法典[A].</div>
+    <div class="csl-left-margin">[180]</div><div class="csl-right-inline">佚名. 谢文彬诉广东省司法厅案[A].</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[181]</div><div class="csl-right-inline">佚名. 最高人民法院关于适用〈中华人民共和国用事环资法〉的解释[A].</div>
+    <div class="csl-left-margin">[181]</div><div class="csl-right-inline">佚名. 刑法[A].</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[182]</div><div class="csl-right-inline">佚名. 刑法[A].</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[183]</div><div class="csl-right-inline">佚名. 最高人民法院关于适用刑法第六十四条有关问题的批复[A].</div>
+    <div class="csl-left-margin">[183]</div><div class="csl-right-inline">佚名. 刑法修正案（十）[A].</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[184]</div><div class="csl-right-inline">佚名. 全国人民代表大会常务委员会关于〈中华人民共和国民法通则》第九十九条第一款、〈中华人民共和国婚姻法〉第二十二条的解释[A].</div>
+    <div class="csl-left-margin">[184]</div><div class="csl-right-inline">佚名. 刑事上诉规则[A]. 香港法例：卷 221A[C].</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[185]</div><div class="csl-right-inline">佚名. 宪法[A].</div>
+    <div class="csl-left-margin">[185]</div><div class="csl-right-inline">佚名. 行政处罚法[A].</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[186]</div><div class="csl-right-inline">佚名. 刑法[A].</div>
+    <div class="csl-left-margin">[186]</div><div class="csl-right-inline">佚名. 行政诉讼证据规则：原理与规范[J].</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[187]</div><div class="csl-right-inline">佚名. 最高人民法院关于适用〈中华人民共和国行政诉讼法〉的解释：法释［2018］1号[A].</div>
+    <div class="csl-left-margin">[187]</div><div class="csl-right-inline">佚名. “许霆恶意取款案”[A].</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[188]</div><div class="csl-right-inline">佚名. 打赢蓝天保卫战三年行动计划：国发〔2018］22号[A].</div>
+    <div class="csl-left-margin">[188]</div><div class="csl-right-inline">佚名. 元典章：卷一九 户部五·田宅·家财[M].</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[189]</div><div class="csl-right-inline">佚名. 中共中央、国务院关于加快建设全国统一大市场的意见[A].</div>
+    <div class="csl-left-margin">[189]</div><div class="csl-right-inline">佚名. 执行难，难于上青天？[J].</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[190]</div><div class="csl-right-inline">佚名. 关于拓展跨境电商出口推进海外仓建设的意见[A].</div>
+    <div class="csl-left-margin">[190]</div><div class="csl-right-inline">佚名. 中共中央、国务院关于加快建设全国统一大市场的意见[A].</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[191]</div><div class="csl-right-inline">佚名. 刑事上诉规则[A]. 香港法例：卷 221A[C].</div>
+    <div class="csl-left-margin">[191]</div><div class="csl-right-inline">佚名. 中国大百科全书·法学[M].</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[192]</div><div class="csl-right-inline">佚名. 澳门特别行政区廉政公署组织法：第17/2024号法律修改[A].</div>
+    <div class="csl-left-margin">[192]</div><div class="csl-right-inline">佚名. 中华人民共和国民事诉讼法（试行）[A].</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[193]</div><div class="csl-right-inline">佚名. 我国台湾地区“民法”[A].</div>
+    <div class="csl-left-margin">[193]</div><div class="csl-right-inline">佚名. 中华人民共和国刑法修正案（十）[A].</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[194]</div><div class="csl-right-inline">佚名. 1996年仲裁法[A].</div>
+    <div class="csl-left-margin">[194]</div><div class="csl-right-inline">佚名. 抓实抓好公正与效率 为大局服务为人民司法[N].</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[195]</div><div class="csl-right-inline">佚名. 统一买卖法[A].</div>
+    <div class="csl-left-margin">[195]</div><div class="csl-right-inline">佚名. 最高人民法院关于适用刑法第六十四条有关问题的批复[A].</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[196]</div><div class="csl-right-inline">佚名. 1996年仲裁法[A].</div>
+    <div class="csl-left-margin">[196]</div><div class="csl-right-inline">佚名. 最高人民法院关于适用〈中华人民共和国行政诉讼法〉的解释：法释〔2018〕1号[A].</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[197]</div><div class="csl-right-inline">佚名. 联合国海洋法公约[A].</div>
+    <div class="csl-left-margin">[197]</div><div class="csl-right-inline">佚名. 最高人民法院关于适用〈中华人民共和国行政诉讼法〉的解释：法释［2018］1号[A].</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[198]</div><div class="csl-right-inline">佚名. 联合国海洋法公约[A].</div>
+    <div class="csl-left-margin">[198]</div><div class="csl-right-inline">佚名. 最高人民法院关于适用〈中华人民共和国用事环资法〉的解释[A].</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[199]</div><div class="csl-right-inline">佚名. 陈辉（化名）诉大庆日月星有限公司劳动争议案[A].</div>
+    <div class="csl-left-margin">[199]</div><div class="csl-right-inline">佚名. 最高人民法院、最高人民检察院关于依法严惩破坏计划生育犯罪活动的通知：法发〔1993〕36号[A].</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[200]</div><div class="csl-right-inline">佚名. 车某玲诉朱某芳相邻关系纠纷案[A].</div>
+    <div class="csl-left-margin">[200]</div><div class="csl-right-inline">佚名. （1998）海行初字第142号[A].</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[201]</div><div class="csl-right-inline">佚名. “夹江打假案”[A].</div>
+    <div class="csl-left-margin">[201]</div><div class="csl-right-inline">佚名. （2018）京0108民初142号[A].</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[202]</div><div class="csl-right-inline">佚名. “许霆恶意取款案”[A].</div>
+    <div class="csl-left-margin">[202]</div><div class="csl-right-inline">张文显，于宁. 当代中国法哲学研究范式的转换——从阶级斗争范式到权利本位范式[J]. 中国法学，2001(1)：63-79.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[203]</div><div class="csl-right-inline">佚名. （1998）海行初字第142号[A].</div>
+    <div class="csl-left-margin">[203]</div><div class="csl-right-inline">张新宝. 侵权责任法[M]. 中国人民大学出版社，2006.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[204]</div><div class="csl-right-inline">佚名. （2018）京0108民初142号[A].</div>
+    <div class="csl-left-margin">[204]</div><div class="csl-right-inline">张新宝. 侵权责任法[M]. 5 版. 中国人民大学出版社，2020a.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[205]</div><div class="csl-right-inline">佚名. 谢文彬诉广东省司法厅案[A].</div>
+    <div class="csl-left-margin">[205]</div><div class="csl-right-inline">张新宝. 侵权责任法[M]. 5 版. 中国人民大学出版社，2020b.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[206]</div><div class="csl-right-inline">张文显，于宁. 当代中国法哲学研究范式的转换——从阶级斗争范式到权利本位范式[J]. 中国法学，2001(1)：63-79.</div>
+    <div class="csl-left-margin">[206]</div><div class="csl-right-inline">周强（最高人民法院院长）. 关于〈中华人民共和国民事诉讼法（修正草案）〉的说明[R]. 2022.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[207]</div><div class="csl-right-inline">张新宝. 侵权责任法[M]. 中国人民大学出版社，2006.</div>
+    <div class="csl-left-margin">[207]</div><div class="csl-right-inline">朱苏力. 制度是如何形成的?——关于马歇尔诉麦迪逊案的故事[J]. 比较法研究，1998(1).</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[208]</div><div class="csl-right-inline">张新宝. 侵权责任法[M]. 5 版. 中国人民大学出版社，2020a.</div>
+    <div class="csl-left-margin">[208]</div><div class="csl-right-inline">最高人民法院. 中国法院的司法改革（2013-2022）[R]. 人民法院出版社，2023.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[209]</div><div class="csl-right-inline">张新宝. 侵权责任法[M]. 5 版. 中国人民大学出版社，2020b.</div>
+    <div class="csl-left-margin">[209]</div><div class="csl-right-inline">xxx. [Z]. 《最高人民法院公报》编辑部，2000.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[210]</div><div class="csl-right-inline">周强（最高人民法院院长）. 关于〈中华人民共和国民事诉讼法（修正草案）〉的说明[R]. 2022.</div>
+    <div class="csl-left-margin">[210]</div><div class="csl-right-inline">我妻栄. 新訂担保物権法（民法講義III）[M]. 有斐閣，1971.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[211]</div><div class="csl-right-inline">朱苏力. 制度是如何形成的?——关于马歇尔诉麦迪逊案的故事[J]. 比较法研究，1998(1).</div>
+    <div class="csl-left-margin">[211]</div><div class="csl-right-inline">Anon. Chevron U.S.A., Inc. <i>v.</i> Natural Resources Defense Council, Inc.[A]. U.S.: Vol. 467[C]. 1984: 837.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[212]</div><div class="csl-right-inline">最高人民法院. 中国法院的司法改革（2013-2022）[R]. 人民法院出版社，2023.</div>
+    <div class="csl-left-margin">[212]</div><div class="csl-right-inline">Anon. R. <i>v.</i> Panel on Take-overs and Mergers, <i>ex parte</i> Datafin plc[A]. QB[C]. 1987a: 815.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[213]</div><div class="csl-right-inline">Alford W P. To steal a book is an elegant offense: intellectual property law in chinese civilization[M]. Stanford University Press, 1995.</div>
+    <div class="csl-left-margin">[213]</div><div class="csl-right-inline">Anon. R. <i>v.</i> Panel on Take-overs and Mergers, <i>ex parte</i> Datafin plc[A]. QB[C]. 1987b: 815.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[214]</div><div class="csl-right-inline">Brandeis L D. What publicity can do[J]. Harper’s Weekly, 1913: 10-13.</div>
+    <div class="csl-left-margin">[214]</div><div class="csl-right-inline">Alford W P. To steal a book is an elegant offense: intellectual property law in chinese civilization[M]. Stanford University Press, 1995.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[215]</div><div class="csl-right-inline">Chevallier J. L’Etat de droit[M]. 4 版. Paris：Montchrestien，2003.</div>
+    <div class="csl-left-margin">[215]</div><div class="csl-right-inline">Brandeis L D. What publicity can do[J]. Harper’s Weekly, 1913: 10-13.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[216]</div><div class="csl-right-inline">Cohen J E. The Dynamics of the “Revolving Door” on the FCC[J]. American Journal of Political Science, 1986, 30(4): 689-708.</div>
+    <div class="csl-left-margin">[216]</div><div class="csl-right-inline">Chevallier J. L’Etat de droit[M]. 4 版. Paris：Montchrestien，2003.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[217]</div><div class="csl-right-inline">Falzea A. L’offerta reale e la liberazione coattiva del debitore[M]. Giuffrè，1947.</div>
+    <div class="csl-left-margin">[217]</div><div class="csl-right-inline">Cohen J E. The Dynamics of the “Revolving Door” on the FCC[J]. American Journal of Political Science, 1986, 30(4): 689-708.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[218]</div><div class="csl-right-inline">Kellogg T E. “Courageous Explorers”? Education Litigation and Judicial Innovation in China[J]. Harvard Human Rights Journal, 2007, 20: 141.</div>
+    <div class="csl-left-margin">[218]</div><div class="csl-right-inline">Falzea A. L’offerta reale e la liberazione coattiva del debitore[M]. Giuffrè，1947.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[219]</div><div class="csl-right-inline">Quirk P J. Industry Influence in Federal Regulatory Agencies[M]. Princeton University Press, 1981.</div>
+    <div class="csl-left-margin">[219]</div><div class="csl-right-inline">Kellogg T E. “Courageous Explorers”? Education Litigation and Judicial Innovation in China[J]. Harvard Human Rights Journal, 2007, 20: 141.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[220]</div><div class="csl-right-inline">Reich C A. The new property[J]. The Yale Law Journal, 1964, 73(5): 733-787.</div>
+    <div class="csl-left-margin">[220]</div><div class="csl-right-inline">Quirk P J. Industry Influence in Federal Regulatory Agencies[M]. Princeton University Press, 1981.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[221]</div><div class="csl-right-inline">Roxin C. Strafrecht Allgemeiner Teil：卷 1[M]. 4 版. 2005.</div>
+    <div class="csl-left-margin">[221]</div><div class="csl-right-inline">Reich C A. The new property[J]. The Yale Law Journal, 1964, 73(5): 733-787.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[222]</div><div class="csl-right-inline">xxx. [Z]. 《最高人民法院公报》编辑部，2000.</div>
+    <div class="csl-left-margin">[222]</div><div class="csl-right-inline">Roxin C. Strafrecht Allgemeiner Teil：卷 1[M]. 4 版. 2005.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[223]</div><div class="csl-right-inline">Дубовицкая Е А. Европейское корпоративное право[M]. Волтерс Клувер Россия，2008.</div>
@@ -1517,10 +1517,10 @@ Qian等 （2009b）<br>
     <div class="csl-left-margin">[13]</div><div class="csl-right-inline">Anon. The Qur’an[M]. Abdel Haleem M A S, trans. Oxford University Press, 2004.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[14]</div><div class="csl-right-inline">Anon. Lilly Leadbetter Fair Play Act of 2009: 111-2[A]. Stat.: Vol. 123[C]. 2009a: 5.</div>
+    <div class="csl-left-margin">[14]</div><div class="csl-right-inline">Anon. Florida Mental Health Act[A]. Fla. Stat.[C]. 2009a.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[15]</div><div class="csl-right-inline">Anon. Florida Mental Health Act[A]. Fla. Stat.[C]. 2009b.</div>
+    <div class="csl-left-margin">[15]</div><div class="csl-right-inline">Anon. Lilly Leadbetter Fair Play Act of 2009: 111-2[A]. Stat.: Vol. 123[C]. 2009b: 5.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[16]</div><div class="csl-right-inline">Anon. Protection of human subjects[A]. C.F.R.: Vol. 45[C]. 2009c.</div>
@@ -1529,58 +1529,58 @@ Qian等 （2009b）<br>
     <div class="csl-left-margin">[17]</div><div class="csl-right-inline">Anon. Mental Health on Campus Improvement Act: H.R. 1100[A]. 2013.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[18]</div><div class="csl-right-inline">Anon. Strengthening the federal student loan program for borrowers: Hearing before the U.S. Senate Committee on Health, Education, Labor &#38; Pensions[A]. 2014a.</div>
+    <div class="csl-left-margin">[18]</div><div class="csl-right-inline">Anon. Exec. Order No. 13,676[A]. C.F.R.: Vol. 3[C]. 2014a: 294.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[19]</div><div class="csl-right-inline">Anon. Exec. Order No. 13,676[A]. C.F.R.: Vol. 3[C]. 2014b: 294.</div>
+    <div class="csl-left-margin">[19]</div><div class="csl-right-inline">Anon. Strengthening the federal student loan program for borrowers: Hearing before the U.S. Senate Committee on Health, Education, Labor &#38; Pensions[A]. 2014b.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[20]</div><div class="csl-right-inline">Anon. The Torah: The five books of Moses[M]. 3rd ed. The Jewish Publication Society, 2015a.</div>
+    <div class="csl-left-margin">[20]</div><div class="csl-right-inline">Anon. Every Student Succeeds Act[A]. U.S.C: Vol. 20[C]. 2015a.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[21]</div><div class="csl-right-inline">Anon. Obergefell v. Hodges[A]. U.S.: Vol. 576[C]. 2015b.</div>
+    <div class="csl-left-margin">[21]</div><div class="csl-right-inline">Anon. H.R. Rep. No. 114-358[R]. 2015b.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[22]</div><div class="csl-right-inline">Anon. Every Student Succeeds Act[A]. U.S.C: Vol. 20[C]. 2015c.</div>
+    <div class="csl-left-margin">[22]</div><div class="csl-right-inline">Anon. Obergefell v. Hodges[A]. U.S.: Vol. 576[C]. 2015c.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[23]</div><div class="csl-right-inline">Anon. H.R. Rep. No. 114-358[R]. 2015d.</div>
+    <div class="csl-left-margin">[23]</div><div class="csl-right-inline">Anon. The Torah: The five books of Moses[M]. 3rd ed. The Jewish Publication Society, 2015d.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[24]</div><div class="csl-right-inline">Anon. Federal real property reform: How cutting red tape and better management count achieve billions in savings, U.S. Senate Committee on Homeland Security and Governmental Affairs[EB/OL]. <a href="http://www.gsa.gov/portal/content/233107">http://www.gsa.gov/portal/content/233107</a>, 2016a.</div>
+    <div class="csl-left-margin">[24]</div><div class="csl-right-inline">Anon. Defining and delimiting the exemptions for executive, administrative, professional, outside sales and computer employees[A]. F.R.: Vol. 81[C]. 2016a: 32391.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[25]</div><div class="csl-right-inline">Anon. S. Res. 438[A]. Cong. Rec.: Vol. 162[C]. 2016b: 2394.</div>
+    <div class="csl-left-margin">[25]</div><div class="csl-right-inline">Anon. Federal real property reform: How cutting red tape and better management count achieve billions in savings, U.S. Senate Committee on Homeland Security and Governmental Affairs[EB/OL]. <a href="http://www.gsa.gov/portal/content/233107">http://www.gsa.gov/portal/content/233107</a>, 2016b.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[26]</div><div class="csl-right-inline">Anon. Defining and delimiting the exemptions for executive, administrative, professional, outside sales and computer employees[A]. F.R.: Vol. 81[C]. 2016c: 32391.</div>
+    <div class="csl-left-margin">[26]</div><div class="csl-right-inline">Anon. S. Res. 438[A]. Cong. Rec.: Vol. 162[C]. 2016c: 2394.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[27]</div><div class="csl-right-inline">Anon. King James Bible[M]. King James Bible Online, 2017a.</div>
+    <div class="csl-left-margin">[27]</div><div class="csl-right-inline">Anon. Accelerated experiental dynamic psychotherapy (AEDP) supervision[EB/educational DVD]. American Pychological Association, 2017a. <a href="http://www.apa.org/pubs/videos/4310958.aspx">http://www.apa.org/pubs/videos/4310958.aspx</a>, 2017.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[28]</div><div class="csl-right-inline">Anon. Accelerated experiental dynamic psychotherapy (AEDP) supervision[EB/educational DVD]. American Pychological Association, 2017b. <a href="http://www.apa.org/pubs/videos/4310958.aspx">http://www.apa.org/pubs/videos/4310958.aspx</a>, 2017.</div>
+    <div class="csl-left-margin">[28]</div><div class="csl-right-inline">Anon. King James Bible[M]. King James Bible Online, 2017b.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[29]</div><div class="csl-right-inline">Anon. List of oldest companies[A]. Wikipedia[C]. 2019.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[30]</div><div class="csl-right-inline">Anon. U.S. Const. art. I, § 3[A].</div>
+    <div class="csl-left-margin">[30]</div><div class="csl-right-inline">Anon. S.C. Const. art. XI, § 3[A].</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[31]</div><div class="csl-right-inline">Anon. S.C. Const. art. XI, § 3[A].</div>
+    <div class="csl-left-margin">[31]</div><div class="csl-right-inline">Anon. U.N. Charter art. 1, para. 3[A].</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[32]</div><div class="csl-right-inline">Anon. U.S. Const. amend. XIX[A].</div>
+    <div class="csl-left-margin">[32]</div><div class="csl-right-inline">Anon. U.S. Const. amend. I-X[A].</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[33]</div><div class="csl-right-inline">Anon. U.S. Const. amend. XVIII (repealed 1933)[A].</div>
+    <div class="csl-left-margin">[33]</div><div class="csl-right-inline">Anon. U.S. Const. amend. XIX[A].</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[34]</div><div class="csl-right-inline">Anon. U.S. Const. amend. I-X[A].</div>
+    <div class="csl-left-margin">[34]</div><div class="csl-right-inline">Anon. U.S. Const. amend. XVIII (repealed 1933)[A].</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[35]</div><div class="csl-right-inline">Anon. U.N. Charter art. 1, para. 3[A].</div>
+    <div class="csl-left-margin">[35]</div><div class="csl-right-inline">Anon. U.S. Const. art. I, § 3[A].</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[36]</div><div class="csl-right-inline">Ahmann E, Tuttle L J, Saviet M, et al. A descriptive review of ADHD coaching research: Implications for college students[J]. Journal of Postsecondary Education and Disability, 2018, 31(1): 17-39.</div>
