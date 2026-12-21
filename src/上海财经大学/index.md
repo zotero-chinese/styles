@@ -346,7 +346,7 @@ Qian等 （2009a）<br>
     <div class="csl-left-margin">[69]</div><div class="csl-right-inline">张凯军，赵永杰，陈朝岗，2013：《轨道火车及高速轨道火车紧急安全制动辅助装置》。</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[70]</div><div class="csl-right-inline">张群，程志宝，石志飞，2024a：《惯性增强动力吸振器-浮置板轨道低频减振性能研究》，《铁道学报》。</div>
+    <div class="csl-left-margin">[70]</div><div class="csl-right-inline">张群，程志宝，石志飞，2024a：《惯性增强动力吸振器-浮置板轨道低频减振性能研究》，《铁道学报》，<a href="http://kns.cnki.net/kcms/detail/11.2104.u.20240507.1737.002.html">http://kns.cnki.net/kcms/detail/11.2104.u.20240507.1737.002.html</a>。</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[71]</div><div class="csl-right-inline">张群，程志宝，石志飞，2024b：《惯性增强动力吸振器-浮置板轨道低频减振性能研究》，《铁道学报》第46卷第8期，第102—111页。</div>
@@ -499,10 +499,10 @@ Qian等 （2009a）<br>
     <div class="csl-left-margin">[120]</div><div class="csl-right-inline">Park, J.-R., Tosaka, Y., 2010, “Metadata Quality Control in Digital Repositories and Collections: Criteria, Semantics, and Mechanisms”, <i>Cataloging &#38; Classification Quarterly</i>, Vol. 48, No. 8, pp. 696-715.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[121]</div><div class="csl-right-inline">Peebles, P. Z., Jr., 2001, Probability, Random Variables, and Random Signal Principles, McGraw-Hill.</div>
+    <div class="csl-left-margin">[121]</div><div class="csl-right-inline">Peebles, P. Z., Jr., 2001, Probability, Random Variables, and Random Signal Principles, 4th ed., McGraw-Hill.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[122]</div><div class="csl-right-inline">Praetzellis, A., 2011, Death by Theory: A Tale of Mystery and Archaeological Theory, Rowman &#38; Littlefield Publishing Group, Inc.</div>
+    <div class="csl-left-margin">[122]</div><div class="csl-right-inline">Praetzellis, A., 2011, Death by Theory: A Tale of Mystery and Archaeological Theory, Rev. ed., Rowman &#38; Littlefield Publishing Group, Inc.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[123]</div><div class="csl-right-inline">1979, Public Library Quarterly, 1979，1（1）-, Taylor &#38; Francis.</div>
@@ -511,13 +511,13 @@ Qian等 （2009a）<br>
     <div class="csl-left-margin">[124]</div><div class="csl-right-inline">Roberson, J. A., Burneson, E. G., 2011, “Drinking Water Quality Standards, Regulations and Goals”, in American Water Works Association (ed.), <i>Water Quality &#38; Treatment: A Handbook on Drinking Water</i>, McGraw-Hill, 1.1-1.36.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[125]</div><div class="csl-right-inline">Sadock, B. J., Sadock, V. A., Ruiz, P., Kaplan, H. I. (eds.), 2009, Kaplan &#38; Sadock’s Comprehensive Textbook of Psychiatry, Vol. 1, Wolters Kluwer Health/Lippincott Williams &#38; Wilkins.</div>
+    <div class="csl-left-margin">[125]</div><div class="csl-right-inline">Sadock, B. J., Sadock, V. A., Ruiz, P., Kaplan, H. I. (eds.), 2009, Kaplan &#38; Sadock’s Comprehensive Textbook of Psychiatry, 9th ed., Vol. 1, Wolters Kluwer Health/Lippincott Williams &#38; Wilkins.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[126]</div><div class="csl-right-inline">Saito, M., Miyazaki, K., 2006, “Jadeite-Bearing Metagabbro in Serpentinite Melange of the ‘Kurosegawa Belt’ in Izumi Town, Yatsushiro City, Kumamoto Prefecture, Central Kyushu”, <i>Bulletin of the Geological Survey of Japan</i>, Vol. 57, No. 5/6, pp. 169-176.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[127]</div><div class="csl-right-inline">Santer, R. D., Akanyeti, O., 2025, “Using Artificial Neural Networks to Explain the Attraction of Jewel Beetles (Coleoptera: Buprestidae) to Colored Traps”, <i>Insect Science</i>.</div>
+    <div class="csl-left-margin">[127]</div><div class="csl-right-inline">Santer, R. D., Akanyeti, O., 2025, “Using Artificial Neural Networks to Explain the Attraction of Jewel Beetles (Coleoptera: Buprestidae) to Colored Traps”, <i>Insect Science</i>, <a href="https://webofscience.clarivate.cn/wos/woscc/full-record/WOS:001398099800001">https://webofscience.clarivate.cn/wos/woscc/full-record/WOS:001398099800001</a>.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[128]</div><div class="csl-right-inline">Shinotsuka, H., Nagata, K., Siriwardana, M., Yoshikawa, H., Shouno, H., Okada, M., 2023, “Sample Structure Prediction from Measured XPS Data Using Bayesian Estimation and SESSA Simulator”, <i>Journal of Electron Spectroscopy and Related Phenomena</i>, Vol. 267.</div>
@@ -571,7 +571,7 @@ Qian等 （2009a）<br>
 
 <div class="csl-bib-body maxoffset-4 second-field-align-flush hangingindent-false">
   <div class="csl-entry">
-    <div class="csl-left-margin">[1]</div><div class="csl-right-inline">拉普拉斯, Pierre-Simon，1951：《概率哲学》，1814年，中译本，未名出版社。</div>
+    <div class="csl-left-margin">[1]</div><div class="csl-right-inline">拉普拉斯, Pierre-Simon，1951：《概率哲学》，中译本，未名出版社。</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[2]</div><div class="csl-right-inline">李行健编，2004：《现代汉语规范辞典》，外语教学与研究出版社，第255页。</div>
@@ -646,7 +646,7 @@ Qian等 （2009a）<br>
     <div class="csl-left-margin">[25]</div><div class="csl-right-inline">Lichstein, K. L., Johnson, R. S., 1990, “Relaxation Therapy for Polypharmacy Use in Elderly Insomniacs and Noninsomniacs”, in <i>Reducing Medication in Geriatric Populations</i>.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[26]</div><div class="csl-right-inline">Mitchell, T. R., Larson, J. R., 1987, People in Organizations: An Introduction to Organizational Behavior, McGraw-Hill.</div>
+    <div class="csl-left-margin">[26]</div><div class="csl-right-inline">Mitchell, T. R., Larson, J. R., 1987, People in Organizations: An Introduction to Organizational Behavior, 3rd ed., McGraw-Hill.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[27]</div><div class="csl-right-inline">Mou, W., McNamara, T. P., 2002, “Intrinsic Frames of Reference in Spatial Memory”, <i>Journal of Experimental Psychology: Learning, Memory, and Cognition</i>, Vol. 28, pp. 162-170.</div>
@@ -658,7 +658,7 @@ Qian等 （2009a）<br>
     <div class="csl-left-margin">[29]</div><div class="csl-right-inline">Ruby, J., Fulton, C., 1993, “Beyond Redlining: Editing Software That Works”, “Poster session presented at the annual meeting of the Society for Scholarly Publishing” paper, Washington, DC.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[30]</div><div class="csl-right-inline">Sadie, S. (ed.), 1980, The New Grove Dictionary of Music and Musicians, Macmillan.</div>
+    <div class="csl-left-margin">[30]</div><div class="csl-right-inline">Sadie, S. (ed.), 1980, The New Grove Dictionary of Music and Musicians, 6th ed., Macmillan.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[31]</div><div class="csl-right-inline">Wang, D. F., Cui, H., 2004, “Theoretical Analysis of the Seven Factor Model of Chinese Personality”, in D. F. Wang &#38; Y. B. Hou (eds.), <i>Selected Papers on Personality and Social Psychology</i>, Peking University Press, pp. 46-84.</div>
@@ -1468,7 +1468,7 @@ Qian等 （2009a）<br>
     <div class="csl-left-margin">[212]</div><div class="csl-right-inline">Brandeis, L. D., 1913, “What Publicity Can Do”, <i>Harper’s Weekly</i>, pp. 10-13.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[213]</div><div class="csl-right-inline">Chevallier, J., 2003, L’Etat de droit, Montchrestien.</div>
+    <div class="csl-left-margin">[213]</div><div class="csl-right-inline">Chevallier, J., 2003, L’Etat de droit, 4th ed., Montchrestien.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[214]</div><div class="csl-right-inline">1984d, “Chevron U.S.A., Inc. <i>v.</i> Natural Resources Defense Council, Inc.”, in <i>U.S.</i>, p. 837.</div>
@@ -1495,7 +1495,7 @@ Qian等 （2009a）<br>
     <div class="csl-left-margin">[221]</div><div class="csl-right-inline">Reich, C. A., 1964, “The New Property”, <i>The Yale Law Journal</i>, Vol. 73, No. 5, pp. 733-787.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[222]</div><div class="csl-right-inline">Roxin, C., 2005, Strafrecht Allgemeiner Teil, Vol. 1.</div>
+    <div class="csl-left-margin">[222]</div><div class="csl-right-inline">Roxin, C., 2005, Strafrecht Allgemeiner Teil, 4th ed., Vol. 1.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[223]</div><div class="csl-right-inline">Дубовицкая, Е. А., 2008, Европейское корпоративное право, Волтерс Клувер Россия.</div>
@@ -1582,7 +1582,7 @@ Qian等 （2009a）<br>
     <div class="csl-left-margin">[24]</div><div class="csl-right-inline">Beyoncé, 2016, “Formation”, in <i>Lemonade</i>, Parkwood; Columbia.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[25]</div><div class="csl-right-inline">Blackwell, D. L., Lucas, J. W., Clarke, T. C., 2014, Summary Health Statistics for U.S. Adults: National Health Interview Survey, 2012, Report, Centers for Disease Control and Prevention.</div>
+    <div class="csl-left-margin">[25]</div><div class="csl-right-inline">Blackwell, D. L., Lucas, J. W., Clarke, T. C., 2014, Summary Health Statistics for U.S. Adults: National Health Interview Survey, 2012, Vital and health statistics series, Centers for Disease Control and Prevention.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[26]</div><div class="csl-right-inline">Blair, C. B., 2015/2020, Stress, Self-Regulation and Psychopathology in Middle Childhood, Grant, Eunice Kennedy Shriver National Institute of Child Health &#38; Human Development.</div>
@@ -1609,7 +1609,7 @@ Qian等 （2009a）<br>
     <div class="csl-left-margin">[33]</div><div class="csl-right-inline">Bronfenbrenner, U., 2005, “The Social Ecology of Human Development: A Retrospective Conclusion”, in U. Bronfenbrenner (ed.), <i>Making Human Beings Human: Bioecological Perspectives on Human Development</i>, SAGE Publications, pp. 27-40.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[34]</div><div class="csl-right-inline">Brown, L. S., 2018, Feminist Therapy, American Psychological Association.</div>
+    <div class="csl-left-margin">[34]</div><div class="csl-right-inline">Brown, L. S., 2018, Feminist Therapy, 2nd ed., American Psychological Association.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[35]</div><div class="csl-right-inline">1954, “Brown v. Board of Education”, in <i>U.S.</i>, p. 483.</div>
@@ -1702,7 +1702,7 @@ Qian等 （2009a）<br>
     <div class="csl-left-margin">[64]</div><div class="csl-right-inline">2016b, Federal Real Property Reform: How Cutting Red Tape and Better Management Count Achieve Billions in Savings, U.S. Senate Committee on Homeland Security and Governmental Affairs.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[65]</div><div class="csl-right-inline">Fiske, S. T., Gilbert, D. T., Lindzey, G., 2010, Handbook of Social Psychology, Vol. 1, John Wiley &#38; Sons.</div>
+    <div class="csl-left-margin">[65]</div><div class="csl-right-inline">Fiske, S. T., Gilbert, D. T., Lindzey, G., 2010, Handbook of Social Psychology, 5th ed., Vol. 1, John Wiley &#38; Sons.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[66]</div><div class="csl-right-inline">Fistek, A., Jester, E., Sonnenberg, K., 2017, Everybody’s Got a Little Music in Them: Using Music Therapy to Connect, Engage, and Motivate.</div>
@@ -1840,7 +1840,7 @@ Qian等 （2009a）<br>
     <div class="csl-left-margin">[110]</div><div class="csl-right-inline">Maddox, S., Hurling, J., Stewart, E., Edwards, A., 2016, If Mama Ain’t Happy, Nobody’s Happy: The Effect of Parental Depression on Mood Dysregulation in Children.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[111]</div><div class="csl-right-inline">Madigan, S., 2019, Narrative Therapy, American Psychological Association.</div>
+    <div class="csl-left-margin">[111]</div><div class="csl-right-inline">Madigan, S., 2019, Narrative Therapy, 2nd ed., American Psychological Association.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[112]</div><div class="csl-right-inline">1981, “Marking Time in the Land of Plenty: Reflections on Mental Health in the United States”, <i>American Journal of Orthopsychiatry</i>, Vol. 51, No. 3, pp. 391-402.</div>
@@ -1876,7 +1876,7 @@ Qian等 （2009a）<br>
     <div class="csl-left-margin">[122]</div><div class="csl-right-inline">Mirabito, L. A., Heck, N. C., 2016, “Bringing LGBTQ Youth Theater into the Spotlight”, <i>Psychology of Sexual Orientation and Gender Diversity</i>, Vol. 3, No. 4, pp. 499-500.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[123]</div><div class="csl-right-inline">Morey, M. C., 2019, “Physical Activity and Exercise in Older Adults”, <i>UpToDate</i>.</div>
+    <div class="csl-left-margin">[123]</div><div class="csl-right-inline">Morey, M. C., 2019, “Physical Activity and Exercise in Older Adults”, <i>UpToDate</i>, <a href="https://www.uptodate.com/contents/physical-activity-and-exercise-in-older-adults">https://www.uptodate.com/contents/physical-activity-and-exercise-in-older-adults</a>.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[124]</div><div class="csl-right-inline">National Aeronautics and Space Administration [@nasa], 2018, <i>I’m NASA Astronaut Scott Tingle. Ask Me Anything about Adjusting to Being Back on Earth after My First Spaceflight!</i>, Reddit, <a href="https://www.reddit.com/r/IAmA/comments/9fagqy/im_nasa_astronaut_scott_tingle_ask_me_anything/">https://www.reddit.com/r/IAmA/comments/9fagqy/im_nasa_astronaut_scott_tingle_ask_me_anything/</a>.</div>
@@ -1927,7 +1927,7 @@ Qian等 （2009a）<br>
     <div class="csl-left-margin">[139]</div><div class="csl-right-inline">Piaget, J., Inhelder, B., 1966, The Psychology of the Child, Quadrige.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[140]</div><div class="csl-right-inline">Piaget, J., Inhelder, B., 1969, The Psychology of the Child, Basic Books.</div>
+    <div class="csl-left-margin">[140]</div><div class="csl-right-inline">Piaget, J., Inhelder, B., 1969, The Psychology of the Child, 2nd ed., Basic Books.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[141]</div><div class="csl-right-inline">Piaget, J., 1972, “Intellectual Evolution from Adolescence to Adulthood”, <i>Human Development</i>, Vol. 15, No. 1, pp. 1-12.</div>
@@ -2026,7 +2026,7 @@ Qian等 （2009a）<br>
     <div class="csl-left-margin">[172]</div><div class="csl-right-inline">2004, The Qur’an, Oxford University Press.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[173]</div><div class="csl-right-inline">2015d, The Torah: The Five Books of Moses, The Jewish Publication Society.</div>
+    <div class="csl-left-margin">[173]</div><div class="csl-right-inline">2015d, The Torah: The Five Books of Moses, 3rd ed., The Jewish Publication Society.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[174]</div><div class="csl-right-inline">2002/2008, The Wire, Blown Deadline Productions; HBO.</div>
@@ -2098,7 +2098,7 @@ Qian等 （2009a）<br>
     <div class="csl-left-margin">[196]</div><div class="csl-right-inline">Yousafzai, M., 2016, We Are Displaced: My Journey and Stories from Refugee Girls around the World.</div>
   </div>
   <div class="csl-entry">
-    <div class="csl-left-margin">[197]</div><div class="csl-right-inline">Zalta, E. N. (ed.), 2019, The Stanford Encyclopedia of Philosophy, Stanford University.</div>
+    <div class="csl-left-margin">[197]</div><div class="csl-right-inline">Zalta, E. N. (ed.), 2019, The Stanford Encyclopedia of Philosophy, Summer 2019 ed., Stanford University.</div>
   </div>
   <div class="csl-entry">
     <div class="csl-left-margin">[198]</div><div class="csl-right-inline">Zeitz MOCAA [@zeitzmocaa], 2018, <i>Grade 6 Learners from Parkfields Primary School in Hanover Park Visited the Museum for a Tour and Workshop Hosted By</i>, Instagram, <a href="https://www.instagram.com/p/BqpHpjFBs3b">https://www.instagram.com/p/BqpHpjFBs3b</a>.</div>

@@ -20,7 +20,7 @@
     <category field="generic-base"/>
     <category field="social_science"/>
     <summary>《上海财经大学研究生学位论文写作规范》（校研发〔2007〕7 号，2007 年 4 月 5 日发布施行）第 3.5、3.6 节，收录于《上海财经大学研究生教学一览 2026》第 52—55 页。采用加括法。规范的示例未列序号，本样式为方便查阅，参考文献表采用序号。</summary>
-    <updated>2026-12-20T21:16:40+08:00</updated>
+    <updated>2026-12-21T13:21:29+08:00</updated>
     <rights license="http://creativecommons.org/licenses/by-sa/3.0/">This work is licensed under a Creative Commons Attribution-ShareAlike 3.0 License</rights>
   </info>
   <locale xml:lang="en">
@@ -30,7 +30,6 @@
       <term name="page-range-delimiter">-</term>
       <term name="translator" form="short">trans.</term>
       <term name="paper-conference">paper</term>
-      <term name="thesis">doctoral dissertation</term>
     </terms>
   </locale>
   <locale xml:lang="zh">
@@ -50,7 +49,6 @@
       <term name="editor" form="short">编</term>
       <term name="paper-conference">论文集</term>
       <term name="report">报告</term>
-      <term name="thesis">博士学位论文</term>
     </terms>
   </locale>
   <!-- 中英文正文引注均沿用上财规范示例的连接词。 -->
@@ -134,6 +132,11 @@
       <else>
         <group delimiter=", ">
           <text variable="title" text-case="title"/>
+          <choose>
+            <if type="book">
+              <text macro="edition-en"/>
+            </if>
+          </choose>
           <text macro="volume-en"/>
         </group>
       </else>
@@ -180,8 +183,12 @@
               </if>
             </choose>
           </group>
-          <!-- 书信、档案资料等应标识析出文献的形成时间。 -->
-          <date variable="original-date" form="text"/>
+          <!-- 3.6.2 中译本只注译本出版年。保留书信、档案等的形成时间。 -->
+          <choose>
+            <if variable="translator" match="none">
+              <date variable="original-date" form="text"/>
+            </if>
+          </choose>
         </group>
       </else>
     </choose>
@@ -222,6 +229,19 @@
     <date variable="original-date">
       <date-part name="year"/>
     </date>
+  </macro>
+  <macro name="edition-en">
+    <choose>
+      <if is-numeric="edition">
+        <group delimiter=" ">
+          <number variable="edition" form="ordinal"/>
+          <label variable="edition" form="short"/>
+        </group>
+      </if>
+      <else>
+        <text variable="edition"/>
+      </else>
+    </choose>
   </macro>
   <macro name="edition-zh">
     <choose>
@@ -351,9 +371,13 @@
       <if type="report thesis" match="any">
         <group delimiter=", ">
           <choose>
-            <if variable="genre">
+            <if type="report" variable="collection-title" match="all">
               <text variable="genre"/>
+              <text variable="collection-title"/>
             </if>
+            <else-if variable="genre">
+              <text variable="genre"/>
+            </else-if>
             <else>
               <choose>
                 <if type="report">
@@ -378,9 +402,13 @@
       <if type="report thesis" match="any">
         <group delimiter="，">
           <choose>
-            <if variable="genre">
+            <if type="report" variable="collection-title" match="all">
               <text variable="genre"/>
+              <text variable="collection-title"/>
             </if>
+            <else-if variable="genre">
+              <text variable="genre"/>
+            </else-if>
             <else>
               <choose>
                 <if type="report">
@@ -478,6 +506,18 @@
       </else>
     </choose>
   </macro>
+  <!-- 沿用本科样式对网络首发期刊的判断，已有卷或期时不附数据库网址。 -->
+  <macro name="online-first">
+    <choose>
+      <if type="article-journal">
+        <choose>
+          <if variable="volume issue" match="none">
+            <text variable="URL"/>
+          </if>
+        </choose>
+      </if>
+    </choose>
+  </macro>
   <macro name="access-en">
     <choose>
       <if type="post post-weblog software webpage" match="any">
@@ -531,6 +571,7 @@
         <if type="article-journal article-magazine article-newspaper" match="any">
           <text macro="container-periodical-en"/>
           <text macro="page-en"/>
+          <text macro="online-first"/>
         </if>
         <else-if type="dataset post post-weblog software webpage" match="any">
           <text variable="container-title"/>
@@ -578,6 +619,7 @@
           <if type="article-journal article-magazine" match="any">
             <text macro="container-periodical-zh"/>
             <text macro="page-zh"/>
+            <text macro="online-first"/>
           </if>
           <else-if type="article-newspaper">
             <text macro="container-periodical-zh"/>
