@@ -19,7 +19,7 @@
     <category field="generic-base"/>
     <category field="social_science"/>
     <summary>《上海财经大学本科学生毕业论文（设计）工作的规定（2024年5月修订）》（上财行规〔2024〕21 号）</summary>
-    <updated>2026-12-20T23:46:38+08:00</updated>
+    <updated>2026-12-21T13:21:29+08:00</updated>
     <rights license="http://creativecommons.org/licenses/by-sa/3.0/">This work is licensed under a Creative Commons Attribution-ShareAlike 3.0 License</rights>
   </info>
   <locale xml:lang="zh">
@@ -785,6 +785,17 @@
       <text macro="access-zh"/>
     </group>
   </macro>
+  <!-- 第三十二条。按语种分组，避免 zh 和 zh-CN 等地区变体拆散作者排序。 -->
+  <macro name="language-group">
+    <choose>
+      <if locale="zh">
+        <text value="1"/>
+      </if>
+      <else>
+        <text value="2"/>
+      </else>
+    </choose>
+  </macro>
   <citation et-al-min="3" et-al-use-first="1" disambiguate-add-givenname="true" disambiguate-add-year-suffix="true">
     <sort>
       <key macro="author-intext-en"/>
@@ -805,8 +816,10 @@
   </citation>
   <bibliography entry-spacing="0" et-al-min="4" et-al-use-first="3" second-field-align="flush">
     <sort>
+      <key macro="language-group"/>
       <key macro="author-en"/>
       <key macro="issued-year"/>
+      <key variable="title"/>
     </sort>
     <layout locale="en">
       <text variable="citation-number" prefix="[" suffix="]"/>
