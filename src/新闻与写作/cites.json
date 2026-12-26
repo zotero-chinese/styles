@@ -1,0 +1,64 @@
+[
+  [
+    {
+      "id": "xwxz-zh-volume",
+      "label": "page",
+      "locator": "788"
+    }
+  ],
+  [
+    {
+      "id": "xwxz-zh-book",
+      "label": "page",
+      "locator": "135-136",
+      "prefix": "[美]"
+    }
+  ],
+  [
+    {
+      "id": "xwxz-zh-chapter"
+    }
+  ],
+  [
+    {
+      "id": "xwxz-zh-journal",
+      "prefix": "[美]"
+    }
+  ],
+  [
+    {
+      "id": "xwxz-zh-paper"
+    }
+  ],
+  [
+    {
+      "id": "xwxz-zh-thesis",
+      "label": "page",
+      "locator": "67"
+    }
+  ],
+  [
+    {
+      "id": "xwxz-zh-web"
+    }
+  ],
+  [
+    {
+      "id": "xwxz-en-book",
+      "label": "page",
+      "locator": "8"
+    }
+  ],
+  [
+    {
+      "id": "xwxz-en-journal"
+    }
+  ],
+  [
+    {
+      "id": "xwxz-en-chapter",
+      "label": "page",
+      "locator": "79"
+    }
+  ]
+]

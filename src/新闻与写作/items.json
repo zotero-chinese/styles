@@ -1,0 +1,256 @@
+[
+  {
+    "id": "xwxz-zh-volume",
+    "type": "chapter",
+    "language": "zh-CN",
+    "title": "青年记者学会组织的必要和前途",
+    "author": [
+      {
+        "family": "范长江"
+      }
+    ],
+    "container-title": "范长江新闻文集",
+    "volume": "下卷",
+    "publisher-place": "北京",
+    "publisher": "新华出版社",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    }
+  },
+  {
+    "id": "xwxz-zh-book",
+    "type": "book",
+    "language": "zh-CN",
+    "title": "传播学概论",
+    "author": [
+      {
+        "family": "威尔伯·施拉姆"
+      },
+      {
+        "family": "威廉·波特"
+      }
+    ],
+    "translator": [
+      {
+        "family": "陈亮"
+      },
+      {
+        "family": "周立方"
+      },
+      {
+        "family": "李启"
+      }
+    ],
+    "publisher": "新华出版社",
+    "publisher-place": "北京",
+    "issued": {
+      "date-parts": [
+        [
+          1984
+        ]
+      ]
+    }
+  },
+  {
+    "id": "xwxz-zh-chapter",
+    "type": "chapter",
+    "language": "zh-CN",
+    "title": "新闻学理论",
+    "author": [
+      {
+        "family": "郝晓鸣"
+      }
+    ],
+    "editor": [
+      {
+        "family": "鲁曙明"
+      },
+      {
+        "family": "洪浚浩"
+      }
+    ],
+    "publisher": "中国人民大学出版社",
+    "page": "1-29",
+    "container-title": "传播学",
+    "publisher-place": "北京",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    }
+  },
+  {
+    "id": "xwxz-zh-journal",
+    "type": "article-journal",
+    "language": "zh-CN",
+    "title": "新闻与传播：走向网络空间的时代",
+    "author": [
+      {
+        "family": "马克·利维"
+      }
+    ],
+    "issue": "1",
+    "page": "8-15",
+    "container-title": "新闻与传播研究",
+    "issued": {
+      "date-parts": [
+        [
+          1997
+        ]
+      ]
+    }
+  },
+  {
+    "id": "xwxz-zh-paper",
+    "type": "article-newspaper",
+    "language": "zh-CN",
+    "title": "坚持正确方向创新方法手段 提高新闻舆论传播力引导力",
+    "author": [
+      {
+        "family": "杜尚泽"
+      }
+    ],
+    "page": "1",
+    "container-title": "人民日报",
+    "issued": {
+      "date-parts": [
+        [
+          2016,
+          2,
+          20
+        ]
+      ]
+    }
+  },
+  {
+    "id": "xwxz-zh-thesis",
+    "type": "thesis",
+    "language": "zh-CN",
+    "title": "草根媒体：社会转型中的族群身份认同——对贵州西部方言苗语影像的案例研究",
+    "author": [
+      {
+        "family": "张琪"
+      }
+    ],
+    "genre": "博士学位论文",
+    "publisher": "中国社会科学院研究生院",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    }
+  },
+  {
+    "id": "xwxz-zh-web",
+    "type": "webpage",
+    "language": "zh-CN",
+    "title": "2011年中国政务微博报告",
+    "author": [
+      {
+        "family": "人民网舆情监测室"
+      }
+    ],
+    "URL": "http://yuqing.people.com.cn/mediafile/201112/13/P201112130915511972128634.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2011,
+          12,
+          25
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2011,
+          12
+        ]
+      ]
+    }
+  },
+  {
+    "id": "xwxz-en-book",
+    "type": "book",
+    "language": "en-US",
+    "title": "The Effects of Mass Communication",
+    "author": [
+      {
+        "family": "Klapper",
+        "given": "Joseph T."
+      }
+    ],
+    "publisher": "Free Press",
+    "publisher-place": "New York",
+    "issued": {
+      "date-parts": [
+        [
+          1960
+        ]
+      ]
+    }
+  },
+  {
+    "id": "xwxz-en-journal",
+    "type": "article-journal",
+    "language": "en-US",
+    "title": "Five Traditions in Search of the Audience",
+    "author": [
+      {
+        "family": "Jensen",
+        "given": "Klaus Bruhn"
+      },
+      {
+        "family": "Rosengren",
+        "given": "Karl Erik"
+      }
+    ],
+    "volume": "5",
+    "issue": "2",
+    "page": "207-238",
+    "container-title": "European Journal of Communication",
+    "issued": {
+      "date-parts": [
+        [
+          1990
+        ]
+      ]
+    }
+  },
+  {
+    "id": "xwxz-en-chapter",
+    "type": "chapter",
+    "language": "en-US",
+    "title": "The Structure and Function of Communication in Society",
+    "author": [
+      {
+        "family": "Lasswell",
+        "given": "Harold"
+      }
+    ],
+    "editor": [
+      {
+        "family": "Bryson",
+        "given": "Lyman"
+      }
+    ],
+    "publisher": "Reprinted by Cooper Square Publishers Inc.",
+    "container-title": "The Communication of Ideas",
+    "publisher-place": "New York",
+    "issued": {
+      "date-parts": [
+        [
+          1964
+        ]
+      ]
+    }
+  }
+]

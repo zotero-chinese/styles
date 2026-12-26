@@ -1,0 +1,32 @@
+{
+  "dir": "新闻与写作",
+  "file": "新闻与写作.csl",
+  "style_class": "note",
+  "title": "新闻与写作",
+  "id": "https://zotero-chinese.com/styles/新闻与写作",
+  "link_self": "https://zotero-chinese.com/styles/新闻与写作",
+  "link_documentation": "https://xwxz.cbpt.cnki.net/portal/journal/portal/client/news/xwxz_0a96be87-490b-49ff-90aa-bee7b5d1b2cc",
+  "author": [
+    {
+      "name": "TRLWeiss"
+    }
+  ],
+  "contributor": [],
+  "citation_format": "note",
+  "field": [
+    "communications"
+  ],
+  "summary": "依据《新闻与写作》投稿指南第四部分“03 注释”（网页标注 2011-10-18，2026-12-27 查阅）。在文档首选项中选择尾注，编号样式在文字处理软件中设置。英文文献的语言请填 en 或 en-US。报纸版次取自版面或页码，单次引文可另指定页码。",
+  "updated": "2026-12-27T02:20:00+08:00",
+  "citations": "<sup>1</sup> 范长江：《青年记者学会组织的必要和前途》，《范长江新闻文集》下卷，北京：新华出版社，2001年，第788页。<br>\n<sup>2</sup> [美] 威尔伯·施拉姆、威廉·波特：《传播学概论》，陈亮、周立方、李启译，北京：新华出版社，1984年，第135-136页。<br>\n<sup>3</sup> 郝晓鸣：《新闻学理论》，鲁曙明、洪浚浩主编：《传播学》，北京：中国人民大学出版社，2007年，第1-29页。<br>\n<sup>4</sup> [美] 马克·利维：《新闻与传播：走向网络空间的时代》，《新闻与传播研究》1997年第1期，第8-15页。<br>\n<sup>5</sup> 杜尚泽：《坚持正确方向创新方法手段 提高新闻舆论传播力引导力》，《人民日报》2016年2月20日，第1版。<br>\n<sup>6</sup> 张琪：《草根媒体：社会转型中的族群身份认同——对贵州西部方言苗语影像的案例研究》，博士学位论文，中国社会科学院研究生院，2012年，第67页。<br>\n<sup>7</sup> 人民网舆情监测室：《2011年中国政务微博报告》，2011年12月，<a href=\"http://yuqing.people.com.cn/mediafile/201112/13/P201112130915511972128634.pdf\">http://yuqing.people.com.cn/mediafile/201112/13/P201112130915511972128634.pdf</a>，2011年12月25日。<br>\n<sup>8</sup> Joseph T. Klapper, <i>The Effects of Mass Communication</i>, New York: Free Press, 1960, p.8.<br>\n<sup>9</sup> Jensen, K. B. &#38; Rosengren, K. E., “Five Traditions in Search of the Audience”, <i>European Journal of Communication</i>, vol. 5, no.2, 1990, pp.207-238.<br>\n<sup>10</sup> Harold Lasswell, “The Structure and Function of Communication in Society”, in Lyman Bryson, eds., <i>The Communication of Ideas</i>, New York: Reprinted by Cooper Square Publishers Inc., 1964, p.79.<br>\n",
+  "bibliography": "",
+  "test_result": "<sup>1</sup> Joseph T. Klapper, <i>The Effects of Mass Communication</i>, New York: Free Press, 1960.<br>\n<sup>2</sup> Harold Lasswell, “The Structure and Function of Communication in Society”, in Lyman Bryson, eds., <i>The Communication of Ideas</i>, New York: Reprinted by Cooper Square Publishers Inc., 1964.<br>\n<sup>3</sup> Jensen, K. B. &#38; Rosengren, K. E., “Five Traditions in Search of the Audience”, <i>European Journal of Communication</i>, vol. 5, no.2, 1990, pp.207-238.<br>\n<sup>4</sup> 威尔伯·施拉姆、威廉·波特：《传播学概论》，陈亮、周立方、李启译，北京：新华出版社，1984年。<br>\n<sup>5</sup> 郝晓鸣：《新闻学理论》，鲁曙明、洪浚浩主编：《传播学》，北京：中国人民大学出版社，2007年，第1-29页。<br>\n<sup>6</sup> 马克·利维：《新闻与传播：走向网络空间的时代》，《新闻与传播研究》1997年第1期，第8-15页。<br>\n<sup>7</sup> 杜尚泽：《坚持正确方向创新方法手段 提高新闻舆论传播力引导力》，《人民日报》2016年2月20日，第1版。<br>\n<sup>8</sup> 张琪：《草根媒体：社会转型中的族群身份认同——对贵州西部方言苗语影像的案例研究》，博士学位论文，中国社会科学院研究生院，2012年。<br>\n<sup>9</sup> 范长江：《青年记者学会组织的必要和前途》，《范长江新闻文集》下卷，北京：新华出版社，2001年。<br>\n<sup>10</sup> 人民网舆情监测室：《2011年中国政务微博报告》，2011年12月，<a href=\"http://yuqing.people.com.cn/mediafile/201112/13/P201112130915511972128634.pdf\">http://yuqing.people.com.cn/mediafile/201112/13/P201112130915511972128634.pdf</a>，2011年12月25日。<br>\n",
+  "tags": [
+    "姓名小写",
+    "有标题",
+    "期刊全称",
+    "无URL",
+    "无DOI",
+    "无英文翻译"
+  ]
+}
