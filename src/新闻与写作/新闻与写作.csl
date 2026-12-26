@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="utf-8"?>
+<style xmlns="http://purl.org/net/xbiblio/csl" class="note" version="1.0" page-range-format="expanded" delimiter-precedes-last="never" default-locale="zh-CN">
+  <info>
+    <title>新闻与写作</title>
+    <id>https://zotero-chinese.com/styles/新闻与写作</id>
+    <link href="https://zotero-chinese.com/styles/新闻与写作" rel="self"/>
+    <link href="https://xwxz.cbpt.cnki.net/portal/journal/portal/client/news/xwxz_0a96be87-490b-49ff-90aa-bee7b5d1b2cc" rel="documentation"/>
+    <author>
+      <name>TRLWeiss</name>
+      <uri>https://github.com/TRLWeiss</uri>
+    </author>
+    <category citation-format="note"/>
+    <category field="communications"/>
+    <issn>1002-2295</issn>
+    <summary>依据《新闻与写作》投稿指南第四部分“03 注释”（网页标注 2011-10-18，2026-12-27 查阅）。在文档首选项中选择尾注，编号样式在文字处理软件中设置。英文文献的语言请填 en 或 en-US。报纸版次取自版面或页码，单次引文可另指定页码。</summary>
+    <updated>2026-12-27T02:20:00+08:00</updated>
+    <rights license="http://creativecommons.org/licenses/by-sa/3.0/">This work is licensed under a Creative Commons Attribution-ShareAlike 3.0 License</rights>
+  </info>
+  <locale xml:lang="en">
+    <style-options punctuation-in-quote="false"/>
+    <terms>
+      <term name="page" form="short">
+        <single>p.</single>
+        <multiple>pp.</multiple>
+      </term>
+      <term name="editor" form="short">
+        <single>ed.</single>
+        <multiple>eds.</multiple>
+      </term>
+    </terms>
+  </locale>
+  <locale>
+    <terms>
+      <term name="page-range-delimiter">-</term>
+    </terms>
+  </locale>
+  <macro name="author-zh">
+    <names variable="author">
+      <name delimiter="、"/>
+      <substitute>
+        <names variable="editor" suffix="主编">
+          <name delimiter="、"/>
+        </names>
+      </substitute>
+    </names>
+  </macro>
+  <macro name="date-zh">
+    <date variable="issued">
+      <date-part name="year" suffix="年"/>
+      <date-part name="month" form="numeric" suffix="月"/>
+      <date-part name="day" suffix="日"/>
+    </date>
+  </macro>
+  <macro name="pages-zh">
+    <choose>
+      <if variable="locator">
+        <choose>
+          <if is-numeric="locator" match="none">
+            <text variable="locator"/>
+          </if>
+          <else-if locator="page">
+            <text variable="locator" prefix="第" suffix="页"/>
+          </else-if>
+          <else>
+            <text variable="locator" prefix="第"/>
+            <label variable="locator"/>
+          </else>
+        </choose>
+      </if>
+      <else-if is-numeric="page">
+        <text variable="page" prefix="第" suffix="页"/>
+      </else-if>
+      <else>
+        <text variable="page"/>
+      </else>
+    </choose>
+  </macro>
+  <macro name="newspaper-zh">
+    <group delimiter="，">
+      <group>
+        <text variable="container-title" prefix="《" suffix="》"/>
+        <text macro="date-zh"/>
+      </group>
+      <choose>
+        <if is-numeric="locator">
+          <text variable="locator" prefix="第" suffix="版"/>
+        </if>
+        <else-if variable="locator">
+          <text variable="locator"/>
+        </else-if>
+        <else-if variable="section">
+          <choose>
+            <if is-numeric="section">
+              <text variable="section" prefix="第" suffix="版"/>
+            </if>
+            <else>
+              <text variable="section"/>
+            </else>
+          </choose>
+        </else-if>
+        <else-if is-numeric="page">
+          <text variable="page" prefix="第" suffix="版"/>
+        </else-if>
+        <else>
+          <text variable="page"/>
+        </else>
+      </choose>
+    </group>
+  </macro>
+  <macro name="book-zh">
+    <group delimiter="，">
+      <group delimiter="：">
+        <choose>
+          <if variable="container-title">
+            <names variable="editor" suffix="主编">
+              <name delimiter="、"/>
+            </names>
+          </if>
+        </choose>
+        <group>
+          <text variable="container-title" prefix="《" suffix="》"/>
+          <choose>
+            <if is-numeric="volume">
+              <text variable="volume" prefix="第" suffix="卷"/>
+            </if>
+            <else>
+              <text variable="volume"/>
+            </else>
+          </choose>
+        </group>
+      </group>
+      <names variable="translator" suffix="译">
+        <name delimiter="、"/>
+      </names>
+      <choose>
+        <if is-numeric="edition">
+          <text variable="edition" prefix="第" suffix="版"/>
+        </if>
+        <else>
+          <text variable="edition"/>
+        </else>
+      </choose>
+      <group delimiter="：">
+        <text variable="publisher-place"/>
+        <text variable="publisher"/>
+      </group>
+      <date variable="issued" date-parts="year" form="text"/>
+      <text macro="pages-zh"/>
+    </group>
+  </macro>
+  <macro name="entry-zh">
+    <group delimiter="，">
+      <group delimiter="：">
+        <text macro="author-zh"/>
+        <text variable="title" prefix="《" suffix="》"/>
+      </group>
+      <choose>
+        <if type="article-journal article-magazine" match="any">
+          <group>
+            <text variable="container-title" prefix="《" suffix="》"/>
+            <date variable="issued" date-parts="year" form="text"/>
+            <text variable="volume" prefix="第" suffix="卷"/>
+            <text variable="issue" prefix="第" suffix="期"/>
+          </group>
+          <text macro="pages-zh"/>
+        </if>
+        <else-if type="article-newspaper">
+          <text macro="newspaper-zh"/>
+        </else-if>
+        <else-if type="post post-weblog webpage" match="any">
+          <text macro="date-zh"/>
+          <text variable="URL"/>
+          <date variable="accessed" form="text"/>
+        </else-if>
+        <else-if type="legal_case">
+          <group>
+            <text variable="authority"/>
+            <text variable="number"/>
+            <text variable="genre"/>
+          </group>
+          <date variable="issued" form="text"/>
+          <text macro="pages-zh"/>
+        </else-if>
+        <else-if type="thesis">
+          <text variable="genre"/>
+          <text variable="publisher"/>
+          <date variable="issued" date-parts="year" form="text"/>
+          <text macro="pages-zh"/>
+        </else-if>
+        <else-if type="paper-conference" variable="container-title" match="all">
+          <text macro="book-zh"/>
+        </else-if>
+        <else-if type="paper-conference">
+          <text variable="event-title"/>
+          <text variable="event-place"/>
+          <text macro="date-zh"/>
+          <text macro="pages-zh"/>
+        </else-if>
+        <else>
+          <text macro="book-zh"/>
+        </else>
+      </choose>
+    </group>
+  </macro>
+  <macro name="pages-en">
+    <choose>
+      <if variable="locator">
+        <group>
+          <label variable="locator" form="short"/>
+          <text variable="locator"/>
+        </group>
+      </if>
+      <else-if variable="page">
+        <group>
+          <label variable="page" form="short"/>
+          <text variable="page"/>
+        </group>
+      </else-if>
+    </choose>
+  </macro>
+  <macro name="entry-en">
+    <group delimiter=", ">
+      <choose>
+        <if type="article-journal article-magazine" match="any">
+          <names variable="author">
+            <name name-as-sort-order="all" and="symbol" initialize-with=". "/>
+          </names>
+          <text variable="title" quotes="true"/>
+          <text variable="container-title" font-style="italic"/>
+          <text variable="volume" prefix="vol. "/>
+          <text variable="issue" prefix="no."/>
+          <date variable="issued" form="text" date-parts="year"/>
+        </if>
+        <else>
+          <names variable="author">
+            <name and="symbol"/>
+            <substitute>
+              <names variable="editor">
+                <name and="symbol"/>
+                <label form="short" prefix=", "/>
+              </names>
+            </substitute>
+          </names>
+          <choose>
+            <if type="chapter paper-conference" match="any">
+              <text variable="title" quotes="true"/>
+              <names variable="editor" prefix="in ">
+                <name and="symbol"/>
+                <label form="short" prefix=", " plural="always"/>
+              </names>
+              <text variable="container-title" font-style="italic"/>
+              <text variable="event-title"/>
+            </if>
+            <else-if type="webpage post post-weblog article-newspaper" match="any">
+              <text variable="title" quotes="true"/>
+              <text variable="container-title" font-style="italic"/>
+            </else-if>
+            <else>
+              <text variable="title" font-style="italic"/>
+            </else>
+          </choose>
+          <names variable="translator" prefix="trans. ">
+            <name and="symbol"/>
+          </names>
+          <text variable="genre"/>
+          <group delimiter=": ">
+            <text variable="publisher-place"/>
+            <text variable="publisher"/>
+          </group>
+          <choose>
+            <if type="webpage post post-weblog article-newspaper" match="any">
+              <date variable="issued" form="text"/>
+              <text variable="URL"/>
+              <date variable="accessed" form="text" prefix="accessed "/>
+            </if>
+            <else>
+              <date variable="issued" form="text" date-parts="year"/>
+            </else>
+          </choose>
+        </else>
+      </choose>
+      <text macro="pages-en"/>
+    </group>
+  </macro>
+  <citation>
+    <layout locale="en" delimiter="; " suffix=".">
+      <text macro="entry-en"/>
+    </layout>
+    <layout delimiter="；" suffix="。">
+      <text macro="entry-zh"/>
+    </layout>
+  </citation>
+</style>
