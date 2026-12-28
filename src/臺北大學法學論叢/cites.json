@@ -1,0 +1,314 @@
+[
+	[
+		{
+			"id": "tulr.2.2:1"
+		}
+	],
+	[
+		{
+			"id": "tulr.2.5:1"
+		}
+	],
+	[
+		{
+			"id": "tulr.2.7.1:1"
+		}
+	],
+	[
+		{
+			"id": "tulr.2.7.2.1:1"
+		}
+	],
+	[
+		{
+			"id": "tulr.2.7.2.2:1"
+		}
+	],
+	[
+		{
+			"id": "tulr.2.8.1:1",
+			"locator": "110-122",
+			"label": "page"
+		}
+	],
+	[
+		{
+			"id": "tulr.2.8.2.2:1",
+			"locator": "23-30",
+			"label": "page"
+		}
+	],
+	[
+		{
+			"id": "tulr.2.8.2.3:1",
+			"locator": "70-82",
+			"label": "page"
+		}
+	],
+	[
+		{
+			"id": "tulr.2.9:1",
+			"locator": "1",
+			"label": "page"
+		}
+	],
+	[
+		{
+			"id": "tulr.2.10:1",
+			"locator": "30",
+			"label": "page"
+		}
+	],
+	[
+		{
+			"id": "tulr.2.11:1",
+			"locator": "35-40",
+			"label": "page"
+		}
+	],
+	[
+		{
+			"id": "tulr.2.12.1:1"
+		}
+	],
+	[
+		{
+			"id": "tulr.2.12.2:1"
+		}
+	],
+	[
+		{
+			"id": "tulr.2.15.1:1"
+		}
+	],
+	[
+		{
+			"id": "tulr.2.15.2:1"
+		}
+	],
+	[
+		{
+			"id": "tulr.3.2:1"
+		}
+	],
+	[
+		{
+			"id": "tulr.3.3.1:1",
+			"locator": "34",
+			"label": "page"
+		}
+	],
+	[
+		{
+			"id": "tulr.3.3.3:1",
+			"locator": "330",
+			"label": "page"
+		}
+	],
+	[
+		{
+			"id": "tulr.3.4:1"
+		}
+	],
+	[
+		{
+			"id": "tulr.3.4:2",
+			"locator": "57",
+			"label": "page"
+		}
+	],
+	[
+		{
+			"id": "tulr.3.5:1",
+			"locator": "737-38",
+			"label": "page"
+		}
+	],
+	[
+		{
+			"id": "tulr.3.8:1",
+			"locator": "30-31",
+			"label": "page"
+		}
+	],
+	[
+		{
+			"id": "tulr.3.9:1"
+		}
+	],
+	[
+		{
+			"id": "tulr.3.10:1",
+			"locator": "25-29",
+			"label": "page"
+		}
+	],
+	[
+		{
+			"id": "tulr.4.4:1",
+			"locator": "10 ff.",
+			"label": "page"
+		}
+	],
+	[
+		{
+			"id": "tulr.4.4:2",
+			"locator": "§ 39 Rn. 4",
+			"label": "paragraph"
+		}
+	],
+	[
+		{
+			"id": "tulr.4.5:1"
+		}
+	],
+	[
+		{
+			"id": "tulr.4.6:1"
+		}
+	],
+	[
+		{
+			"id": "tulr.4.7:1",
+			"locator": "Art. 21 Rn. 188 ff.",
+			"label": "paragraph"
+		}
+	],
+	[
+		{
+			"id": "tulr.4.11.1:1",
+			"locator": "69",
+			"label": "page"
+		}
+	],
+	[
+		{
+			"id": "tulr.5.2:1"
+		}
+	],
+	[
+		{
+			"id": "tulr.5.3:1"
+		}
+	],
+	[
+		{
+			"id": "tulr.5.4:1",
+			"locator": "121",
+			"label": "page"
+		}
+	],
+	[
+		{
+			"id": "tulr.5.4:2",
+			"locator": "91",
+			"label": "page"
+		}
+	],
+	[
+		{
+			"id": "tulr.5.5:1",
+			"locator": "73",
+			"label": "page"
+		}
+	],
+	[
+		{
+			"id": "tulr.5.6:1"
+		}
+	],
+	[
+		{
+			"id": "tulr.5.7:1",
+			"locator": "235",
+			"label": "page"
+		}
+	],
+	[
+		{
+			"id": "tulr.6.5:1"
+		}
+	],
+	[
+		{
+			"id": "tulr.6.7:1",
+			"locator": "dossier 10",
+			"label": "section"
+		}
+	],
+	[
+		{
+			"id": "tulr.6.7:2",
+			"locator": "700",
+			"label": "page"
+		}
+	],
+	[
+		{
+			"id": "tulr.6.8:1",
+			"locator": "23",
+			"label": "page"
+		}
+	],
+	[
+		{
+			"id": "tulr.6.9:1",
+			"locator": "357",
+			"label": "page"
+		}
+	],
+	[
+		{
+			"id": "tulr.6.9:2",
+			"locator": "198",
+			"label": "page"
+		}
+	],
+	[
+		{
+			"id": "tulr.6.10:1",
+			"locator": "706",
+			"label": "page"
+		}
+	],
+	[
+		{
+			"id": "tulr.2.8.1:1",
+			"locator": "115",
+			"label": "page"
+		}
+	],
+	[
+		{
+			"id": "tulr.3.5:1",
+			"locator": "740",
+			"label": "page"
+		}
+	],
+	[
+		{
+			"id": "tulr.3.5:1",
+			"locator": "742",
+			"label": "page"
+		}
+	],
+	[
+		{
+			"id": "tulr.4.4:1",
+			"locator": "12",
+			"label": "page"
+		}
+	],
+	[
+		{
+			"id": "tulr.2.7.1:1",
+			"locator": "45",
+			"label": "page"
+		},
+		{
+			"id": "tulr.2.8.2.3:1",
+			"locator": "75",
+			"label": "page"
+		}
+	]
+]

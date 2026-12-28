@@ -1,0 +1,1020 @@
+[
+	{
+		"id": "tulr.2.2:1",
+		"type": "legislation",
+		"language": "zh",
+		"title": "民法第184條第1項前段"
+	},
+	{
+		"id": "tulr.2.5:1",
+		"type": "legal_case",
+		"language": "zh",
+		"authority": "臺灣臺北地方法院",
+		"number": "113年度訴字第99999號",
+		"genre": "民事判決"
+	},
+	{
+		"id": "tulr.2.7.1:1",
+		"type": "article-journal",
+		"language": "zh",
+		"author": [
+			{
+				"family": "王",
+				"given": "皇玉"
+			}
+		],
+		"title": "論施用毒品行為之犯罪化",
+		"container-title": "臺大法學論叢",
+		"volume": "33",
+		"issue": "6",
+		"page": "39-56",
+		"issued": {
+			"date-parts": [
+				[
+					2004
+				]
+			]
+		}
+	},
+	{
+		"id": "tulr.2.7.2.1:1",
+		"type": "chapter",
+		"language": "zh",
+		"author": [
+			{
+				"family": "王",
+				"given": "鵬翔"
+			}
+		],
+		"title": "規則是法律推理的排它性理由嗎？",
+		"container-title": "2008法律思想與社會變遷",
+		"page": "353-379",
+		"issued": {
+			"date-parts": [
+				[
+					2008
+				]
+			]
+		}
+	},
+	{
+		"id": "tulr.2.7.2.2:1",
+		"type": "chapter",
+		"language": "zh",
+		"author": [
+			{
+				"family": "游",
+				"given": "進發"
+			}
+		],
+		"title": "慰撫金計算標準",
+		"editor": [
+			{
+				"literal": "臺北大學法律學院民事法研究中心"
+			}
+		],
+		"container-title": "民法債編精選判決評釋",
+		"page": "73-82",
+		"issued": {
+			"date-parts": [
+				[
+					2021,
+					8
+				]
+			]
+		}
+	},
+	{
+		"id": "tulr.2.8.1:1",
+		"type": "book",
+		"language": "zh",
+		"author": [
+			{
+				"family": "王",
+				"given": "澤鑑"
+			}
+		],
+		"title": "債法原理（一）：基本理論、債之發生",
+		"issued": {
+			"date-parts": [
+				[
+					1999
+				]
+			]
+		}
+	},
+	{
+		"id": "tulr.2.8.2.2:1",
+		"type": "book",
+		"language": "zh",
+		"author": [
+			{
+				"family": "邱",
+				"given": "聰智"
+			}
+		],
+		"contributor": [
+			{
+				"literal": "姚志明校訂"
+			}
+		],
+		"title": "新訂債法各論（上）",
+		"issued": {
+			"date-parts": [
+				[
+					2008
+				]
+			]
+		}
+	},
+	{
+		"id": "tulr.2.8.2.3:1",
+		"type": "book",
+		"language": "zh",
+		"author": [
+			{
+				"family": "黃",
+				"given": "東熊"
+			},
+			{
+				"family": "吳",
+				"given": "景芳"
+			}
+		],
+		"title": "刑事訴訟法論（上）",
+		"issued": {
+			"date-parts": [
+				[
+					2004
+				]
+			]
+		}
+	},
+	{
+		"id": "tulr.2.9:1",
+		"type": "paper-conference",
+		"language": "zh",
+		"author": [
+			{
+				"family": "游",
+				"given": "進發"
+			}
+		],
+		"title": "不動產交易與引進強制公證",
+		"event-title": "第18届海峡两岸暨香港、澳门民法典论坛",
+		"publisher": "中国法学会民法学研究会、中国人民大学民商事法律科学研究中心、東吳大學",
+		"issued": {
+			"date-parts": [
+				[
+					2023,
+					11,
+					11
+				]
+			]
+		}
+	},
+	{
+		"id": "tulr.2.10:1",
+		"type": "thesis",
+		"language": "zh",
+		"author": [
+			{
+				"family": "蔡",
+				"given": "聖偉"
+			}
+		],
+		"title": "不能未遂之研究",
+		"publisher": "輔仁大學法律學研究所",
+		"genre": "碩士論文",
+		"issued": {
+			"date-parts": [
+				[
+					1995
+				]
+			]
+		}
+	},
+	{
+		"id": "tulr.2.11:1",
+		"type": "book",
+		"language": "zh",
+		"author": [
+			{
+				"literal": "Richard A. Epstein"
+			}
+		],
+		"translator": [
+			{
+				"family": "簡",
+				"given": "資修"
+			}
+		],
+		"title": "自由社會的原則",
+		"issued": {
+			"date-parts": [
+				[
+					2003
+				]
+			]
+		}
+	},
+	{
+		"id": "tulr.2.12.1:1",
+		"type": "article-newspaper",
+		"language": "zh",
+		"author": [
+			{
+				"family": "楊",
+				"given": "淨淳"
+			}
+		],
+		"title": "台股封關周 決戰4萬點",
+		"container-title": "工商時報",
+		"page": "A1",
+		"issued": {
+			"date-parts": [
+				[
+					2026,
+					12,
+					28
+				]
+			]
+		}
+	},
+	{
+		"id": "tulr.2.12.2:1",
+		"type": "article-newspaper",
+		"language": "zh",
+		"author": [
+			{
+				"family": "蔡",
+				"given": "維斌"
+			}
+		],
+		"title": "媽祖賜名全台首家「媽祖婆咖啡館」北港水道頭園區開館",
+		"container-title": "聯合新聞網",
+		"issued": {
+			"date-parts": [
+				[
+					2026,
+					12,
+					28
+				]
+			]
+		},
+		"accessed": {
+			"date-parts": [
+				[
+					2026,
+					12,
+					28
+				]
+			]
+		},
+		"URL": "https://udn.com/news/story/7326/9966679"
+	},
+	{
+		"id": "tulr.2.15.1:1",
+		"type": "webpage",
+		"language": "zh",
+		"author": [
+			{
+				"family": "李",
+				"given": "建良"
+			}
+		],
+		"title": "AI規範的歷史鏡象",
+		"container-title": "臺灣人工智慧行動網",
+		"issued": {
+			"date-parts": [
+				[
+					2020,
+					2,
+					19
+				]
+			]
+		},
+		"accessed": {
+			"date-parts": [
+				[
+					2025,
+					6,
+					8
+				]
+			]
+		},
+		"URL": "https://ai.iias.sinica.edu.tw/ai-regulation-history-reflection/"
+	},
+	{
+		"id": "tulr.2.15.2:1",
+		"type": "webpage",
+		"language": "zh",
+		"author": [
+			{
+				"family": "廖",
+				"given": "元豪"
+			}
+		],
+		"title": "梁傑財案凸顯的亞裔困境",
+		"container-title": "聯合報名人堂",
+		"issued": {
+			"date-parts": [
+				[
+					2026,
+					12,
+					11
+				]
+			]
+		},
+		"URL": "https://udn.com/news/story/7340/9933178",
+		"archive_location": "https://web.archive.org/web/20261211193052/https://udn.com/news/story/7340/9933178"
+	},
+	{
+		"id": "tulr.3.2:1",
+		"type": "legislation",
+		"language": "en",
+		"title": "28 U.S.C. § 1291 (2012)"
+	},
+	{
+		"id": "tulr.3.3.1:1",
+		"type": "book",
+		"language": "en",
+		"author": [
+			{
+				"family": "MacKinnon",
+				"given": "Catharine A."
+			}
+		],
+		"title": "Feminism Unmodified: Discourses on Life and Law",
+		"issued": {
+			"date-parts": [
+				[
+					1987
+				]
+			]
+		}
+	},
+	{
+		"id": "tulr.3.3.3:1",
+		"type": "book",
+		"language": "en",
+		"author": [
+			{
+				"family": "Fallon",
+				"given": "Richard H.",
+				"suffix": "Jr.",
+				"comma-suffix": true
+			},
+			{
+				"family": "Manning",
+				"given": "John F."
+			},
+			{
+				"family": "Meltzer",
+				"given": "Daniel J."
+			},
+			{
+				"family": "Shapiro",
+				"given": "David L."
+			}
+		],
+		"title": "Hart and Wechsler’s The Federal Courts and the Federal System",
+		"edition": "6",
+		"issued": {
+			"date-parts": [
+				[
+					2009
+				]
+			]
+		}
+	},
+	{
+		"id": "tulr.3.4:1",
+		"type": "chapter",
+		"language": "en",
+		"author": [
+			{
+				"family": "Crenshaw",
+				"given": "Kimberlé"
+			}
+		],
+		"title": "Race, Reform, and Retrenchment: Transformation and Legitimation in Antidiscrimination Law",
+		"container-title": "Critical Race Theory: The Key Writings That Formed the Movement",
+		"editor": [
+			{
+				"family": "Crenshaw",
+				"given": "Kimberlé"
+			},
+			{
+				"family": "Gotanda",
+				"given": "Neil"
+			},
+			{
+				"family": "Peller",
+				"given": "Gary"
+			},
+			{
+				"family": "Thomas",
+				"given": "Kendall"
+			}
+		],
+		"page": "103-126",
+		"issued": {
+			"date-parts": [
+				[
+					1996
+				]
+			]
+		}
+	},
+	{
+		"id": "tulr.3.4:2",
+		"type": "chapter",
+		"language": "en",
+		"author": [
+			{
+				"family": "West",
+				"given": "Robin L."
+			}
+		],
+		"title": "Law’s Sentiments",
+		"container-title": "Research Handbook on Law and Emotion",
+		"editor": [
+			{
+				"family": "Bandes",
+				"given": "Susan A."
+			},
+			{
+				"family": "Madeira",
+				"given": "Jody Lyneé"
+			},
+			{
+				"family": "Temple",
+				"given": "Kathryn D."
+			},
+			{
+				"family": "White",
+				"given": "Emily Kidd"
+			}
+		],
+		"page": "44-60",
+		"issued": {
+			"date-parts": [
+				[
+					2021
+				]
+			]
+		}
+	},
+	{
+		"id": "tulr.3.5:1",
+		"type": "article-journal",
+		"language": "en",
+		"author": [
+			{
+				"family": "Reich",
+				"given": "Charles A."
+			}
+		],
+		"title": "The New Property",
+		"container-title": "Yale Law Journal",
+		"container-title-short": "Yale L.J.",
+		"volume": "73",
+		"page": "733-787",
+		"issued": {
+			"date-parts": [
+				[
+					1964
+				]
+			]
+		}
+	},
+	{
+		"id": "tulr.3.8:1",
+		"type": "book",
+		"language": "en",
+		"author": [
+			{
+				"family": "Foucault",
+				"given": "Michel"
+			}
+		],
+		"translator": [
+			{
+				"family": "Sheridan",
+				"given": "Alan"
+			}
+		],
+		"title": "Discipline and Punish",
+		"edition": "2",
+		"issued": {
+			"date-parts": [
+				[
+					1995
+				]
+			]
+		},
+		"original-date": {
+			"date-parts": [
+				[
+					1975
+				]
+			]
+		}
+	},
+	{
+		"id": "tulr.3.9:1",
+		"type": "article",
+		"language": "en",
+		"author": [
+			{
+				"family": "Merrill",
+				"given": "Thomas W."
+			},
+			{
+				"family": "Smith",
+				"given": "Henry E."
+			}
+		],
+		"title": "Making Coasean Property More Coasean",
+		"container-title": "Journal of Law and Economics",
+		"container-title-short": "J.L. & Econ.",
+		"issued": {
+			"date-parts": [
+				[
+					2011
+				]
+			]
+		}
+	},
+	{
+		"id": "tulr.3.10:1",
+		"type": "article",
+		"language": "en",
+		"author": [
+			{
+				"family": "Frankenreiter",
+				"given": "Jens"
+			},
+			{
+				"family": "Gillis",
+				"given": "Talia B."
+			},
+			{
+				"family": "Talley",
+				"given": "Eric L."
+			}
+		],
+		"title": "Sex & Startups",
+		"publisher": "SSRN",
+		"number": "4730878",
+		"collection-title": "Working Paper Series",
+		"issued": {
+			"date-parts": [
+				[
+					2025,
+					6,
+					18
+				]
+			]
+		},
+		"URL": "https://ssrn.com/abstract=4730878"
+	},
+	{
+		"id": "tulr.4.4:1",
+		"type": "book",
+		"language": "de",
+		"author": [
+			{
+				"family": "Müller",
+				"given": "Friedrich"
+			}
+		],
+		"title": "Juristische Methodik",
+		"edition": "6",
+		"issued": {
+			"date-parts": [
+				[
+					1995
+				]
+			]
+		}
+	},
+	{
+		"id": "tulr.4.4:2",
+		"type": "book",
+		"language": "de",
+		"author": [
+			{
+				"family": "Hufen",
+				"given": "Friedhelm"
+			}
+		],
+		"title": "Staatsrecht II Grundrechte",
+		"edition": "9",
+		"issued": {
+			"date-parts": [
+				[
+					2021
+				]
+			]
+		}
+	},
+	{
+		"id": "tulr.4.5:1",
+		"type": "chapter",
+		"language": "de",
+		"author": [
+			{
+				"family": "Stern",
+				"given": "Klaus"
+			}
+		],
+		"title": "Die Grundrechte und ihre Schranken",
+		"editor": [
+			{
+				"family": "Badura",
+				"given": "Peter"
+			},
+			{
+				"family": "Dreier",
+				"given": "Horst"
+			}
+		],
+		"container-title": "Festschrift 50 Jahre Bundesverfassungsgericht",
+		"volume": "II",
+		"page": "7-15",
+		"issued": {
+			"date-parts": [
+				[
+					2001
+				]
+			]
+		}
+	},
+	{
+		"id": "tulr.4.6:1",
+		"type": "article-journal",
+		"language": "de",
+		"author": [
+			{
+				"family": "Lang",
+				"given": "Joachim"
+			},
+			{
+				"family": "Englisch",
+				"given": "Joachim"
+			}
+		],
+		"title": "Zur Verfassungswidrigkeit der neuen Mindestbesteuerung",
+		"container-title": "Steuer und Wirtschaft",
+		"container-title-short": "StuW",
+		"page": "3-24",
+		"issued": {
+			"date-parts": [
+				[
+					2005
+				]
+			]
+		}
+	},
+	{
+		"id": "tulr.4.7:1",
+		"type": "chapter",
+		"language": "de",
+		"author": [
+			{
+				"family": "Klein",
+				"given": "Hans H."
+			}
+		],
+		"editor": [
+			{
+				"family": "Maunz",
+				"given": "Theodor"
+			},
+			{
+				"family": "Dürig",
+				"given": "Günter"
+			}
+		],
+		"container-title": "Grundgesetz Kommentar",
+		"volume": "III",
+		"edition": "Stand: Lfg. 38 März 2001"
+	},
+	{
+		"id": "tulr.4.11.1:1",
+		"type": "book",
+		"language": "de",
+		"author": [
+			{
+				"family": "Locke",
+				"given": "John"
+			}
+		],
+		"translator": [
+			{
+				"family": "Hoffmann",
+				"given": "Hans Jörn"
+			}
+		],
+		"editor": [
+			{
+				"family": "Euchner",
+				"given": "Walter"
+			}
+		],
+		"title": "Zwei Abhandlungen über die Regierung",
+		"original-title": "Two Treatises of Government",
+		"issued": {
+			"date-parts": [
+				[
+					1977
+				]
+			]
+		}
+	},
+	{
+		"id": "tulr.5.2:1",
+		"type": "legislation",
+		"language": "ja",
+		"title": "著作43条2号"
+	},
+	{
+		"id": "tulr.5.3:1",
+		"type": "legal_case",
+		"language": "ja",
+		"title": "最大判平成22年1月20日民集64巻1号1頁"
+	},
+	{
+		"id": "tulr.5.4:1",
+		"type": "book",
+		"language": "ja",
+		"author": [
+			{
+				"family": "塩野",
+				"given": "宏"
+			}
+		],
+		"title": "行政法（１）行政法総論",
+		"edition": "5",
+		"issued": {
+			"date-parts": [
+				[
+					2009
+				]
+			]
+		}
+	},
+	{
+		"id": "tulr.5.4:2",
+		"type": "book",
+		"language": "ja",
+		"author": [
+			{
+				"family": "小野",
+				"given": "昌延"
+			},
+			{
+				"family": "松村",
+				"given": "信夫"
+			}
+		],
+		"title": "新・不正競争防止法概説",
+		"issued": {
+			"date-parts": [
+				[
+					2011
+				]
+			]
+		}
+	},
+	{
+		"id": "tulr.5.5:1",
+		"type": "book",
+		"language": "ja",
+		"author": [
+			{
+				"literal": "オッコー・ベーレンツ"
+			}
+		],
+		"translator": [
+			{
+				"family": "河上",
+				"given": "正二"
+			}
+		],
+		"title": "歴史の中の民法—ローマ法との対話",
+		"issued": {
+			"date-parts": [
+				[
+					2001
+				]
+			]
+		}
+	},
+	{
+		"id": "tulr.5.6:1",
+		"type": "article-journal",
+		"language": "ja",
+		"author": [
+			{
+				"family": "山口",
+				"given": "厚"
+			}
+		],
+		"title": "刑法典—過去・現在とその課題",
+		"container-title": "ジュリスト",
+		"issue": "1348",
+		"page": "2-7",
+		"issued": {
+			"date-parts": [
+				[
+					2008
+				]
+			]
+		}
+	},
+	{
+		"id": "tulr.5.7:1",
+		"type": "chapter",
+		"language": "ja",
+		"author": [
+			{
+				"family": "土井",
+				"given": "真一"
+			}
+		],
+		"title": "日本国憲法と国民の司法参加—法の支配の担い手に関する覚書",
+		"editor": [
+			{
+				"family": "土井",
+				"given": "真一"
+			}
+		],
+		"container-title": "岩波講座憲法４：変容する統治システム",
+		"issued": {
+			"date-parts": [
+				[
+					2007
+				]
+			]
+		}
+	},
+	{
+		"id": "tulr.6.5:1",
+		"type": "legal_case",
+		"language": "fr",
+		"authority": "Cons. const.",
+		"number": "85-196 DC",
+		"issued": {
+			"date-parts": [
+				[
+					1985,
+					8,
+					8
+				]
+			]
+		}
+	},
+	{
+		"id": "tulr.6.7:1",
+		"type": "article-journal",
+		"language": "fr",
+		"author": [
+			{
+				"family": "Cadiet",
+				"given": "Loïc"
+			}
+		],
+		"title": "Le principe de loyauté devant le juge civil et le juge commercial",
+		"container-title": "Procédures",
+		"issued": {
+			"date-parts": [
+				[
+					2015
+				]
+			]
+		}
+	},
+	{
+		"id": "tulr.6.7:2",
+		"type": "article-journal",
+		"language": "fr",
+		"author": [
+			{
+				"family": "Lagarde",
+				"given": "Paul"
+			}
+		],
+		"title": "Les principes de base du nouveau règlement européen sur les successions",
+		"container-title-short": "Rev. Crit. DIP",
+		"issued": {
+			"date-parts": [
+				[
+					2014
+				]
+			]
+		}
+	},
+	{
+		"id": "tulr.6.8:1",
+		"type": "chapter",
+		"language": "fr",
+		"author": [
+			{
+				"family": "Blanco",
+				"given": "Florent"
+			}
+		],
+		"title": "Les vicissitudes de la conciliation médicale",
+		"editor": [
+			{
+				"family": "Castaing",
+				"given": "Cécile"
+			},
+			{
+				"family": "Autre",
+				"given": "Anne"
+			}
+		],
+		"container-title": "Mélanges en l’honneur de Jean-Marie Clément",
+		"collection-title": "Les Etudes hospitalières",
+		"issued": {
+			"date-parts": [
+				[
+					2014
+				]
+			]
+		}
+	},
+	{
+		"id": "tulr.6.9:1",
+		"type": "book",
+		"language": "fr",
+		"author": [
+			{
+				"family": "Gautier",
+				"given": "Pierre-Yves"
+			}
+		],
+		"title": "Propriété littéraire et artistique",
+		"volume": "1",
+		"edition": "9",
+		"issued": {
+			"date-parts": [
+				[
+					2015
+				]
+			]
+		}
+	},
+	{
+		"id": "tulr.6.9:2",
+		"type": "book",
+		"language": "fr",
+		"editor": [
+			{
+				"family": "Mbongo",
+				"given": "Pascal"
+			},
+			{
+				"family": "Hervouët",
+				"given": "François"
+			},
+			{
+				"family": "Santulli",
+				"given": "Carlo"
+			}
+		],
+		"title": "Dictionnaire encyclopédique de l’Etat",
+		"issued": {
+			"date-parts": [
+				[
+					2014
+				]
+			]
+		}
+	},
+	{
+		"id": "tulr.6.10:1",
+		"type": "thesis",
+		"language": "fr",
+		"author": [
+			{
+				"family": "Defoort",
+				"given": "Benjamin"
+			}
+		],
+		"title": "La décision administrative",
+		"genre": "thèse",
+		"publisher": "LGDJ",
+		"issued": {
+			"date-parts": [
+				[
+					2015
+				]
+			]
+		}
+	}
+]
